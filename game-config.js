@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.68.2",
+  "configVersion": "2.72",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -94,7 +94,7 @@ window.GAME_CONFIG = {
   "pasture": {
    "name": "牧草",
    "growSeconds": 60,
-   "seedCost": 2,
+   "seedCost": 1,
    "sellPrice": 1,
    "yield": 5,
    "xp": 0,
@@ -107,8 +107,8 @@ window.GAME_CONFIG = {
   "wheat": {
    "name": "小麥",
    "growSeconds": 120,
-   "seedCost": 5,
-   "sellPrice": 15,
+   "seedCost": 2,
+   "sellPrice": 3,
    "xp": 1,
    "waterUse": 1.0,
    "yield": 1,
@@ -117,8 +117,8 @@ window.GAME_CONFIG = {
   "tomato": {
    "name": "番茄",
    "growSeconds": 600,
-   "seedCost": 15,
-   "sellPrice": 45,
+   "seedCost": 5,
+   "sellPrice": 7,
    "xp": 3,
    "waterUse": 1.0,
    "yield": 1,
@@ -127,8 +127,8 @@ window.GAME_CONFIG = {
   "potato": {
    "name": "馬鈴薯",
    "growSeconds": 1200,
-   "seedCost": 25,
-   "sellPrice": 80,
+   "seedCost": 8,
+   "sellPrice": 12,
    "xp": 6,
    "waterUse": 0.75,
    "yield": 1,
@@ -137,8 +137,8 @@ window.GAME_CONFIG = {
   "corn": {
    "name": "玉米",
    "growSeconds": 1800,
-   "seedCost": 30,
-   "sellPrice": 105,
+   "seedCost": 9,
+   "sellPrice": 16,
    "xp": 8,
    "waterUse": 1.0,
    "yield": 1,
@@ -147,8 +147,8 @@ window.GAME_CONFIG = {
   "peanut": {
    "name": "花生",
    "growSeconds": 2700,
-   "seedCost": 45,
-   "sellPrice": 150,
+   "seedCost": 14,
+   "sellPrice": 23,
    "xp": 11,
    "waterUse": 0.75,
    "yield": 1,
@@ -157,8 +157,8 @@ window.GAME_CONFIG = {
   "strawberry": {
    "name": "草莓",
    "growSeconds": 3600,
-   "seedCost": 50,
-   "sellPrice": 180,
+   "seedCost": 15,
+   "sellPrice": 27,
    "xp": 13,
    "waterUse": 1.0,
    "yield": 1,
@@ -167,8 +167,8 @@ window.GAME_CONFIG = {
   "cabbage": {
    "name": "高麗菜",
    "growSeconds": 7200,
-   "seedCost": 80,
-   "sellPrice": 310,
+   "seedCost": 24,
+   "sellPrice": 47,
    "xp": 23,
    "waterUse": 1.0,
    "yield": 1,
@@ -177,8 +177,8 @@ window.GAME_CONFIG = {
   "rice": {
    "name": "水稻",
    "growSeconds": 10800,
-   "seedCost": 120,
-   "sellPrice": 510,
+   "seedCost": 36,
+   "sellPrice": 77,
    "xp": 39,
    "waterUse": 2.0,
    "yield": 1,
@@ -187,8 +187,8 @@ window.GAME_CONFIG = {
   "pumpkin": {
    "name": "南瓜",
    "growSeconds": 14400,
-   "seedCost": 140,
-   "sellPrice": 580,
+   "seedCost": 42,
+   "sellPrice": 87,
    "xp": 44,
    "waterUse": 1.0,
    "yield": 1,
@@ -197,8 +197,8 @@ window.GAME_CONFIG = {
   "watermelon": {
    "name": "西瓜",
    "growSeconds": 21600,
-   "seedCost": 200,
-   "sellPrice": 800,
+   "seedCost": 60,
+   "sellPrice": 120,
    "xp": 60,
    "waterUse": 1.5,
    "yield": 1,
@@ -207,8 +207,8 @@ window.GAME_CONFIG = {
   "sunflower": {
    "name": "向日葵",
    "growSeconds": 28800,
-   "seedCost": 220,
-   "sellPrice": 940,
+   "seedCost": 66,
+   "sellPrice": 141,
    "xp": 72,
    "waterUse": 1.0,
    "yield": 1
@@ -216,8 +216,8 @@ window.GAME_CONFIG = {
   "alfalfa": {
    "name": "苜蓿草",
    "growSeconds": 180,
-   "seedCost": 4,
-   "sellPrice": 2,
+   "seedCost": 1,
+   "sellPrice": 1,
    "yield": 5,
    "xp": 0,
    "waterUse": 1.0,
@@ -230,8 +230,8 @@ window.GAME_CONFIG = {
   "timothy": {
    "name": "提摩西草",
    "growSeconds": 300,
-   "seedCost": 6,
-   "sellPrice": 3,
+   "seedCost": 2,
+   "sellPrice": 1,
    "yield": 5,
    "xp": 0,
    "waterUse": 1.0,
@@ -244,8 +244,8 @@ window.GAME_CONFIG = {
   "oats": {
    "name": "燕麥",
    "growSeconds": 900,
-   "seedCost": 15,
-   "sellPrice": 65,
+   "seedCost": 5,
+   "sellPrice": 10,
    "xp": 5,
    "waterUse": 1.0,
    "yield": 1,
@@ -255,8 +255,8 @@ window.GAME_CONFIG = {
   "barley": {
    "name": "大麥",
    "growSeconds": 1500,
-   "seedCost": 25,
-   "sellPrice": 100,
+   "seedCost": 8,
+   "sellPrice": 15,
    "xp": 7,
    "waterUse": 1.0,
    "yield": 1,
@@ -266,8 +266,8 @@ window.GAME_CONFIG = {
   "rye": {
    "name": "黑麥",
    "growSeconds": 2400,
-   "seedCost": 40,
-   "sellPrice": 155,
+   "seedCost": 12,
+   "sellPrice": 23,
    "xp": 11,
    "waterUse": 0.75,
    "yield": 1,
@@ -277,8 +277,8 @@ window.GAME_CONFIG = {
   "millet": {
    "name": "小米",
    "growSeconds": 3000,
-   "seedCost": 50,
-   "sellPrice": 190,
+   "seedCost": 15,
+   "sellPrice": 29,
    "xp": 14,
    "waterUse": 0.75,
    "yield": 1,
@@ -288,8 +288,8 @@ window.GAME_CONFIG = {
   "sorghum": {
    "name": "高粱",
    "growSeconds": 5400,
-   "seedCost": 80,
-   "sellPrice": 315,
+   "seedCost": 24,
+   "sellPrice": 47,
    "xp": 23,
    "waterUse": 0.75,
    "yield": 1,
@@ -299,8 +299,8 @@ window.GAME_CONFIG = {
   "soybean": {
    "name": "黃豆",
    "growSeconds": 1500,
-   "seedCost": 25,
-   "sellPrice": 100,
+   "seedCost": 8,
+   "sellPrice": 15,
    "xp": 7,
    "waterUse": 1.0,
    "yield": 1,
@@ -310,8 +310,8 @@ window.GAME_CONFIG = {
   "pea": {
    "name": "豌豆",
    "growSeconds": 1200,
-   "seedCost": 20,
-   "sellPrice": 85,
+   "seedCost": 6,
+   "sellPrice": 13,
    "xp": 6,
    "waterUse": 1.0,
    "yield": 1,
@@ -321,8 +321,8 @@ window.GAME_CONFIG = {
   "mung_bean": {
    "name": "綠豆",
    "growSeconds": 2400,
-   "seedCost": 40,
-   "sellPrice": 150,
+   "seedCost": 12,
+   "sellPrice": 23,
    "xp": 11,
    "waterUse": 1.0,
    "yield": 1,
@@ -332,8 +332,8 @@ window.GAME_CONFIG = {
   "green_bean": {
    "name": "四季豆",
    "growSeconds": 1800,
-   "seedCost": 30,
-   "sellPrice": 120,
+   "seedCost": 9,
+   "sellPrice": 18,
    "xp": 9,
    "waterUse": 1.0,
    "yield": 1,
@@ -343,8 +343,8 @@ window.GAME_CONFIG = {
   "red_bean": {
    "name": "紅豆",
    "growSeconds": 3600,
-   "seedCost": 55,
-   "sellPrice": 215,
+   "seedCost": 17,
+   "sellPrice": 32,
    "xp": 16,
    "waterUse": 1.0,
    "yield": 1,
@@ -354,8 +354,8 @@ window.GAME_CONFIG = {
   "carrot": {
    "name": "胡蘿蔔",
    "growSeconds": 900,
-   "seedCost": 15,
-   "sellPrice": 65,
+   "seedCost": 5,
+   "sellPrice": 10,
    "xp": 5,
    "waterUse": 1.0,
    "yield": 1,
@@ -365,8 +365,8 @@ window.GAME_CONFIG = {
   "sweet_potato": {
    "name": "地瓜",
    "growSeconds": 3600,
-   "seedCost": 55,
-   "sellPrice": 210,
+   "seedCost": 17,
+   "sellPrice": 32,
    "xp": 16,
    "waterUse": 0.75,
    "yield": 1,
@@ -376,8 +376,8 @@ window.GAME_CONFIG = {
   "daikon": {
    "name": "白蘿蔔",
    "growSeconds": 2700,
-   "seedCost": 45,
-   "sellPrice": 175,
+   "seedCost": 14,
+   "sellPrice": 26,
    "xp": 13,
    "waterUse": 1.0,
    "yield": 1,
@@ -387,8 +387,8 @@ window.GAME_CONFIG = {
   "beet": {
    "name": "甜菜根",
    "growSeconds": 4800,
-   "seedCost": 75,
-   "sellPrice": 280,
+   "seedCost": 23,
+   "sellPrice": 42,
    "xp": 21,
    "waterUse": 1.0,
    "yield": 1,
@@ -398,8 +398,8 @@ window.GAME_CONFIG = {
   "taro": {
    "name": "芋頭",
    "growSeconds": 9000,
-   "seedCost": 125,
-   "sellPrice": 480,
+   "seedCost": 38,
+   "sellPrice": 72,
    "xp": 36,
    "waterUse": 2.0,
    "yield": 1,
@@ -409,8 +409,8 @@ window.GAME_CONFIG = {
   "lettuce": {
    "name": "生菜",
    "growSeconds": 300,
-   "seedCost": 8,
-   "sellPrice": 30,
+   "seedCost": 2,
+   "sellPrice": 5,
    "xp": 2,
    "waterUse": 1.25,
    "yield": 1,
@@ -420,8 +420,8 @@ window.GAME_CONFIG = {
   "spinach": {
    "name": "菠菜",
    "growSeconds": 600,
-   "seedCost": 15,
-   "sellPrice": 50,
+   "seedCost": 5,
+   "sellPrice": 8,
    "xp": 4,
    "waterUse": 1.25,
    "yield": 1,
@@ -431,8 +431,8 @@ window.GAME_CONFIG = {
   "bok_choy": {
    "name": "青江菜",
    "growSeconds": 900,
-   "seedCost": 20,
-   "sellPrice": 70,
+   "seedCost": 6,
+   "sellPrice": 11,
    "xp": 5,
    "waterUse": 1.25,
    "yield": 1,
@@ -442,8 +442,8 @@ window.GAME_CONFIG = {
   "napa_cabbage": {
    "name": "大白菜",
    "growSeconds": 5400,
-   "seedCost": 80,
-   "sellPrice": 310,
+   "seedCost": 24,
+   "sellPrice": 47,
    "xp": 23,
    "waterUse": 1.25,
    "yield": 1,
@@ -453,8 +453,8 @@ window.GAME_CONFIG = {
   "cucumber": {
    "name": "小黃瓜",
    "growSeconds": 1800,
-   "seedCost": 30,
-   "sellPrice": 120,
+   "seedCost": 9,
+   "sellPrice": 18,
    "xp": 9,
    "waterUse": 1.5,
    "yield": 1,
@@ -464,8 +464,8 @@ window.GAME_CONFIG = {
   "eggplant": {
    "name": "茄子",
    "growSeconds": 3600,
-   "seedCost": 55,
-   "sellPrice": 215,
+   "seedCost": 17,
+   "sellPrice": 32,
    "xp": 16,
    "waterUse": 1.0,
    "yield": 1,
@@ -475,8 +475,8 @@ window.GAME_CONFIG = {
   "okra": {
    "name": "秋葵",
    "growSeconds": 2700,
-   "seedCost": 45,
-   "sellPrice": 175,
+   "seedCost": 14,
+   "sellPrice": 26,
    "xp": 13,
    "waterUse": 1.0,
    "yield": 1,
@@ -486,8 +486,8 @@ window.GAME_CONFIG = {
   "bell_pepper": {
    "name": "甜椒",
    "growSeconds": 5400,
-   "seedCost": 80,
-   "sellPrice": 305,
+   "seedCost": 24,
+   "sellPrice": 46,
    "xp": 23,
    "waterUse": 1.0,
    "yield": 1,
@@ -497,8 +497,8 @@ window.GAME_CONFIG = {
   "chili": {
    "name": "辣椒",
    "growSeconds": 7200,
-   "seedCost": 105,
-   "sellPrice": 400,
+   "seedCost": 32,
+   "sellPrice": 60,
    "xp": 30,
    "waterUse": 0.75,
    "yield": 1,
@@ -508,8 +508,8 @@ window.GAME_CONFIG = {
   "muskmelon": {
    "name": "香瓜",
    "growSeconds": 10800,
-   "seedCost": 140,
-   "sellPrice": 540,
+   "seedCost": 42,
+   "sellPrice": 81,
    "xp": 40,
    "waterUse": 1.5,
    "yield": 1,
@@ -519,8 +519,8 @@ window.GAME_CONFIG = {
   "honeydew": {
    "name": "哈密瓜",
    "growSeconds": 18000,
-   "seedCost": 220,
-   "sellPrice": 840,
+   "seedCost": 66,
+   "sellPrice": 126,
    "xp": 62,
    "waterUse": 1.5,
    "yield": 1,
@@ -530,8 +530,8 @@ window.GAME_CONFIG = {
   "sugarcane": {
    "name": "甘蔗",
    "growSeconds": 25200,
-   "seedCost": 320,
-   "sellPrice": 1230,
+   "seedCost": 96,
+   "sellPrice": 185,
    "xp": 91,
    "waterUse": 1.5,
    "yield": 1,
@@ -541,8 +541,8 @@ window.GAME_CONFIG = {
   "cotton": {
    "name": "棉花",
    "growSeconds": 21600,
-   "seedCost": 290,
-   "sellPrice": 1115,
+   "seedCost": 87,
+   "sellPrice": 167,
    "xp": 83,
    "waterUse": 0.75,
    "yield": 1,
@@ -552,8 +552,8 @@ window.GAME_CONFIG = {
   "tea": {
    "name": "茶樹",
    "growSeconds": 32400,
-   "seedCost": 410,
-   "sellPrice": 1580,
+   "seedCost": 123,
+   "sellPrice": 237,
    "xp": 117,
    "waterUse": 1.0,
    "yield": 1,
@@ -563,8 +563,8 @@ window.GAME_CONFIG = {
   "coffee": {
    "name": "咖啡",
    "growSeconds": 36000,
-   "seedCost": 460,
-   "sellPrice": 1770,
+   "seedCost": 138,
+   "sellPrice": 266,
    "xp": 131,
    "waterUse": 1.0,
    "yield": 1,
@@ -574,8 +574,8 @@ window.GAME_CONFIG = {
   "mint": {
    "name": "薄荷",
    "growSeconds": 1200,
-   "seedCost": 25,
-   "sellPrice": 95,
+   "seedCost": 8,
+   "sellPrice": 14,
    "xp": 7,
    "waterUse": 1.25,
    "yield": 1,
@@ -585,8 +585,8 @@ window.GAME_CONFIG = {
   "basil": {
    "name": "羅勒",
    "growSeconds": 1800,
-   "seedCost": 35,
-   "sellPrice": 130,
+   "seedCost": 11,
+   "sellPrice": 20,
    "xp": 10,
    "waterUse": 1.0,
    "yield": 1,
@@ -596,8 +596,8 @@ window.GAME_CONFIG = {
   "thyme": {
    "name": "百里香",
    "growSeconds": 3600,
-   "seedCost": 60,
-   "sellPrice": 240,
+   "seedCost": 18,
+   "sellPrice": 36,
    "xp": 18,
    "waterUse": 0.5,
    "yield": 1,
@@ -607,8 +607,8 @@ window.GAME_CONFIG = {
   "rosemary": {
    "name": "迷迭香",
    "growSeconds": 4800,
-   "seedCost": 75,
-   "sellPrice": 295,
+   "seedCost": 23,
+   "sellPrice": 44,
    "xp": 22,
    "waterUse": 0.5,
    "yield": 1,
@@ -618,8 +618,8 @@ window.GAME_CONFIG = {
   "sage": {
    "name": "鼠尾草",
    "growSeconds": 6000,
-   "seedCost": 95,
-   "sellPrice": 365,
+   "seedCost": 29,
+   "sellPrice": 55,
    "xp": 27,
    "waterUse": 0.5,
    "yield": 1,
@@ -630,139 +630,139 @@ window.GAME_CONFIG = {
  "trees": {
   "lemon": {
    "name": "檸檬",
-   "saplingCost": 600,
+   "saplingCost": 180,
    "firstFruitSeconds": 43200,
    "fruitIntervalSeconds": 14400,
-   "harvestPrice": 120,
+   "harvestPrice": 18,
    "xp": 12,
    "waterUse": 1.0
   },
   "papaya": {
    "name": "木瓜",
-   "saplingCost": 900,
+   "saplingCost": 270,
    "firstFruitSeconds": 64800,
    "fruitIntervalSeconds": 21600,
-   "harvestPrice": 210,
+   "harvestPrice": 32,
    "xp": 21,
    "waterUse": 1.0
   },
   "mango": {
    "name": "芒果",
-   "saplingCost": 1200,
+   "saplingCost": 360,
    "firstFruitSeconds": 86400,
    "fruitIntervalSeconds": 28800,
-   "harvestPrice": 300,
+   "harvestPrice": 45,
    "xp": 30,
    "waterUse": 1.0
   },
   "banana": {
    "name": "香蕉",
-   "saplingCost": 1600,
+   "saplingCost": 480,
    "firstFruitSeconds": 86400,
    "fruitIntervalSeconds": 28800,
-   "harvestPrice": 380,
+   "harvestPrice": 57,
    "xp": 38,
    "waterUse": 1.0
   },
   "apple": {
    "name": "蘋果",
-   "saplingCost": 2400,
+   "saplingCost": 720,
    "firstFruitSeconds": 129600,
    "fruitIntervalSeconds": 43200,
-   "harvestPrice": 640,
+   "harvestPrice": 96,
    "xp": 64,
    "waterUse": 1.0
   },
   "orange": {
    "name": "柳丁",
-   "saplingCost": 450,
+   "saplingCost": 135,
    "firstFruitSeconds": 36000,
    "fruitIntervalSeconds": 10800,
-   "harvestPrice": 85,
+   "harvestPrice": 13,
    "xp": 8,
    "waterUse": 1.0
   },
   "peach": {
    "name": "桃子",
-   "saplingCost": 700,
+   "saplingCost": 210,
    "firstFruitSeconds": 50400,
    "fruitIntervalSeconds": 18000,
-   "harvestPrice": 150,
+   "harvestPrice": 23,
    "xp": 15,
    "waterUse": 1.0,
    "bloomSeason": "spring"
   },
   "persimmon": {
    "name": "柿子",
-   "saplingCost": 1000,
+   "saplingCost": 300,
    "firstFruitSeconds": 64800,
    "fruitIntervalSeconds": 21600,
-   "harvestPrice": 220,
+   "harvestPrice": 33,
    "xp": 22,
    "waterUse": 0.8,
    "autumnLeaves": true
   },
   "lychee": {
    "name": "荔枝",
-   "saplingCost": 1100,
+   "saplingCost": 330,
    "firstFruitSeconds": 72000,
    "fruitIntervalSeconds": 25200,
-   "harvestPrice": 260,
+   "harvestPrice": 39,
    "xp": 26,
    "waterUse": 1.2
   },
   "longan": {
    "name": "龍眼",
-   "saplingCost": 1300,
+   "saplingCost": 390,
    "firstFruitSeconds": 86400,
    "fruitIntervalSeconds": 28800,
-   "harvestPrice": 320,
+   "harvestPrice": 48,
    "xp": 32,
    "waterUse": 1.0
   },
   "pear": {
    "name": "梨子",
-   "saplingCost": 1400,
+   "saplingCost": 420,
    "firstFruitSeconds": 86400,
    "fruitIntervalSeconds": 28800,
-   "harvestPrice": 340,
+   "harvestPrice": 51,
    "xp": 34,
    "waterUse": 1.0
   },
   "coconut": {
    "name": "椰子",
-   "saplingCost": 1800,
+   "saplingCost": 540,
    "firstFruitSeconds": 108000,
    "fruitIntervalSeconds": 36000,
-   "harvestPrice": 450,
+   "harvestPrice": 68,
    "xp": 45,
    "waterUse": 0.6
   },
   "cherry": {
    "name": "櫻桃",
-   "saplingCost": 2200,
+   "saplingCost": 660,
    "firstFruitSeconds": 108000,
    "fruitIntervalSeconds": 36000,
-   "harvestPrice": 560,
+   "harvestPrice": 84,
    "xp": 56,
    "waterUse": 1.0,
    "bloomSeason": "spring"
   },
   "avocado": {
    "name": "酪梨",
-   "saplingCost": 2800,
+   "saplingCost": 840,
    "firstFruitSeconds": 129600,
    "fruitIntervalSeconds": 43200,
-   "harvestPrice": 720,
+   "harvestPrice": 108,
    "xp": 72,
    "waterUse": 1.5
   },
   "grape": {
    "name": "葡萄",
-   "saplingCost": 3200,
+   "saplingCost": 960,
    "firstFruitSeconds": 129600,
    "fruitIntervalSeconds": 43200,
-   "harvestPrice": 820,
+   "harvestPrice": 123,
    "xp": 82,
    "waterUse": 1.2,
    "look": "trellis"
@@ -772,12 +772,12 @@ window.GAME_CONFIG = {
   "egg_hen": {
    "name": "蛋雞",
    "type": "producer",
-   "youngCost": 80,
+   "youngCost": 24,
    "growStages": 2,
    "stageSeconds": 1800,
    "product": "雞蛋",
    "cycleSeconds": 1800,
-   "productPrice": 30,
+   "productPrice": 5,
    "xpPerCycle": 3,
    "lifespanCycles": 40,
    "productItem": "egg",
@@ -788,12 +788,12 @@ window.GAME_CONFIG = {
   "wool_sheep": {
    "name": "毛羊",
    "type": "producer",
-   "youngCost": 300,
+   "youngCost": 90,
    "growStages": 2,
    "stageSeconds": 7200,
    "product": "羊毛",
    "cycleSeconds": 7200,
-   "productPrice": 120,
+   "productPrice": 18,
    "xpPerCycle": 10,
    "lifespanCycles": 30,
    "productItem": "wool",
@@ -804,12 +804,12 @@ window.GAME_CONFIG = {
   "dairy_goat": {
    "name": "乳羊",
    "type": "producer",
-   "youngCost": 400,
+   "youngCost": 120,
    "growStages": 3,
    "stageSeconds": 7200,
    "product": "羊奶",
    "cycleSeconds": 10800,
-   "productPrice": 190,
+   "productPrice": 29,
    "xpPerCycle": 16,
    "lifespanCycles": 24,
    "productItem": "goat_milk",
@@ -820,12 +820,12 @@ window.GAME_CONFIG = {
   "dairy_cow": {
    "name": "乳牛",
    "type": "producer",
-   "youngCost": 800,
+   "youngCost": 240,
    "growStages": 3,
    "stageSeconds": 14400,
    "product": "牛奶",
    "cycleSeconds": 14400,
-   "productPrice": 280,
+   "productPrice": 42,
    "xpPerCycle": 24,
    "lifespanCycles": 24,
    "productItem": "cow_milk",
@@ -836,11 +836,11 @@ window.GAME_CONFIG = {
   "broiler": {
    "name": "肉雞",
    "type": "meat",
-   "youngCost": 60,
+   "youngCost": 18,
    "growStages": 3,
    "stageSeconds": 3600,
    "product": "雞肉",
-   "salePrice": 220,
+   "salePrice": 33,
    "xp": 13,
    "productItem": "chicken_meat",
    "feedItem": "corn_cake",
@@ -849,11 +849,11 @@ window.GAME_CONFIG = {
   "meat_sheep": {
    "name": "肉羊",
    "type": "meat",
-   "youngCost": 300,
+   "youngCost": 90,
    "growStages": 4,
    "stageSeconds": 10800,
    "product": "羊肉",
-   "salePrice": 1000,
+   "salePrice": 150,
    "xp": 58,
    "productItem": "mutton",
    "feedItem": "pasture",
@@ -862,11 +862,11 @@ window.GAME_CONFIG = {
   "pig": {
    "name": "肉豬",
    "type": "meat",
-   "youngCost": 500,
+   "youngCost": 150,
    "growStages": 4,
    "stageSeconds": 14400,
    "product": "豬肉",
-   "salePrice": 1600,
+   "salePrice": 240,
    "xp": 90,
    "productItem": "pork",
    "feedItem": "corn_cake",
@@ -875,11 +875,11 @@ window.GAME_CONFIG = {
   "beef_cattle": {
    "name": "肉牛",
    "type": "meat",
-   "youngCost": 800,
+   "youngCost": 240,
    "growStages": 4,
    "stageSeconds": 21600,
    "product": "牛肉",
-   "salePrice": 2600,
+   "salePrice": 390,
    "xp": 156,
    "productItem": "beef",
    "feedItem": "pasture",
@@ -888,11 +888,11 @@ window.GAME_CONFIG = {
   "meat_duck": {
    "name": "肉鴨",
    "type": "meat",
-   "youngCost": 120,
+   "youngCost": 36,
    "growStages": 3,
    "stageSeconds": 5400,
    "product": "鴨肉",
-   "salePrice": 480,
+   "salePrice": 72,
    "xp": 28,
    "productItem": "duck_meat",
    "feedItem": "corn_cake",
@@ -902,12 +902,12 @@ window.GAME_CONFIG = {
   "down_duck": {
    "name": "羽鴨",
    "type": "producer",
-   "youngCost": 150,
+   "youngCost": 45,
    "growStages": 2,
    "stageSeconds": 3600,
    "product": "羽毛",
    "cycleSeconds": 5400,
-   "productPrice": 70,
+   "productPrice": 11,
    "productQty": 1,
    "xpPerCycle": 6,
    "lifespanCycles": 30,
@@ -920,11 +920,11 @@ window.GAME_CONFIG = {
   "meat_goose": {
    "name": "肉鵝",
    "type": "meat",
-   "youngCost": 250,
+   "youngCost": 75,
    "growStages": 4,
    "stageSeconds": 7200,
    "product": "鵝肉",
-   "salePrice": 1050,
+   "salePrice": 158,
    "xp": 62,
    "productItem": "goose_meat",
    "feedItem": "pasture",
@@ -934,12 +934,12 @@ window.GAME_CONFIG = {
   "down_goose": {
    "name": "羽鵝",
    "type": "producer",
-   "youngCost": 300,
+   "youngCost": 90,
    "growStages": 3,
    "stageSeconds": 5400,
    "product": "羽毛",
    "cycleSeconds": 7200,
-   "productPrice": 70,
+   "productPrice": 11,
    "productQty": 2,
    "xpPerCycle": 12,
    "lifespanCycles": 30,
@@ -952,12 +952,12 @@ window.GAME_CONFIG = {
   "egg_duck": {
    "name": "蛋鴨",
    "type": "producer",
-   "youngCost": 120,
+   "youngCost": 36,
    "growStages": 2,
    "stageSeconds": 2700,
    "product": "鴨蛋",
    "cycleSeconds": 2700,
-   "productPrice": 45,
+   "productPrice": 7,
    "xpPerCycle": 4,
    "lifespanCycles": 40,
    "productItem": "duck_egg",
@@ -974,11 +974,11 @@ window.GAME_CONFIG = {
   "meat_rabbit": {
    "name": "肉兔",
    "type": "meat",
-   "youngCost": 100,
+   "youngCost": 30,
    "growStages": 3,
    "stageSeconds": 5400,
    "product": "兔肉",
-   "salePrice": 420,
+   "salePrice": 63,
    "xp": 24,
    "productItem": "rabbit_meat",
    "feedItem": "pasture",
@@ -994,12 +994,12 @@ window.GAME_CONFIG = {
   "mallard": {
    "name": "綠頭鴨",
    "type": "producer",
-   "youngCost": 350,
+   "youngCost": 105,
    "growStages": 2,
    "stageSeconds": 5400,
    "product": "羽毛",
    "cycleSeconds": 7200,
-   "productPrice": 70,
+   "productPrice": 11,
    "xpPerCycle": 8,
    "lifespanCycles": 30,
    "productItem": "feather",
@@ -1015,12 +1015,12 @@ window.GAME_CONFIG = {
   "angora_rabbit": {
    "name": "毛兔",
    "type": "producer",
-   "youngCost": 450,
+   "youngCost": 135,
    "growStages": 2,
    "stageSeconds": 7200,
    "product": "兔毛",
    "cycleSeconds": 10800,
-   "productPrice": 160,
+   "productPrice": 24,
    "xpPerCycle": 14,
    "lifespanCycles": 30,
    "productItem": "angora_wool",
@@ -1037,12 +1037,12 @@ window.GAME_CONFIG = {
   "alpaca": {
    "name": "毛駝",
    "type": "producer",
-   "youngCost": 1200,
+   "youngCost": 360,
    "growStages": 3,
    "stageSeconds": 14400,
    "product": "駝毛",
    "cycleSeconds": 21600,
-   "productPrice": 420,
+   "productPrice": 63,
    "xpPerCycle": 36,
    "lifespanCycles": 24,
    "productItem": "alpaca_fiber",
@@ -1059,11 +1059,11 @@ window.GAME_CONFIG = {
   "ostrich": {
    "name": "肉鴕",
    "type": "meat",
-   "youngCost": 1500,
+   "youngCost": 450,
    "growStages": 4,
    "stageSeconds": 28800,
    "product": "鴕鳥肉",
-   "salePrice": 4600,
+   "salePrice": 690,
    "xp": 300,
    "productItem": "ostrich_meat",
    "feedItem": "pasture",
@@ -1115,10 +1115,10 @@ window.GAME_CONFIG = {
  "fish": {
   "tilapia": {
    "name": "吳郭魚",
-   "fryCostPerTile": 50,
+   "fryCostPerTile": 15,
    "stages": 2,
    "stageSeconds": 10800,
-   "harvestPerTile": 200,
+   "harvestPerTile": 30,
    "xpPerTile": 13,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 2,
@@ -1126,10 +1126,10 @@ window.GAME_CONFIG = {
   },
   "milkfish": {
    "name": "虱目魚",
-   "fryCostPerTile": 100,
+   "fryCostPerTile": 30,
    "stages": 3,
    "stageSeconds": 14400,
-   "harvestPerTile": 450,
+   "harvestPerTile": 68,
    "xpPerTile": 31,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 3,
@@ -1137,10 +1137,10 @@ window.GAME_CONFIG = {
   },
   "seabass": {
    "name": "鱸魚",
-   "fryCostPerTile": 200,
+   "fryCostPerTile": 60,
    "stages": 4,
    "stageSeconds": 21600,
-   "harvestPerTile": 1000,
+   "harvestPerTile": 150,
    "xpPerTile": 70,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 5,
@@ -1148,10 +1148,10 @@ window.GAME_CONFIG = {
   },
   "goldfish": {
    "name": "金魚",
-   "fryCostPerTile": 30,
+   "fryCostPerTile": 9,
    "stages": 2,
    "stageSeconds": 7200,
-   "harvestPerTile": 110,
+   "harvestPerTile": 17,
    "xpPerTile": 8,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 1,
@@ -1159,10 +1159,10 @@ window.GAME_CONFIG = {
   },
   "shrimp": {
    "name": "蝦子",
-   "fryCostPerTile": 40,
+   "fryCostPerTile": 12,
    "stages": 2,
    "stageSeconds": 9000,
-   "harvestPerTile": 150,
+   "harvestPerTile": 23,
    "xpPerTile": 10,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 1,
@@ -1170,10 +1170,10 @@ window.GAME_CONFIG = {
   },
   "carp": {
    "name": "鯉魚",
-   "fryCostPerTile": 120,
+   "fryCostPerTile": 36,
    "stages": 3,
    "stageSeconds": 14400,
-   "harvestPerTile": 560,
+   "harvestPerTile": 84,
    "xpPerTile": 38,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 3,
@@ -1181,10 +1181,10 @@ window.GAME_CONFIG = {
   },
   "crab": {
    "name": "螃蟹",
-   "fryCostPerTile": 150,
+   "fryCostPerTile": 45,
    "stages": 3,
    "stageSeconds": 18000,
-   "harvestPerTile": 750,
+   "harvestPerTile": 113,
    "xpPerTile": 50,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 3,
@@ -1193,10 +1193,10 @@ window.GAME_CONFIG = {
   },
   "piranha": {
    "name": "食人魚",
-   "fryCostPerTile": 300,
+   "fryCostPerTile": 90,
    "stages": 3,
    "stageSeconds": 21600,
-   "harvestPerTile": 1500,
+   "harvestPerTile": 225,
    "xpPerTile": 100,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 4,
@@ -1209,10 +1209,10 @@ window.GAME_CONFIG = {
   },
   "cat_shark": {
    "name": "貓鯊",
-   "fryCostPerTile": 450,
+   "fryCostPerTile": 135,
    "stages": 4,
    "stageSeconds": 25200,
-   "harvestPerTile": 2600,
+   "harvestPerTile": 390,
    "xpPerTile": 170,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 6,
@@ -1220,10 +1220,10 @@ window.GAME_CONFIG = {
   },
   "bamboo_shark": {
    "name": "竹鯊",
-   "fryCostPerTile": 550,
+   "fryCostPerTile": 165,
    "stages": 4,
    "stageSeconds": 28800,
-   "harvestPerTile": 3300,
+   "harvestPerTile": 495,
    "xpPerTile": 210,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 6,
@@ -1231,10 +1231,10 @@ window.GAME_CONFIG = {
   },
   "blacktip_shark": {
    "name": "黑鰭鯊",
-   "fryCostPerTile": 750,
+   "fryCostPerTile": 225,
    "stages": 4,
    "stageSeconds": 36000,
-   "harvestPerTile": 4800,
+   "harvestPerTile": 720,
    "xpPerTile": 300,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 8,
@@ -1242,10 +1242,10 @@ window.GAME_CONFIG = {
   },
   "hammerhead": {
    "name": "雙髻鯊",
-   "fryCostPerTile": 1100,
+   "fryCostPerTile": 330,
    "stages": 5,
    "stageSeconds": 36000,
-   "harvestPerTile": 7600,
+   "harvestPerTile": 1140,
    "xpPerTile": 470,
    "feedItem": "fish_feed",
    "stageFeedQtyPerTile": 10,
@@ -1257,37 +1257,37 @@ window.GAME_CONFIG = {
    "name": "初級澆水無人機",
    "kind": "water",
    "hours": 4,
-   "cost": 150
+   "cost": 45
   },
   "drone_2": {
    "name": "中級澆水無人機",
    "kind": "water",
    "hours": 12,
-   "cost": 500
+   "cost": 150
   },
   "drone_3": {
    "name": "高級澆水無人機",
    "kind": "water",
    "hours": 24,
-   "cost": 1000
+   "cost": 300
   },
   "feeder_1": {
    "name": "初級餵食機器人",
    "kind": "feed",
    "hours": 4,
-   "cost": 150
+   "cost": 45
   },
   "feeder_2": {
    "name": "中級餵食機器人",
    "kind": "feed",
    "hours": 12,
-   "cost": 500
+   "cost": 150
   },
   "feeder_3": {
    "name": "高級餵食機器人",
    "kind": "feed",
    "hours": 24,
-   "cost": 1000
+   "cost": 300
   }
  },
  "decos": {
@@ -1946,7 +1946,7 @@ window.GAME_CONFIG = {
   {
    "level": 2,
    "xpToReach": 30,
-   "coinReward": 50,
+   "coinReward": 10,
    "specialDeco": "rain_barrel",
    "unlocks": [
     "potato",
@@ -1970,7 +1970,7 @@ window.GAME_CONFIG = {
   {
    "level": 3,
    "xpToReach": 100,
-   "coinReward": 100,
+   "coinReward": 20,
    "specialDeco": "gold_scarecrow",
    "unlocks": [
     "peanut",
@@ -2013,7 +2013,7 @@ window.GAME_CONFIG = {
   {
    "level": 4,
    "xpToReach": 300,
-   "coinReward": 200,
+   "coinReward": 40,
    "specialDeco": null,
    "unlocks": [
     "cabbage",
@@ -2064,7 +2064,7 @@ window.GAME_CONFIG = {
   {
    "level": 5,
    "xpToReach": 1000,
-   "coinReward": 300,
+   "coinReward": 60,
    "specialDeco": null,
    "unlocks": [
     "rice",
@@ -2106,7 +2106,7 @@ window.GAME_CONFIG = {
   {
    "level": 6,
    "xpToReach": 12000,
-   "coinReward": 1000,
+   "coinReward": 200,
    "specialDeco": null,
    "unlocks": [
     "watermelon",
@@ -2152,7 +2152,8 @@ window.GAME_CONFIG = {
     "dianthus",
     "freesia",
     "oxalis",
-    "bf:papilio_demoleus"
+    "bf:papilio_demoleus",
+    "pump_station"
    ],
    "animalCap": 9,
    "fishPoolTileCap": 8,
@@ -2162,7 +2163,7 @@ window.GAME_CONFIG = {
   {
    "level": 7,
    "xpToReach": 40000,
-   "coinReward": 2000,
+   "coinReward": 400,
    "specialDeco": "stone_well",
    "unlocks": [
     "sunflower",
@@ -2205,7 +2206,7 @@ window.GAME_CONFIG = {
   {
    "level": 8,
    "xpToReach": 75000,
-   "coinReward": 3000,
+   "coinReward": 600,
    "specialDeco": null,
    "unlocks": [
     "apple",
@@ -2239,7 +2240,7 @@ window.GAME_CONFIG = {
   {
    "level": 9,
    "xpToReach": 120000,
-   "coinReward": 4000,
+   "coinReward": 800,
    "specialDeco": null,
    "unlocks": [
     "windmill",
@@ -2280,7 +2281,7 @@ window.GAME_CONFIG = {
   {
    "level": 10,
    "xpToReach": 180000,
-   "coinReward": 5000,
+   "coinReward": 1000,
    "specialDeco": "rainbow_windmill",
    "unlocks": [
     "feeder_3",
@@ -2317,7 +2318,7 @@ window.GAME_CONFIG = {
   {
    "level": 11,
    "xpToReach": 240600,
-   "coinReward": 6000,
+   "coinReward": 1200,
    "specialDeco": null,
    "unlocks": [
     "dog_maltese",
@@ -2337,7 +2338,7 @@ window.GAME_CONFIG = {
   {
    "level": 12,
    "xpToReach": 301800,
-   "coinReward": 7000,
+   "coinReward": 1400,
    "specialDeco": null,
    "unlocks": [
     "cat_calico",
@@ -2370,7 +2371,7 @@ window.GAME_CONFIG = {
   {
    "level": 13,
    "xpToReach": 363600,
-   "coinReward": 8000,
+   "coinReward": 1600,
    "specialDeco": null,
    "unlocks": [
     "dog_pomeranian",
@@ -2392,7 +2393,7 @@ window.GAME_CONFIG = {
   {
    "level": 14,
    "xpToReach": 426000,
-   "coinReward": 9000,
+   "coinReward": 1800,
    "specialDeco": null,
    "unlocks": [
     "sorghum",
@@ -2418,7 +2419,7 @@ window.GAME_CONFIG = {
   {
    "level": 15,
    "xpToReach": 489000,
-   "coinReward": 20000,
+   "coinReward": 4000,
    "specialDeco": "dog_house_gold",
    "unlocks": [
     "dog_corgi",
@@ -2438,7 +2439,7 @@ window.GAME_CONFIG = {
   {
    "level": 16,
    "xpToReach": 552600,
-   "coinReward": 11000,
+   "coinReward": 2200,
    "specialDeco": null,
    "unlocks": [
     "taro",
@@ -2459,7 +2460,7 @@ window.GAME_CONFIG = {
   {
    "level": 17,
    "xpToReach": 616800,
-   "coinReward": 12000,
+   "coinReward": 2400,
    "specialDeco": null,
    "unlocks": [
     "cat_black",
@@ -2481,7 +2482,7 @@ window.GAME_CONFIG = {
   {
    "level": 18,
    "xpToReach": 681600,
-   "coinReward": 13000,
+   "coinReward": 2600,
    "specialDeco": null,
    "unlocks": [
     "dog_border",
@@ -2500,7 +2501,7 @@ window.GAME_CONFIG = {
   {
    "level": 19,
    "xpToReach": 747000,
-   "coinReward": 14000,
+   "coinReward": 2800,
    "specialDeco": null,
    "unlocks": [
     "sage",
@@ -2517,7 +2518,7 @@ window.GAME_CONFIG = {
   {
    "level": 20,
    "xpToReach": 813000,
-   "coinReward": 30000,
+   "coinReward": 6000,
    "specialDeco": "cat_tree_gold",
    "unlocks": [
     "blacktip_shark",
@@ -2537,7 +2538,7 @@ window.GAME_CONFIG = {
   {
    "level": 21,
    "xpToReach": 879600,
-   "coinReward": 16000,
+   "coinReward": 3200,
    "specialDeco": null,
    "unlocks": [
     "dog_dachshund",
@@ -2554,7 +2555,7 @@ window.GAME_CONFIG = {
   {
    "level": 22,
    "xpToReach": 946800,
-   "coinReward": 17000,
+   "coinReward": 3400,
    "specialDeco": null,
    "unlocks": [
     "cotton",
@@ -2572,7 +2573,7 @@ window.GAME_CONFIG = {
   {
    "level": 23,
    "xpToReach": 1014600,
-   "coinReward": 18000,
+   "coinReward": 3600,
    "specialDeco": null,
    "unlocks": [
     "cat_ragdoll",
@@ -2590,7 +2591,7 @@ window.GAME_CONFIG = {
   {
    "level": 24,
    "xpToReach": 1083000,
-   "coinReward": 19000,
+   "coinReward": 3800,
    "specialDeco": null,
    "unlocks": [
     "dog_poodle",
@@ -2607,7 +2608,7 @@ window.GAME_CONFIG = {
   {
    "level": 25,
    "xpToReach": 1152000,
-   "coinReward": 40000,
+   "coinReward": 8000,
    "specialDeco": "fountain",
    "unlocks": [
     "hammerhead",
@@ -2626,7 +2627,7 @@ window.GAME_CONFIG = {
   {
    "level": 26,
    "xpToReach": 1221600,
-   "coinReward": 21000,
+   "coinReward": 4200,
    "specialDeco": null,
    "unlocks": [
     "bf:ideopsis_similis",
@@ -2643,7 +2644,7 @@ window.GAME_CONFIG = {
   {
    "level": 27,
    "xpToReach": 1291800,
-   "coinReward": 22000,
+   "coinReward": 4400,
    "specialDeco": null,
    "unlocks": [
     "dog_labrador",
@@ -2660,7 +2661,7 @@ window.GAME_CONFIG = {
   {
    "level": 28,
    "xpToReach": 1362600,
-   "coinReward": 23000,
+   "coinReward": 4600,
    "specialDeco": null,
    "unlocks": [
     "coffee",
@@ -2678,7 +2679,7 @@ window.GAME_CONFIG = {
   {
    "level": 29,
    "xpToReach": 1434000,
-   "coinReward": 24000,
+   "coinReward": 4800,
    "specialDeco": null,
    "unlocks": [
     "cat_persian",
@@ -2694,7 +2695,7 @@ window.GAME_CONFIG = {
   {
    "level": 30,
    "xpToReach": 1506000,
-   "coinReward": 50000,
+   "coinReward": 10000,
    "specialDeco": "weather_rooster",
    "unlocks": [
     "dog_bulldog",
@@ -2708,7 +2709,7 @@ window.GAME_CONFIG = {
   {
    "level": 31,
    "xpToReach": 1578600,
-   "coinReward": 26000,
+   "coinReward": 5200,
    "specialDeco": null,
    "unlocks": [
     "dog_doberman",
@@ -2723,7 +2724,7 @@ window.GAME_CONFIG = {
   {
    "level": 32,
    "xpToReach": 1651800,
-   "coinReward": 27000,
+   "coinReward": 5400,
    "specialDeco": null,
    "unlocks": [
     "dog_husky",
@@ -2740,7 +2741,7 @@ window.GAME_CONFIG = {
   {
    "level": 33,
    "xpToReach": 1725600,
-   "coinReward": 28000,
+   "coinReward": 5600,
    "specialDeco": null,
    "unlocks": [
     "dog_rottweiler",
@@ -2755,7 +2756,7 @@ window.GAME_CONFIG = {
   {
    "level": 34,
    "xpToReach": 1800000,
-   "coinReward": 29000,
+   "coinReward": 5800,
    "specialDeco": null,
    "unlocks": [
     "dog_golden",
@@ -2771,7 +2772,7 @@ window.GAME_CONFIG = {
   {
    "level": 35,
    "xpToReach": 1875000,
-   "coinReward": 60000,
+   "coinReward": 12000,
    "specialDeco": "hot_air_balloon",
    "unlocks": [
     "bf:kallima_inachus",
@@ -2785,7 +2786,7 @@ window.GAME_CONFIG = {
   {
    "level": 36,
    "xpToReach": 1950600,
-   "coinReward": 31000,
+   "coinReward": 6200,
    "specialDeco": null,
    "unlocks": [
     "dog_malamute",
@@ -2799,7 +2800,7 @@ window.GAME_CONFIG = {
   {
    "level": 37,
    "xpToReach": 2026800,
-   "coinReward": 32000,
+   "coinReward": 6400,
    "specialDeco": null,
    "unlocks": [
     "cat_silvershade",
@@ -2814,7 +2815,7 @@ window.GAME_CONFIG = {
   {
    "level": 38,
    "xpToReach": 2103600,
-   "coinReward": 33000,
+   "coinReward": 6600,
    "specialDeco": null,
    "unlocks": [
     "bf:spindasis_lohita",
@@ -2829,7 +2830,7 @@ window.GAME_CONFIG = {
   {
    "level": 39,
    "xpToReach": 2181000,
-   "coinReward": 34000,
+   "coinReward": 6800,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 45,
@@ -2840,7 +2841,7 @@ window.GAME_CONFIG = {
   {
    "level": 40,
    "xpToReach": 2259000,
-   "coinReward": 70000,
+   "coinReward": 14000,
    "specialDeco": "lighthouse",
    "unlocks": [
     "bf:seseria_formosana",
@@ -2856,7 +2857,7 @@ window.GAME_CONFIG = {
   {
    "level": 41,
    "xpToReach": 2337600,
-   "coinReward": 36000,
+   "coinReward": 7200,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 47,
@@ -2867,7 +2868,7 @@ window.GAME_CONFIG = {
   {
    "level": 42,
    "xpToReach": 2416800,
-   "coinReward": 37000,
+   "coinReward": 7400,
    "specialDeco": null,
    "unlocks": [
     "cat_mainecoon"
@@ -2880,7 +2881,7 @@ window.GAME_CONFIG = {
   {
    "level": 43,
    "xpToReach": 2496600,
-   "coinReward": 38000,
+   "coinReward": 7600,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 49,
@@ -2891,7 +2892,7 @@ window.GAME_CONFIG = {
   {
    "level": 44,
    "xpToReach": 2577000,
-   "coinReward": 39000,
+   "coinReward": 7800,
    "specialDeco": null,
    "unlocks": [
     "block:19"
@@ -2904,7 +2905,7 @@ window.GAME_CONFIG = {
   {
    "level": 45,
    "xpToReach": 2658000,
-   "coinReward": 80000,
+   "coinReward": 16000,
    "specialDeco": "observatory",
    "unlocks": [
     "dog_mastiff"
@@ -2917,7 +2918,7 @@ window.GAME_CONFIG = {
   {
    "level": 46,
    "xpToReach": 2739600,
-   "coinReward": 41000,
+   "coinReward": 8200,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 52,
@@ -2928,7 +2929,7 @@ window.GAME_CONFIG = {
   {
    "level": 47,
    "xpToReach": 2821800,
-   "coinReward": 42000,
+   "coinReward": 8400,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 53,
@@ -2939,7 +2940,7 @@ window.GAME_CONFIG = {
   {
    "level": 48,
    "xpToReach": 2904600,
-   "coinReward": 43000,
+   "coinReward": 8600,
    "specialDeco": null,
    "unlocks": [
     "block:20"
@@ -2952,7 +2953,7 @@ window.GAME_CONFIG = {
   {
    "level": 49,
    "xpToReach": 2988000,
-   "coinReward": 44000,
+   "coinReward": 8800,
    "specialDeco": null,
    "unlocks": [],
    "animalCap": 55,
@@ -2963,7 +2964,7 @@ window.GAME_CONFIG = {
   {
    "level": 50,
    "xpToReach": 3072000,
-   "coinReward": 90000,
+   "coinReward": 18000,
    "specialDeco": "golden_farmhouse",
    "unlocks": [],
    "animalCap": 56,
@@ -2981,147 +2982,147 @@ window.GAME_CONFIG = {
   "wheat": {
    "name": "小麥",
    "category": "crop",
-   "sellPrice": 15
+   "sellPrice": 3
   },
   "tomato": {
    "name": "番茄",
    "category": "crop",
-   "sellPrice": 45
+   "sellPrice": 7
   },
   "potato": {
    "name": "馬鈴薯",
    "category": "crop",
-   "sellPrice": 80
+   "sellPrice": 12
   },
   "corn": {
    "name": "玉米",
    "category": "crop",
-   "sellPrice": 105
+   "sellPrice": 16
   },
   "peanut": {
    "name": "花生",
    "category": "crop",
-   "sellPrice": 150
+   "sellPrice": 23
   },
   "strawberry": {
    "name": "草莓",
    "category": "crop",
-   "sellPrice": 180
+   "sellPrice": 27
   },
   "cabbage": {
    "name": "高麗菜",
    "category": "crop",
-   "sellPrice": 310
+   "sellPrice": 47
   },
   "rice": {
    "name": "水稻",
    "category": "crop",
-   "sellPrice": 510
+   "sellPrice": 77
   },
   "pumpkin": {
    "name": "南瓜",
    "category": "crop",
-   "sellPrice": 580
+   "sellPrice": 87
   },
   "watermelon": {
    "name": "西瓜",
    "category": "crop",
-   "sellPrice": 800
+   "sellPrice": 120
   },
   "sunflower": {
    "name": "向日葵",
    "category": "crop",
-   "sellPrice": 940
+   "sellPrice": 141
   },
   "lemon": {
    "name": "檸檬",
    "category": "fruit",
-   "sellPrice": 120
+   "sellPrice": 18
   },
   "papaya": {
    "name": "木瓜",
    "category": "fruit",
-   "sellPrice": 210
+   "sellPrice": 32
   },
   "mango": {
    "name": "芒果",
    "category": "fruit",
-   "sellPrice": 300
+   "sellPrice": 45
   },
   "banana": {
    "name": "香蕉",
    "category": "fruit",
-   "sellPrice": 380
+   "sellPrice": 57
   },
   "apple": {
    "name": "蘋果",
    "category": "fruit",
-   "sellPrice": 640
+   "sellPrice": 96
   },
   "egg": {
    "name": "雞蛋",
    "category": "product",
-   "sellPrice": 30
+   "sellPrice": 5
   },
   "wool": {
    "name": "羊毛",
    "category": "product",
-   "sellPrice": 120
+   "sellPrice": 18
   },
   "goat_milk": {
    "name": "羊奶",
    "category": "product",
-   "sellPrice": 190
+   "sellPrice": 29
   },
   "cow_milk": {
    "name": "牛奶",
    "category": "product",
-   "sellPrice": 280
+   "sellPrice": 42
   },
   "chicken_meat": {
    "name": "雞肉",
    "category": "meat",
-   "sellPrice": 220
+   "sellPrice": 33
   },
   "mutton": {
    "name": "羊肉",
    "category": "meat",
-   "sellPrice": 1000
+   "sellPrice": 150
   },
   "pork": {
    "name": "豬肉",
    "category": "meat",
-   "sellPrice": 1600
+   "sellPrice": 240
   },
   "beef": {
    "name": "牛肉",
    "category": "meat",
-   "sellPrice": 2600
+   "sellPrice": 390
   },
   "tilapia": {
    "name": "吳郭魚",
    "category": "fish",
-   "sellPrice": 200
+   "sellPrice": 30
   },
   "milkfish": {
    "name": "虱目魚",
    "category": "fish",
-   "sellPrice": 450
+   "sellPrice": 68
   },
   "seabass": {
    "name": "鱸魚",
    "category": "fish",
-   "sellPrice": 1000
+   "sellPrice": 150
   },
   "corn_cake": {
    "name": "玉米餅",
    "category": "feed",
-   "sellPrice": 2
+   "sellPrice": 1
   },
   "fish_feed": {
    "name": "魚飼料",
    "category": "feed",
-   "sellPrice": 2
+   "sellPrice": 1
   },
   "weed": {
    "name": "雜草",
@@ -3141,242 +3142,242 @@ window.GAME_CONFIG = {
   "org_wheat": {
    "name": "有機小麥",
    "category": "crop",
-   "sellPrice": 21,
+   "sellPrice": 3,
    "organicOf": "wheat"
   },
   "org_tomato": {
    "name": "有機番茄",
    "category": "crop",
-   "sellPrice": 63,
+   "sellPrice": 9,
    "organicOf": "tomato"
   },
   "org_potato": {
    "name": "有機馬鈴薯",
    "category": "crop",
-   "sellPrice": 112,
+   "sellPrice": 17,
    "organicOf": "potato"
   },
   "org_corn": {
    "name": "有機玉米",
    "category": "crop",
-   "sellPrice": 147,
+   "sellPrice": 22,
    "organicOf": "corn"
   },
   "org_peanut": {
    "name": "有機花生",
    "category": "crop",
-   "sellPrice": 210,
+   "sellPrice": 32,
    "organicOf": "peanut"
   },
   "org_strawberry": {
    "name": "有機草莓",
    "category": "crop",
-   "sellPrice": 252,
+   "sellPrice": 38,
    "organicOf": "strawberry"
   },
   "org_cabbage": {
    "name": "有機高麗菜",
    "category": "crop",
-   "sellPrice": 434,
+   "sellPrice": 65,
    "organicOf": "cabbage"
   },
   "org_rice": {
    "name": "有機水稻",
    "category": "crop",
-   "sellPrice": 714,
+   "sellPrice": 107,
    "organicOf": "rice"
   },
   "org_pumpkin": {
    "name": "有機南瓜",
    "category": "crop",
-   "sellPrice": 812,
+   "sellPrice": 122,
    "organicOf": "pumpkin"
   },
   "org_watermelon": {
    "name": "有機西瓜",
    "category": "crop",
-   "sellPrice": 1120,
+   "sellPrice": 168,
    "organicOf": "watermelon"
   },
   "org_sunflower": {
    "name": "有機向日葵",
    "category": "crop",
-   "sellPrice": 1316,
+   "sellPrice": 197,
    "organicOf": "sunflower"
   },
   "org_lemon": {
    "name": "有機檸檬",
    "category": "fruit",
-   "sellPrice": 168,
+   "sellPrice": 25,
    "organicOf": "lemon"
   },
   "org_papaya": {
    "name": "有機木瓜",
    "category": "fruit",
-   "sellPrice": 294,
+   "sellPrice": 44,
    "organicOf": "papaya"
   },
   "org_mango": {
    "name": "有機芒果",
    "category": "fruit",
-   "sellPrice": 420,
+   "sellPrice": 63,
    "organicOf": "mango"
   },
   "org_banana": {
    "name": "有機香蕉",
    "category": "fruit",
-   "sellPrice": 532,
+   "sellPrice": 80,
    "organicOf": "banana"
   },
   "org_apple": {
    "name": "有機蘋果",
    "category": "fruit",
-   "sellPrice": 896,
+   "sellPrice": 134,
    "organicOf": "apple"
   },
   "honey_wild": {
    "name": "野蜂蜜",
    "category": "honey",
-   "sellPrice": 20
+   "sellPrice": 3
   },
   "honey_rapeseed": {
    "name": "油菜花蜜",
    "category": "honey",
-   "sellPrice": 40
+   "sellPrice": 6
   },
   "honey_vetch": {
    "name": "紫雲英蜜",
    "category": "honey",
-   "sellPrice": 45
+   "sellPrice": 7
   },
   "honey_hundred": {
    "name": "百花蜜",
    "category": "honey",
-   "sellPrice": 50
+   "sellPrice": 8
   },
   "honey_buckwheat": {
    "name": "蕎麥蜜",
    "category": "honey",
-   "sellPrice": 60
+   "sellPrice": 9
   },
   "honey_lavender": {
    "name": "薰衣草蜜",
    "category": "honey",
-   "sellPrice": 90
+   "sellPrice": 14
   },
   "honey_rose": {
    "name": "玫瑰花蜜",
    "category": "honey",
-   "sellPrice": 120
+   "sellPrice": 18
   },
   "orange": {
    "name": "柳丁",
    "category": "fruit",
-   "sellPrice": 85
+   "sellPrice": 13
   },
   "org_orange": {
    "name": "有機柳丁",
    "category": "fruit",
-   "sellPrice": 119,
+   "sellPrice": 18,
    "organicOf": "orange"
   },
   "peach": {
    "name": "桃子",
    "category": "fruit",
-   "sellPrice": 150
+   "sellPrice": 23
   },
   "org_peach": {
    "name": "有機桃子",
    "category": "fruit",
-   "sellPrice": 210,
+   "sellPrice": 32,
    "organicOf": "peach"
   },
   "persimmon": {
    "name": "柿子",
    "category": "fruit",
-   "sellPrice": 220
+   "sellPrice": 33
   },
   "org_persimmon": {
    "name": "有機柿子",
    "category": "fruit",
-   "sellPrice": 308,
+   "sellPrice": 46,
    "organicOf": "persimmon"
   },
   "lychee": {
    "name": "荔枝",
    "category": "fruit",
-   "sellPrice": 260
+   "sellPrice": 39
   },
   "org_lychee": {
    "name": "有機荔枝",
    "category": "fruit",
-   "sellPrice": 364,
+   "sellPrice": 55,
    "organicOf": "lychee"
   },
   "longan": {
    "name": "龍眼",
    "category": "fruit",
-   "sellPrice": 320
+   "sellPrice": 48
   },
   "org_longan": {
    "name": "有機龍眼",
    "category": "fruit",
-   "sellPrice": 448,
+   "sellPrice": 67,
    "organicOf": "longan"
   },
   "pear": {
    "name": "梨子",
    "category": "fruit",
-   "sellPrice": 340
+   "sellPrice": 51
   },
   "org_pear": {
    "name": "有機梨子",
    "category": "fruit",
-   "sellPrice": 476,
+   "sellPrice": 71,
    "organicOf": "pear"
   },
   "coconut": {
    "name": "椰子",
    "category": "fruit",
-   "sellPrice": 450
+   "sellPrice": 68
   },
   "org_coconut": {
    "name": "有機椰子",
    "category": "fruit",
-   "sellPrice": 630,
+   "sellPrice": 95,
    "organicOf": "coconut"
   },
   "cherry": {
    "name": "櫻桃",
    "category": "fruit",
-   "sellPrice": 560
+   "sellPrice": 84
   },
   "org_cherry": {
    "name": "有機櫻桃",
    "category": "fruit",
-   "sellPrice": 784,
+   "sellPrice": 118,
    "organicOf": "cherry"
   },
   "avocado": {
    "name": "酪梨",
    "category": "fruit",
-   "sellPrice": 720
+   "sellPrice": 108
   },
   "org_avocado": {
    "name": "有機酪梨",
    "category": "fruit",
-   "sellPrice": 1008,
+   "sellPrice": 151,
    "organicOf": "avocado"
   },
   "grape": {
    "name": "葡萄",
    "category": "fruit",
-   "sellPrice": 820
+   "sellPrice": 123
   },
   "org_grape": {
    "name": "有機葡萄",
    "category": "fruit",
-   "sellPrice": 1148,
+   "sellPrice": 172,
    "organicOf": "grape"
   },
   "part_roller": {
@@ -3412,506 +3413,506 @@ window.GAME_CONFIG = {
   "dog_food": {
    "name": "狗飼料",
    "category": "feed",
-   "sellPrice": 4,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "cat_food": {
    "name": "貓飼料",
    "category": "feed",
-   "sellPrice": 3,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "goldfish": {
    "name": "金魚",
    "category": "fish",
-   "sellPrice": 110
+   "sellPrice": 17
   },
   "shrimp": {
    "name": "蝦子",
    "category": "fish",
-   "sellPrice": 150
+   "sellPrice": 23
   },
   "carp": {
    "name": "鯉魚",
    "category": "fish",
-   "sellPrice": 560
+   "sellPrice": 84
   },
   "crab": {
    "name": "螃蟹",
    "category": "fish",
-   "sellPrice": 750
+   "sellPrice": 113
   },
   "piranha": {
    "name": "食人魚",
    "category": "fish",
-   "sellPrice": 1500
+   "sellPrice": 225
   },
   "cat_shark": {
    "name": "貓鯊",
    "category": "fish",
-   "sellPrice": 2600
+   "sellPrice": 390
   },
   "bamboo_shark": {
    "name": "竹鯊",
    "category": "fish",
-   "sellPrice": 3300
+   "sellPrice": 495
   },
   "blacktip_shark": {
    "name": "黑鰭鯊",
    "category": "fish",
-   "sellPrice": 4800
+   "sellPrice": 720
   },
   "hammerhead": {
    "name": "雙髻鯊",
    "category": "fish",
-   "sellPrice": 7600
+   "sellPrice": 1140
   },
   "alfalfa": {
    "name": "苜蓿草",
    "category": "feed",
-   "sellPrice": 2
+   "sellPrice": 1
   },
   "timothy": {
    "name": "提摩西草",
    "category": "feed",
-   "sellPrice": 3
+   "sellPrice": 1
   },
   "oats": {
    "name": "燕麥",
    "category": "crop",
-   "sellPrice": 65
+   "sellPrice": 10
   },
   "org_oats": {
    "name": "有機燕麥",
    "category": "crop",
-   "sellPrice": 91,
+   "sellPrice": 14,
    "organicOf": "oats"
   },
   "barley": {
    "name": "大麥",
    "category": "crop",
-   "sellPrice": 100
+   "sellPrice": 15
   },
   "org_barley": {
    "name": "有機大麥",
    "category": "crop",
-   "sellPrice": 140,
+   "sellPrice": 21,
    "organicOf": "barley"
   },
   "rye": {
    "name": "黑麥",
    "category": "crop",
-   "sellPrice": 155
+   "sellPrice": 23
   },
   "org_rye": {
    "name": "有機黑麥",
    "category": "crop",
-   "sellPrice": 217,
+   "sellPrice": 33,
    "organicOf": "rye"
   },
   "millet": {
    "name": "小米",
    "category": "crop",
-   "sellPrice": 190
+   "sellPrice": 29
   },
   "org_millet": {
    "name": "有機小米",
    "category": "crop",
-   "sellPrice": 266,
+   "sellPrice": 40,
    "organicOf": "millet"
   },
   "sorghum": {
    "name": "高粱",
    "category": "crop",
-   "sellPrice": 315
+   "sellPrice": 47
   },
   "org_sorghum": {
    "name": "有機高粱",
    "category": "crop",
-   "sellPrice": 441,
+   "sellPrice": 66,
    "organicOf": "sorghum"
   },
   "soybean": {
    "name": "黃豆",
    "category": "crop",
-   "sellPrice": 100
+   "sellPrice": 15
   },
   "org_soybean": {
    "name": "有機黃豆",
    "category": "crop",
-   "sellPrice": 140,
+   "sellPrice": 21,
    "organicOf": "soybean"
   },
   "pea": {
    "name": "豌豆",
    "category": "crop",
-   "sellPrice": 85
+   "sellPrice": 13
   },
   "org_pea": {
    "name": "有機豌豆",
    "category": "crop",
-   "sellPrice": 119,
+   "sellPrice": 18,
    "organicOf": "pea"
   },
   "mung_bean": {
    "name": "綠豆",
    "category": "crop",
-   "sellPrice": 150
+   "sellPrice": 23
   },
   "org_mung_bean": {
    "name": "有機綠豆",
    "category": "crop",
-   "sellPrice": 210,
+   "sellPrice": 32,
    "organicOf": "mung_bean"
   },
   "green_bean": {
    "name": "四季豆",
    "category": "crop",
-   "sellPrice": 120
+   "sellPrice": 18
   },
   "org_green_bean": {
    "name": "有機四季豆",
    "category": "crop",
-   "sellPrice": 168,
+   "sellPrice": 25,
    "organicOf": "green_bean"
   },
   "red_bean": {
    "name": "紅豆",
    "category": "crop",
-   "sellPrice": 215
+   "sellPrice": 32
   },
   "org_red_bean": {
    "name": "有機紅豆",
    "category": "crop",
-   "sellPrice": 301,
+   "sellPrice": 45,
    "organicOf": "red_bean"
   },
   "carrot": {
    "name": "胡蘿蔔",
    "category": "crop",
-   "sellPrice": 65
+   "sellPrice": 10
   },
   "org_carrot": {
    "name": "有機胡蘿蔔",
    "category": "crop",
-   "sellPrice": 91,
+   "sellPrice": 14,
    "organicOf": "carrot"
   },
   "sweet_potato": {
    "name": "地瓜",
    "category": "crop",
-   "sellPrice": 210
+   "sellPrice": 32
   },
   "org_sweet_potato": {
    "name": "有機地瓜",
    "category": "crop",
-   "sellPrice": 294,
+   "sellPrice": 44,
    "organicOf": "sweet_potato"
   },
   "daikon": {
    "name": "白蘿蔔",
    "category": "crop",
-   "sellPrice": 175
+   "sellPrice": 26
   },
   "org_daikon": {
    "name": "有機白蘿蔔",
    "category": "crop",
-   "sellPrice": 245,
+   "sellPrice": 37,
    "organicOf": "daikon"
   },
   "beet": {
    "name": "甜菜根",
    "category": "crop",
-   "sellPrice": 280
+   "sellPrice": 42
   },
   "org_beet": {
    "name": "有機甜菜根",
    "category": "crop",
-   "sellPrice": 392,
+   "sellPrice": 59,
    "organicOf": "beet"
   },
   "taro": {
    "name": "芋頭",
    "category": "crop",
-   "sellPrice": 480
+   "sellPrice": 72
   },
   "org_taro": {
    "name": "有機芋頭",
    "category": "crop",
-   "sellPrice": 672,
+   "sellPrice": 101,
    "organicOf": "taro"
   },
   "lettuce": {
    "name": "生菜",
    "category": "crop",
-   "sellPrice": 30
+   "sellPrice": 5
   },
   "org_lettuce": {
    "name": "有機生菜",
    "category": "crop",
-   "sellPrice": 42,
+   "sellPrice": 6,
    "organicOf": "lettuce"
   },
   "spinach": {
    "name": "菠菜",
    "category": "crop",
-   "sellPrice": 50
+   "sellPrice": 8
   },
   "org_spinach": {
    "name": "有機菠菜",
    "category": "crop",
-   "sellPrice": 70,
+   "sellPrice": 11,
    "organicOf": "spinach"
   },
   "bok_choy": {
    "name": "青江菜",
    "category": "crop",
-   "sellPrice": 70
+   "sellPrice": 11
   },
   "org_bok_choy": {
    "name": "有機青江菜",
    "category": "crop",
-   "sellPrice": 98,
+   "sellPrice": 15,
    "organicOf": "bok_choy"
   },
   "napa_cabbage": {
    "name": "大白菜",
    "category": "crop",
-   "sellPrice": 310
+   "sellPrice": 47
   },
   "org_napa_cabbage": {
    "name": "有機大白菜",
    "category": "crop",
-   "sellPrice": 434,
+   "sellPrice": 65,
    "organicOf": "napa_cabbage"
   },
   "cucumber": {
    "name": "小黃瓜",
    "category": "crop",
-   "sellPrice": 120
+   "sellPrice": 18
   },
   "org_cucumber": {
    "name": "有機小黃瓜",
    "category": "crop",
-   "sellPrice": 168,
+   "sellPrice": 25,
    "organicOf": "cucumber"
   },
   "eggplant": {
    "name": "茄子",
    "category": "crop",
-   "sellPrice": 215
+   "sellPrice": 32
   },
   "org_eggplant": {
    "name": "有機茄子",
    "category": "crop",
-   "sellPrice": 301,
+   "sellPrice": 45,
    "organicOf": "eggplant"
   },
   "okra": {
    "name": "秋葵",
    "category": "crop",
-   "sellPrice": 175
+   "sellPrice": 26
   },
   "org_okra": {
    "name": "有機秋葵",
    "category": "crop",
-   "sellPrice": 245,
+   "sellPrice": 37,
    "organicOf": "okra"
   },
   "bell_pepper": {
    "name": "甜椒",
    "category": "crop",
-   "sellPrice": 305
+   "sellPrice": 46
   },
   "org_bell_pepper": {
    "name": "有機甜椒",
    "category": "crop",
-   "sellPrice": 427,
+   "sellPrice": 64,
    "organicOf": "bell_pepper"
   },
   "chili": {
    "name": "辣椒",
    "category": "crop",
-   "sellPrice": 400
+   "sellPrice": 60
   },
   "org_chili": {
    "name": "有機辣椒",
    "category": "crop",
-   "sellPrice": 560,
+   "sellPrice": 84,
    "organicOf": "chili"
   },
   "muskmelon": {
    "name": "香瓜",
    "category": "crop",
-   "sellPrice": 540
+   "sellPrice": 81
   },
   "org_muskmelon": {
    "name": "有機香瓜",
    "category": "crop",
-   "sellPrice": 756,
+   "sellPrice": 113,
    "organicOf": "muskmelon"
   },
   "honeydew": {
    "name": "哈密瓜",
    "category": "crop",
-   "sellPrice": 840
+   "sellPrice": 126
   },
   "org_honeydew": {
    "name": "有機哈密瓜",
    "category": "crop",
-   "sellPrice": 1176,
+   "sellPrice": 176,
    "organicOf": "honeydew"
   },
   "sugarcane": {
    "name": "甘蔗",
    "category": "crop",
-   "sellPrice": 1230
+   "sellPrice": 185
   },
   "org_sugarcane": {
    "name": "有機甘蔗",
    "category": "crop",
-   "sellPrice": 1722,
+   "sellPrice": 258,
    "organicOf": "sugarcane"
   },
   "cotton": {
    "name": "棉花",
    "category": "crop",
-   "sellPrice": 1115
+   "sellPrice": 167
   },
   "org_cotton": {
    "name": "有機棉花",
    "category": "crop",
-   "sellPrice": 1561,
+   "sellPrice": 234,
    "organicOf": "cotton"
   },
   "tea": {
    "name": "茶樹",
    "category": "crop",
-   "sellPrice": 1580
+   "sellPrice": 237
   },
   "org_tea": {
    "name": "有機茶樹",
    "category": "crop",
-   "sellPrice": 2212,
+   "sellPrice": 332,
    "organicOf": "tea"
   },
   "coffee": {
    "name": "咖啡",
    "category": "crop",
-   "sellPrice": 1770
+   "sellPrice": 266
   },
   "org_coffee": {
    "name": "有機咖啡",
    "category": "crop",
-   "sellPrice": 2478,
+   "sellPrice": 372,
    "organicOf": "coffee"
   },
   "mint": {
    "name": "薄荷",
    "category": "crop",
-   "sellPrice": 95
+   "sellPrice": 14
   },
   "org_mint": {
    "name": "有機薄荷",
    "category": "crop",
-   "sellPrice": 133,
+   "sellPrice": 20,
    "organicOf": "mint"
   },
   "basil": {
    "name": "羅勒",
    "category": "crop",
-   "sellPrice": 130
+   "sellPrice": 20
   },
   "org_basil": {
    "name": "有機羅勒",
    "category": "crop",
-   "sellPrice": 182,
+   "sellPrice": 27,
    "organicOf": "basil"
   },
   "thyme": {
    "name": "百里香",
    "category": "crop",
-   "sellPrice": 240
+   "sellPrice": 36
   },
   "org_thyme": {
    "name": "有機百里香",
    "category": "crop",
-   "sellPrice": 336,
+   "sellPrice": 50,
    "organicOf": "thyme"
   },
   "rosemary": {
    "name": "迷迭香",
    "category": "crop",
-   "sellPrice": 295
+   "sellPrice": 44
   },
   "org_rosemary": {
    "name": "有機迷迭香",
    "category": "crop",
-   "sellPrice": 413,
+   "sellPrice": 62,
    "organicOf": "rosemary"
   },
   "sage": {
    "name": "鼠尾草",
    "category": "crop",
-   "sellPrice": 365
+   "sellPrice": 55
   },
   "org_sage": {
    "name": "有機鼠尾草",
    "category": "crop",
-   "sellPrice": 511,
+   "sellPrice": 77,
    "organicOf": "sage"
   },
   "feather": {
    "name": "羽毛",
    "category": "product",
-   "sellPrice": 70
+   "sellPrice": 11
   },
   "duck_meat": {
    "name": "鴨肉",
    "category": "meat",
-   "sellPrice": 480
+   "sellPrice": 72
   },
   "goose_meat": {
    "name": "鵝肉",
    "category": "meat",
-   "sellPrice": 1050
+   "sellPrice": 158
   },
   "honey_spring": {
    "name": "春花蜜",
    "category": "honey",
-   "sellPrice": 60
+   "sellPrice": 9
   },
   "honey_summer": {
    "name": "夏花蜜",
    "category": "honey",
-   "sellPrice": 65
+   "sellPrice": 10
   },
   "honey_autumn": {
    "name": "秋花蜜",
    "category": "honey",
-   "sellPrice": 70
+   "sellPrice": 11
   },
   "honey_winter": {
    "name": "冬花蜜",
    "category": "honey",
-   "sellPrice": 80
+   "sellPrice": 12
   },
   "bird_food": {
    "name": "鳥飼料",
    "category": "feed",
-   "sellPrice": 3,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "wood": {
    "name": "木材",
    "category": "buildMat",
-   "sellPrice": 3,
+   "sellPrice": 1,
    "store": "material_shed"
   },
   "stone": {
    "name": "石材",
    "category": "buildMat",
-   "sellPrice": 3,
+   "sellPrice": 1,
    "store": "material_shed"
   },
   "soil": {
@@ -3923,19 +3924,19 @@ window.GAME_CONFIG = {
   "iron_ore": {
    "name": "鐵礦",
    "category": "buildMat",
-   "sellPrice": 15,
+   "sellPrice": 2,
    "store": "material_shed"
   },
   "copper_ore": {
    "name": "銅礦",
    "category": "buildMat",
-   "sellPrice": 20,
+   "sellPrice": 3,
    "store": "material_shed"
   },
   "crystal": {
    "name": "水晶",
    "category": "buildMat",
-   "sellPrice": 60,
+   "sellPrice": 9,
    "store": "material_shed",
    "legacy242": "水晶拆成紫水晶、粉晶、黃水晶（v2.42），這個 id 不再產生"
   },
@@ -3967,101 +3968,245 @@ window.GAME_CONFIG = {
   "coal": {
    "name": "煤礦",
    "category": "buildMat",
-   "sellPrice": 8,
+   "sellPrice": 1,
    "store": "material_shed"
   },
   "amethyst": {
    "name": "紫水晶",
    "category": "buildMat",
-   "sellPrice": 60,
+   "sellPrice": 9,
    "store": "material_shed"
   },
   "rose_quartz": {
    "name": "粉晶",
    "category": "buildMat",
-   "sellPrice": 60,
+   "sellPrice": 9,
    "store": "material_shed"
   },
   "citrine": {
    "name": "黃水晶",
    "category": "buildMat",
-   "sellPrice": 60,
+   "sellPrice": 9,
    "store": "material_shed"
   },
   "smoky_quartz": {
    "name": "茶晶",
    "category": "buildMat",
-   "sellPrice": 60,
+   "sellPrice": 9,
    "store": "material_shed"
   },
   "duck_egg": {
    "name": "鴨蛋",
    "category": "product",
-   "sellPrice": 45
+   "sellPrice": 7
   },
   "rabbit_meat": {
    "name": "兔肉",
    "category": "meat",
-   "sellPrice": 420
+   "sellPrice": 63
   },
   "angora_wool": {
    "name": "兔毛",
    "category": "product",
-   "sellPrice": 160
+   "sellPrice": 24
   },
   "alpaca_fiber": {
    "name": "駝毛",
    "category": "product",
-   "sellPrice": 420
+   "sellPrice": 63
   },
   "ostrich_meat": {
    "name": "鴕鳥肉",
    "category": "meat",
-   "sellPrice": 4600
+   "sellPrice": 690
   },
   "bug_jelly": {
    "name": "昆蟲果凍",
    "category": "feed",
-   "sellPrice": 2,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "frozen_mouse": {
    "name": "冷凍小鼠",
    "category": "feed",
-   "sellPrice": 5,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "treat_bone": {
    "name": "狗骨頭",
    "category": "feed",
-   "sellPrice": 10,
+   "sellPrice": 2,
    "shopOnly": true
   },
   "treat_fish": {
    "name": "小魚乾",
    "category": "feed",
-   "sellPrice": 8,
+   "sellPrice": 1,
    "shopOnly": true
   },
   "treat_millet": {
    "name": "小米穗",
    "category": "feed",
-   "sellPrice": 6,
+   "sellPrice": 1,
    "shopOnly": true
+  },
+  "plank": {
+   "name": "木板",
+   "category": "factoryGood",
+   "sellPrice": 14,
+   "orderPrice": 25,
+   "xp": 7,
+   "store": "factory",
+   "icon": "ui_prod_plank",
+   "rawValue": 4,
+   "procMinutes": 15,
+   "since": "2.70"
+  },
+  "stick": {
+   "name": "木條",
+   "category": "factoryGood",
+   "sellPrice": 8,
+   "orderPrice": 15,
+   "xp": 4,
+   "store": "factory",
+   "icon": "ui_prod_stick",
+   "rawValue": 2,
+   "procMinutes": 10,
+   "since": "2.70"
+  },
+  "charcoal": {
+   "name": "木炭",
+   "category": "factoryGood",
+   "sellPrice": 20,
+   "orderPrice": 38,
+   "xp": 10,
+   "store": "factory",
+   "icon": "ui_prod_charcoal",
+   "rawValue": 3,
+   "procMinutes": 30,
+   "since": "2.70"
+  },
+  "brick": {
+   "name": "石磚",
+   "category": "factoryGood",
+   "sellPrice": 18,
+   "orderPrice": 33,
+   "xp": 9,
+   "store": "factory",
+   "icon": "ui_prod_brick",
+   "rawValue": 5,
+   "procMinutes": 20,
+   "since": "2.70"
+  },
+  "glass": {
+   "name": "玻璃",
+   "category": "factoryGood",
+   "sellPrice": 21,
+   "orderPrice": 40,
+   "xp": 10,
+   "store": "factory",
+   "icon": "ui_prod_glass",
+   "rawValue": 4,
+   "procMinutes": 30,
+   "since": "2.70"
+  },
+  "iron_ingot": {
+   "name": "鐵錠",
+   "category": "factoryGood",
+   "sellPrice": 26,
+   "orderPrice": 48,
+   "xp": 13,
+   "store": "factory",
+   "icon": "ui_prod_iron_ingot",
+   "rawValue": 7,
+   "procMinutes": 30,
+   "since": "2.70"
+  },
+  "copper_ingot": {
+   "name": "銅錠",
+   "category": "factoryGood",
+   "sellPrice": 31,
+   "orderPrice": 56,
+   "xp": 16,
+   "store": "factory",
+   "icon": "ui_prod_copper_ingot",
+   "rawValue": 10,
+   "procMinutes": 30,
+   "since": "2.70"
+  },
+  "steel": {
+   "name": "鋼材",
+   "category": "factoryGood",
+   "sellPrice": 86,
+   "orderPrice": 162,
+   "xp": 43,
+   "store": "factory",
+   "icon": "ui_prod_steel",
+   "rawValue": 16,
+   "procMinutes": 120,
+   "since": "2.70"
+  },
+  "jewel_amethyst": {
+   "name": "紫水晶飾品",
+   "category": "factoryGood",
+   "sellPrice": 59,
+   "orderPrice": 107,
+   "xp": 30,
+   "store": "factory",
+   "icon": "ui_prod_amethyst",
+   "rawValue": 18,
+   "procMinutes": 60,
+   "since": "2.70"
+  },
+  "jewel_rose_quartz": {
+   "name": "粉晶飾品",
+   "category": "factoryGood",
+   "sellPrice": 59,
+   "orderPrice": 107,
+   "xp": 30,
+   "store": "factory",
+   "icon": "ui_prod_rosequartz",
+   "rawValue": 18,
+   "procMinutes": 60,
+   "since": "2.70"
+  },
+  "jewel_citrine": {
+   "name": "黃水晶飾品",
+   "category": "factoryGood",
+   "sellPrice": 59,
+   "orderPrice": 107,
+   "xp": 30,
+   "store": "factory",
+   "icon": "ui_prod_citrine",
+   "rawValue": 18,
+   "procMinutes": 60,
+   "since": "2.70"
+  },
+  "jewel_smoky_quartz": {
+   "name": "茶晶飾品",
+   "category": "factoryGood",
+   "sellPrice": 59,
+   "orderPrice": 107,
+   "xp": 30,
+   "store": "factory",
+   "icon": "ui_prod_smoky",
+   "rawValue": 18,
+   "procMinutes": 60,
+   "since": "2.70"
   }
  },
  "feedShop": {
-  "pasture": 4,
-  "corn_cake": 6,
-  "fish_feed": 5,
-  "dog_food": 8,
-  "cat_food": 6,
-  "bird_food": 6,
-  "bug_jelly": 5,
-  "frozen_mouse": 20,
-  "treat_bone": 30,
-  "treat_fish": 25,
-  "treat_millet": 20
+  "pasture": 1,
+  "corn_cake": 2,
+  "fish_feed": 2,
+  "dog_food": 2,
+  "cat_food": 2,
+  "bird_food": 2,
+  "bug_jelly": 2,
+  "frozen_mouse": 6,
+  "treat_bone": 9,
+  "treat_fish": 8,
+  "treat_millet": 6
  },
  "machines": {
   "corn_cake_machine": {
@@ -4828,7 +4973,88 @@ window.GAME_CONFIG = {
    ],
    "fullBubble": true,
    "storable": true,
-   "movable": true
+   "movable": true,
+   "shapes270": {
+    "order": [
+     "b2",
+     "lx",
+     "ly",
+     "s1"
+    ],
+    "b2": {
+     "name": "大倉庫",
+     "size": [
+      2,
+      2
+     ],
+     "sprite": "barn",
+     "icon": "ui_barn",
+     "cons": {
+      "H": 44.8,
+      "arm": 46,
+      "tower": 1.45,
+      "cols": 4,
+      "lv": 3,
+      "bubble": 67,
+      "glow": 116
+     }
+    },
+    "lx": {
+     "name": "長倉庫（往右下）",
+     "size": [
+      2,
+      1
+     ],
+     "sprite": "barn12x",
+     "icon": "ui_barn12x",
+     "cons": {
+      "H": 40,
+      "arm": 40,
+      "tower": 1.5,
+      "cols": 4,
+      "lv": 3,
+      "bubble": 64,
+      "glow": 104
+     }
+    },
+    "ly": {
+     "name": "長倉庫（往左下）",
+     "size": [
+      1,
+      2
+     ],
+     "sprite": "barn12y",
+     "icon": "ui_barn12y",
+     "cons": {
+      "H": 40,
+      "arm": 40,
+      "tower": 1.5,
+      "cols": 4,
+      "lv": 3,
+      "bubble": 64,
+      "glow": 104
+     }
+    },
+    "s1": {
+     "name": "小倉庫",
+     "size": [
+      1,
+      1
+     ],
+     "sprite": "barn11",
+     "icon": "ui_barn11",
+     "cons": {
+      "H": 30,
+      "arm": 26,
+      "tower": 1.55,
+      "cols": 2,
+      "lv": 2,
+      "bubble": 50,
+      "glow": 78
+     }
+    },
+    "note": "v2.70：農產倉庫可以換成 2×2／1×2（兩個方向）／1×1，容量照擴充算、跟造型無關，換造型免費；以最前面那一格為準，新造型要的格子要是空的；擴充施工中不能換。存檔 S.barnShape270（全農場一間倉庫）"
+   }
   },
   "shed": {
    "name": "飾品倉庫",
@@ -5048,6 +5274,43 @@ window.GAME_CONFIG = {
    "slotsMax": 1,
    "baseMax": 6,
    "note": "v2.45.1：一座充一台、不能擴充，最多 6 座（跟一般充電站、停機坪、掃地基座的各 3 座分開算）；機器人可以比充電樁多（輪流充電），自己那座島有重型充電樁就會出門；預設用農場電力，耗電是一般機器人的 3 倍"
+  },
+  "shop": {
+   "name": "浮島雜貨店",
+   "size": [
+    1,
+    1
+   ],
+   "limit": 1,
+   "cost": 0,
+   "opens": "shop",
+   "sellable": false,
+   "storable": true,
+   "movable": true,
+   "startIn": "decoStorage",
+   "note": "原本倉庫裡的「飼料商店」。全部只有一間（不是每座島一間），一開始在倉庫（裝飾倉庫），可以放到任何一座島；點店舖就進去買東西。倉庫裡原本的飼料商店分頁拿掉；店還在倉庫時，裝飾倉庫那張卡片有「進去逛逛」。自動買飼料、餵食機器人不用放店也照常會買。賣的東西照 feedShop"
+  },
+  "pump_station": {
+   "name": "抽水站",
+   "size": [
+    1,
+    1
+   ],
+   "limit": 99,
+   "perMapLimit": 2,
+   "cost": 2000,
+   "unlockLevel": 6,
+   "buyWith": "build",
+   "sellable": true,
+   "sellRate": 0.5,
+   "storable": true,
+   "movable": true,
+   "dropsPerSecond": {
+    "river": 4,
+    "well": 2
+   },
+   "kwhPerDrop": 0.0002,
+   "note": "放在河格或挖的水井旁（上下左右）；水塔低於補水線（不自動補＝100%）時先抽免費的水，抽水站不夠快或停機才用自來水；用農場電力（farmPump），沒電就停；旁邊是水井時抽井裡存的水；下雨時不抽"
   }
  },
  "weatherDolls": {
@@ -6001,16 +6264,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 2,
-      "cost": 80
+      "cost": 24
      },
      {
       "hours": 12,
-      "cost": 300,
+      "cost": 90,
       "unlock": "rent_snow_1"
      },
      {
       "hours": 24,
-      "cost": 600,
+      "cost": 180,
       "unlock": "rent_snow_2"
      }
     ],
@@ -6053,16 +6316,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 2,
-      "cost": 40
+      "cost": 12
      },
      {
       "hours": 12,
-      "cost": 150,
+      "cost": 45,
       "unlock": "rent_sweep_1"
      },
      {
       "hours": 24,
-      "cost": 320,
+      "cost": 96,
       "unlock": "rent_sweep_2"
      }
     ],
@@ -6104,16 +6367,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 120
+      "cost": 36
      },
      {
       "hours": 12,
-      "cost": 400,
+      "cost": 120,
       "unlock": "rent_poop_1"
      },
      {
       "hours": 24,
-      "cost": 900,
+      "cost": 270,
       "unlock": "rent_poop_2"
      }
     ],
@@ -6159,16 +6422,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 150
+      "cost": 45
      },
      {
       "hours": 12,
-      "cost": 500,
+      "cost": 150,
       "unlock": "rent_honey_1"
      },
      {
       "hours": 24,
-      "cost": 1000,
+      "cost": 300,
       "unlock": "rent_honey_2"
      }
     ],
@@ -6208,16 +6471,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 80
+      "cost": 24
      },
      {
       "hours": 12,
-      "cost": 300,
+      "cost": 90,
       "unlock": "rent_wellbot_1"
      },
      {
       "hours": 24,
-      "cost": 600,
+      "cost": 180,
       "unlock": "rent_wellbot_2"
      }
     ],
@@ -6261,16 +6524,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 80
+      "cost": 24
      },
      {
       "hours": 12,
-      "cost": 300,
+      "cost": 90,
       "unlock": "rent_trashbot_1"
      },
      {
       "hours": 24,
-      "cost": 600,
+      "cost": 180,
       "unlock": "rent_trashbot_2"
      }
     ],
@@ -6314,16 +6577,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 80
+      "cost": 24
      },
      {
       "hours": 12,
-      "cost": 300,
+      "cost": 90,
       "unlock": "rent_recyclebot_1"
      },
      {
       "hours": 24,
-      "cost": 600,
+      "cost": 180,
       "unlock": "rent_recyclebot_2"
      }
     ],
@@ -6375,16 +6638,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 250
+      "cost": 75
      },
      {
       "hours": 12,
-      "cost": 800,
+      "cost": 240,
       "unlock": "rent_lumber_1"
      },
      {
       "hours": 24,
-      "cost": 1600,
+      "cost": 480,
       "unlock": "rent_lumber_2"
      }
     ],
@@ -6443,16 +6706,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 300
+      "cost": 90
      },
      {
       "hours": 12,
-      "cost": 900,
+      "cost": 270,
       "unlock": "rent_mine_1"
      },
      {
       "hours": 24,
-      "cost": 1800,
+      "cost": 540,
       "unlock": "rent_mine_2"
      }
     ],
@@ -6511,16 +6774,16 @@ window.GAME_CONFIG = {
     "rent": [
      {
       "hours": 4,
-      "cost": 200
+      "cost": 60
      },
      {
       "hours": 12,
-      "cost": 700,
+      "cost": 210,
       "unlock": "rent_grade_1"
      },
      {
       "hours": 24,
-      "cost": 1400,
+      "cost": 420,
       "unlock": "rent_grade_2"
      }
     ],
@@ -8220,7 +8483,8 @@ window.GAME_CONFIG = {
      "icon": "ui_water_drop",
      "ids": [
       "well",
-      "water_tower_extra"
+      "water_tower_extra",
+      "pump_station"
      ]
     },
     {
@@ -8962,12 +9226,19 @@ window.GAME_CONFIG = {
    "now": "現在"
   },
   "v2543": {
-   "note": "v2.54.3 修正。markSeconds：「在地圖上標出要過的軌道」閃幾秒；herb.radius：香草驅蟲半徑（1 = 3×3，0 = 只有自己那格，-1 = 關掉附近）；poultry：算「家禽」的動物，其他算家畜",
+   "note": "v2.54.3 修正。markSeconds：「在地圖上標出要過的軌道」閃幾秒；herb.radius：香草驅蟲半徑（1 = 3×3，0 = 只有自己那格，-1 = 關掉附近）；poultry：算「家禽」的動物，其他算家畜；herb.radiusBy：每種香草自己的半徑（v2.70，玩家 2026-11-30：薄荷 2、羅勒 2、百里香 3、迷迭香 3、鼠尾草 4），沒寫的用 radius",
    "markSeconds": 12,
    "herb": {
     "enabled": true,
     "radius": 1,
-    "trayLine": true
+    "trayLine": true,
+    "radiusBy": {
+     "mint": 2,
+     "basil": 2,
+     "thyme": 3,
+     "rosemary": 3,
+     "sage": 4
+    }
    },
    "poultry": [
     "egg_hen",
@@ -10042,7 +10313,7 @@ window.GAME_CONFIG = {
      "sweep"
     ],
     "lifeWorkHours": 120,
-    "price": 40,
+    "price": 12,
     "waste": "general",
     "wasteBags": 0.2
    },
@@ -10052,7 +10323,7 @@ window.GAME_CONFIG = {
      "sweep"
     ],
     "lifeWorkHours": 60,
-    "price": 15,
+    "price": 5,
     "waste": "general",
     "wasteBags": 0.1
    },
@@ -10062,7 +10333,7 @@ window.GAME_CONFIG = {
      "sweeper_dock"
     ],
     "lifeCleans": 40,
-    "price": 8,
+    "price": 2,
     "waste": "general",
     "wasteBags": 0.5
    },
@@ -10077,7 +10348,7 @@ window.GAME_CONFIG = {
      "recyclebot"
     ],
     "lifeWorkHours": 240,
-    "price": 50,
+    "price": 15,
     "waste": "recycle",
     "wasteBags": 0.3
    },
@@ -10088,7 +10359,7 @@ window.GAME_CONFIG = {
      "honey"
     ],
     "lifeWorkHours": 200,
-    "price": 60,
+    "price": 18,
     "waste": "recycle",
     "wasteBags": 0.3
    },
@@ -10098,7 +10369,7 @@ window.GAME_CONFIG = {
      "lumber"
     ],
     "lifeWorkHours": 20,
-    "price": 150,
+    "price": 45,
     "waste": "recycle",
     "wasteBags": 0.3,
     "manualSwap": true
@@ -10109,7 +10380,7 @@ window.GAME_CONFIG = {
      "mine"
     ],
     "lifeWorkHours": 20,
-    "price": 250,
+    "price": 75,
     "waste": "recycle",
     "wasteBags": 0.3,
     "manualSwap": true
@@ -10120,7 +10391,7 @@ window.GAME_CONFIG = {
      "grade"
     ],
     "lifeWorkHours": 30,
-    "price": 100,
+    "price": 30,
     "waste": "recycle",
     "wasteBags": 0.3,
     "manualSwap": true
@@ -11514,7 +11785,7 @@ window.GAME_CONFIG = {
     "add": 1,
     "unit": "隻",
     "price": 3000,
-    "mult": 1.6,
+    "mult": 1.3,
     "max": 10
    },
    "pool": {
@@ -11522,7 +11793,7 @@ window.GAME_CONFIG = {
     "add": 2,
     "unit": "格",
     "price": 2000,
-    "mult": 1.5,
+    "mult": 1.3,
     "max": 10,
     "needs": "fish_pool"
    },
@@ -11531,7 +11802,7 @@ window.GAME_CONFIG = {
     "add": 3,
     "unit": "格",
     "price": 3000,
-    "mult": 1.5,
+    "mult": 1.3,
     "max": 10,
     "needs": "greenhouse"
    },
@@ -11570,11 +11841,11 @@ window.GAME_CONFIG = {
  },
  "achievements": {
   "tierRewards": {
-   "bronze": 200,
-   "silver": 1000,
-   "gold": 5000,
-   "platinum": 20000,
-   "single": 5000
+   "bronze": 20,
+   "silver": 100,
+   "gold": 500,
+   "platinum": 2000,
+   "single": 500
   },
   "tierNames": {
    "bronze": "銅",
@@ -13339,6 +13610,46 @@ window.GAME_CONFIG = {
     ],
     "desc": "累計得到煤礦份數",
     "since": "2.42"
+   },
+   {
+    "id": "tut_newbie",
+    "name": "新手",
+    "group": "教學",
+    "stat": "tutNewbie",
+    "tiers": null,
+    "noCoins": true,
+    "desc": "完成第一次玩的新手教學",
+    "since": "2.70"
+   },
+   {
+    "id": "tut_factory",
+    "name": "實習結業",
+    "group": "教學",
+    "stat": "tutFactory",
+    "tiers": null,
+    "noCoins": true,
+    "desc": "完成加工廠實習",
+    "since": "2.70"
+   },
+   {
+    "id": "tut_pick",
+    "name": "撿貨實習",
+    "group": "教學",
+    "stat": "tutPick",
+    "tiers": null,
+    "noCoins": true,
+    "desc": "完成物流人工撿單模擬實習",
+    "since": "2.70"
+   },
+   {
+    "id": "tut_rail",
+    "name": "鐵道練習",
+    "group": "教學",
+    "stat": "tutRail",
+    "tiers": null,
+    "noCoins": true,
+    "desc": "完成鐵道練習場",
+    "since": "2.70"
    }
   ],
   "badgeSources227": {
@@ -15137,7 +15448,7 @@ window.GAME_CONFIG = {
     "river": true,
     "noFry": true,
     "name": "香魚",
-    "harvestPerTile": 320,
+    "harvestPerTile": 48,
     "xpPerTile": 22,
     "stageFeedQtyPerTile": 2,
     "swimScale": 1.8,
@@ -15155,7 +15466,7 @@ window.GAME_CONFIG = {
     "river": true,
     "noFry": true,
     "name": "鮭魚",
-    "harvestPerTile": 600,
+    "harvestPerTile": 90,
     "xpPerTile": 40,
     "stageFeedQtyPerTile": 3,
     "swimScale": 2.0,
@@ -15173,7 +15484,7 @@ window.GAME_CONFIG = {
     "river": true,
     "noFry": true,
     "name": "鰻魚",
-    "harvestPerTile": 900,
+    "harvestPerTile": 135,
     "xpPerTile": 60,
     "stageFeedQtyPerTile": 3,
     "swimScale": 1.8,
@@ -15197,7 +15508,7 @@ window.GAME_CONFIG = {
     "river": true,
     "noFry": true,
     "name": "扇貝",
-    "harvestPerTile": 380,
+    "harvestPerTile": 57,
     "xpPerTile": 26,
     "stageFeedQtyPerTile": 2,
     "swimScale": 1.6,
@@ -15216,7 +15527,7 @@ window.GAME_CONFIG = {
     "river": true,
     "noFry": true,
     "name": "蛤",
-    "harvestPerTile": 180,
+    "harvestPerTile": 27,
     "xpPerTile": 12,
     "stageFeedQtyPerTile": 1,
     "swimScale": 1.6,
@@ -15252,7 +15563,11 @@ window.GAME_CONFIG = {
     "clam": 20
    },
    "matureSellRate": 0.5,
-   "note": "天然或玩家挖的河都算，相連的河格至少 minCells 格才有；每條河最多 河格數 × perCell 隻，少於上限時每 spawnHours 小時多一隻幼體（種類照 weights）；在河裡每階段 riverStageHours 小時，冬天／下雪 × winterRate，一樣看得到、撈得到；撈到成熟的可以直接賣（魚池收成價 × matureSellRate）；河被填到不足 minCells 格時野生水產消失；不會游進瀑布那格"
+   "note": "天然或玩家挖的河都算，相連的河格至少 minCells 格才有；每條河最多 河格數 × perCell 隻，少於上限時每 spawnHours 小時多一隻幼體（種類照 weights）；在河裡每階段 riverStageHours 小時，冬天／下雪 × winterRate，一樣看得到、撈得到；撈到成熟的可以直接賣（魚池收成價 × matureSellRate）；河被填到不足 minCells 格時野生水產消失；不會游進瀑布那格",
+   "segments": {
+    "on": true,
+    "note": "河照直線分段：每格看橫向、直向連著的河格哪邊長就算哪個方向，同方向相連的格子是一段；不到 minCells 格的段併到相鄰最大的段。每段各自算上限、冒幼體、撈魚"
+   }
   },
   "catch": {
    "dailyTries": 10,
@@ -15294,7 +15609,19 @@ window.GAME_CONFIG = {
     "swing": 8,
     "note": "v2.60.1（玩家 2026-11-08：點一下就收穫太容易；距離不好懂，改算次數）：扇貝、蛤埋在河底沙裡（畫面下方 sandHeight 點高），看不到，只會偶爾冒泡；在沙上按住、在貝 radius 點內來回摸 times 次（去＋回＝1 次，每一下至少滑 swing 點）才摸到；放開沒摸到也算一次"
    },
-   "note": "河流面板「撈魚」→ 撈魚畫面：手指／滑鼠在水裡滑一下＝撈一次（算一次 dailyTries），網子泡在水裡超過 soakSeconds 秒變軟、滑太快（px/秒 > fastSwipe）容易破、魚進到網框 hitRadius 內就進網、放開就撈起來，在網裡待太久會溜走（difficulty.escape）；破網機率加 difficulty（階段、鰻魚滑、鮭魚大）；一張網沒破可以繼續撈；扇貝、蛤埋在河底沙裡，在沙上同一個地方來回摸 4 次才算（shellRub.times），不用網子、一樣算次數；撈到的進倉庫「魚苗」（保留階段，魚池空格放魚苗時選，免費）"
+   "note": "河流面板「撈魚」→ 撈魚畫面：手指／滑鼠在水裡滑一下＝撈一次（算一次 dailyTries），網子泡在水裡超過 soakSeconds 秒變軟、滑太快（px/秒 > fastSwipe）容易破、魚進到網框 hitRadius 內就進網、放開就撈起來，在網裡待太久會溜走（difficulty.escape）；破網機率加 difficulty（階段、鰻魚滑、鮭魚大）；一張網沒破可以繼續撈；扇貝、蛤埋在河底沙裡，在沙上同一個地方來回摸 4 次才算（shellRub.times），不用網子、一樣算次數；撈到的進倉庫「魚苗」（保留階段，魚池空格放魚苗時選，免費）",
+   "extraTry": {
+    "price": 20,
+    "step": 10,
+    "maxPerDay": 10,
+    "note": "今天的撈魚次數用完時，用金幣一次加買 1 次；第 n 次（從 0 算）價錢＝price＋step×n；每天最多 maxPerDay 次，隔天歸零"
+   },
+   "explore": {
+    "perFish": 12,
+    "min": 60,
+    "maxPerDay": 10,
+    "note": "這一段河沒有野生水產時，用金幣探索：立刻補滿這一段（上限＝格數×perCell，階段隨機）；價錢＝補進來的隻數×perFish，最少 min；每座島每天最多 maxPerDay 次"
+   }
   },
   "waterfall": {
    "one": true,
@@ -15327,7 +15654,17 @@ window.GAME_CONFIG = {
    "noTries": "今天的次數用完了，明天再來",
    "setFall": "設成瀑布",
    "offFall": "關掉瀑布",
-   "onFall": "打開瀑布（設在這裡）"
+   "onFall": "打開瀑布（設在這裡）",
+   "segHead": "這一段河（{n} 格）",
+   "segNote": "河在轉彎的地方分成不同段，每段各自有自己的魚苗和貝",
+   "buyTry": "加買 1 次 {p}",
+   "buyTryLeft": "今天還能加買 {n} 次",
+   "buyTryMax": "今天加買的次數也用完了，明天再來",
+   "noTries2": "今天的次數用完了：可以用金幣加買（下面的按鈕）",
+   "explore": "用金幣探索 {p}",
+   "exploreHint": "這一段河的水產都撈完了。探索一下，馬上補滿（今天這座島還能探索 {n} 次）",
+   "exploreMax": "今天這座島探索 10 次了，明天再來",
+   "exploreDone": "探索到 {n} 隻野生水產！"
   }
  },
  "terrain2601": {
@@ -15903,11 +16240,12 @@ window.GAME_CONFIG = {
   },
   "effects": {
    "lady": {
-    "area": 3,
+    "area": 5,
     "noPestHours": 24,
     "except": [
      "twentyeight"
-    ]
+    ],
+    "note": "v2.70：5×5，範圍跟著瓢蟲走（放生後 noPestHours 小時內有效）"
    },
    "twentyeight": {
     "eatsCrops": [
@@ -15961,6 +16299,18 @@ window.GAME_CONFIG = {
     "note": "v2.67：抓到蜻蜓不顯示「放進飼育箱」，改成免費「養水蠆」：在這座島最近的魚池空格／河格放 1 隻同種水蠆；都沒有空位就收進倉庫「撈網與河鮮」（存檔 bug261.nst），之後在「昆蟲 · 蜻蜓」選那一種先用倉庫的（免費）"
    },
    "mapSize267": "整隻寬 12～17 世界 px（原本 23～34 的一半），art/v264_79.py"
+  },
+  "roam270": {
+   "hopSeconds": [
+    20,
+    45
+   ],
+   "walkSeconds": 1.6,
+   "flyTiles": 3,
+   "flySeconds": 2.2,
+   "skipGroups": [],
+   "skipDragonfly": true,
+   "note": "v2.70：放生的昆蟲在島上到處爬：每 hopSeconds 秒（隨機）往旁邊挪一格，walkSeconds 秒爬過去；不停在鐵軌、建築、機器、魚池、河、礦山、房子上，擋住就飛過去（最多 flyTiles 格、flySeconds 秒）；蜻蜓照舊在放生處附近飛"
   }
  },
  "owls262": {
@@ -16238,5 +16588,1423 @@ window.GAME_CONFIG = {
   },
   "nameNorth": "南半球進口",
   "nameSouth": "北半球進口"
+ },
+ "transport269": {
+  "note": "v2.69 島間運輸：主島＝S.maps[0]；其他島的收成先進那座島的貨架、建材進那座島的建材小屋，運輸列車經傳送門運回主島才算入倉。數字照規則文件提議，玩家之後可以改。",
+  "mainIsland": 0,
+  "portal": {
+   "name": "傳送門",
+   "cost": 5000,
+   "unlockLevel": 3,
+   "size": [
+    1,
+    1
+   ],
+   "travelSeconds": 10,
+   "openSeconds": 1,
+   "onlyTransportTrains": true,
+   "store": "portal",
+   "note": "建設 · 鐵道；放在島上任一格，鐵軌接到它的一邊（門面朝軌道：沿 x 用 portal_<款>_x、沿 y 用 _y）。主島每連一座島放一座、其他島各放一座，兩邊配對；木牌只寫通往的島名、置中（照 DRAW88.portalSignText 的算法、atlas 的 sign／axis）；列車開進去就消失，travelSeconds 秒後從對面那座開出來（中間不畫，門會亮 _on）；有門板的款式列車快到時先播 _open（openSeconds 秒），進去後倒著播關門；只給運輸列車走，採礦列車照舊只跑自己島上的線",
+   "styles": [
+    {
+     "id": "arch",
+     "name": "蟲洞拱門",
+     "unlockLevel": 3,
+     "cost": 0,
+     "door": false
+    },
+    {
+     "id": "flower",
+     "name": "花藤拱門",
+     "unlockLevel": 4,
+     "cost": 1500,
+     "door": false
+    },
+    {
+     "id": "door",
+     "name": "木門",
+     "unlockLevel": 5,
+     "cost": 1500,
+     "door": true
+    },
+    {
+     "id": "barn",
+     "name": "穀倉雙開門",
+     "unlockLevel": 7,
+     "cost": 2500,
+     "door": true
+    },
+    {
+     "id": "shutter",
+     "name": "鐵捲門",
+     "unlockLevel": 9,
+     "cost": 3000,
+     "door": true
+    },
+    {
+     "id": "bulb",
+     "name": "化妝燈拱門",
+     "unlockLevel": 11,
+     "cost": 3500,
+     "door": false
+    },
+    {
+     "id": "cave",
+     "name": "山洞",
+     "unlockLevel": 13,
+     "cost": 4000,
+     "door": false
+    },
+    {
+     "id": "gate",
+     "name": "捷運閘門",
+     "unlockLevel": 15,
+     "cost": 5000,
+     "door": true
+    }
+   ],
+   "styleNote": "每座門各自換款式；換一次付那款的 cost（換回 arch 免費）；款式依 unlockLevel 解鎖；小圖示 ui_portal_<款>"
+  },
+  "train": {
+   "loco": {
+    "name": "運輸車頭",
+    "cost": 3000,
+    "perLine": 1,
+    "kwhPerTrip": 0.2,
+    "tilesPerSecond": 2,
+    "skins": [
+     {
+      "id": "elec",
+      "name": "電力機車",
+      "icon": "ui_tloco_elec"
+     },
+     {
+      "id": "steam",
+      "name": "蒸汽車頭",
+      "icon": "ui_tloco_steam"
+     }
+    ],
+    "skinChangeCost": 1000,
+    "note": "在主島建材小屋面板「運輸列車」買；每條島間線 1 列；不用機器人變身、車頭自己跑；每趟用電 kwhPerTrip 度（走農場電力，沒電停在原地等）；買的時候選外觀（不另外收錢），之後換外觀 skinChangeCost；精靈 tloco_<elec|steam>_<8 方向>",
+    "steam": {
+     "coalItem": "coal",
+     "coalPerTrip": 1,
+     "waterPerTrip": 20,
+     "fallbackToPower": true,
+     "note": "蒸汽車頭每趟出發時從主島建材小屋扣煤 coalPerTrip 份、水塔扣 waterPerTrip 滴；不夠時 fallbackToPower 就改吃電（照 kwhPerTrip，走農場電力）；都沒有就停在主島的傳送門裡等"
+    }
+   },
+   "cars": {
+    "kinds": [
+     {
+      "id": "mat",
+      "name": "建材車廂",
+      "icon": "ui_wagon_mat"
+     },
+     {
+      "id": "farm",
+      "name": "農產車廂",
+      "icon": "ui_wagon_farm"
+     }
+    ],
+    "capacity": 40,
+    "maxPerKind": 3,
+    "buy": [
+     0,
+     800,
+     1500
+    ],
+    "note": "建材和農產分不同車廂，各自加掛（每種最多 maxPerKind 節，第 1 節免費、第 2、3 節照 buy，跟礦車車廂一樣）；每節 capacity 份；精靈 wagon_<mat|farm>_<empty|half|full>_<8 方向>"
+   },
+   "depart": {
+    "minLoad": 40,
+    "maxWaitMinutes": 60,
+    "note": "那座島的貨架＋小屋裡的東西 ≥ minLoad（一節車廂）就出發去載；或距離上一趟超過 maxWaitMinutes 分鐘且至少有 1 份；載到主島卸貨（建材進主島建材小屋、農產進農產倉庫）再回去，回程空車"
+   },
+   "jam": {
+    "transportAlwaysWins": true,
+    "note": "跟採礦列車塞車：照樣猜拳（動畫照播），結果固定運輸列車先過；兩列運輸列車互卡照 v2.49 的順序"
+   },
+   "log": {
+    "note": "主島小屋面板「運輸」分頁：每條線今天／累計趟數、運了什麼"
+   },
+   "unloadSeconds": 3,
+   "route": {
+    "note": "運輸列車沿軌道一格一格走（速度 loco.tilesPerSecond）：非主島 傳送門 → 貨架旁的軌道（裝農產）／建材小屋旁的軌道（裝建材）→ 傳送門；主島 傳送門 → 農產倉庫旁的軌道（卸農產，unloadSeconds 秒）／建材小屋旁的軌道（卸建材）→ 傳送門。站＝那棟旁邊接得到傳送門、離門最近的軌道格。待命時藏在主島的傳送門裡，不佔軌道。一格只停一台車；跟採礦列車塞車照 jam"
+   }
+  },
+  "shelf": {
+   "name": "貨架",
+   "perIsland": 1,
+   "maxLevel": 10,
+   "capacity": [
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220
+   ],
+   "upgradeCost": [
+    0,
+    1000,
+    1400,
+    1960,
+    2740,
+    3840,
+    5380,
+    7530,
+    10540,
+    14760
+   ],
+   "upgradeNote": "升級 1,000 起每級 ×1.4（四捨五入到十位）；upgradeCost[lv-1]＝升到 Lv lv 的價錢（Lv1 送的）",
+   "looks": "Lv1～3 原木、Lv4～6 綠漆、Lv7～9 藍色鋼架、Lv10 金邊＋小旗；精靈 shelf_<lv>_<empty|half|full>（一半以下 half、滿了 full）",
+   "blockWhenFull": true,
+   "note": "主島以外的島：收成（作物、果樹、動物產物、魚…）先放貨架，還不算進農產倉庫；滿了這座島不能採收（手動、機器人都一樣），動物產物留在動物身上、魚留在池裡等；運輸列車停在貨架旁的軌道時可以手動「裝運」，或由裝貨機器人自動裝"
+  },
+  "loader": {
+   "name": "裝貨機器人",
+   "unlockLevel": 5,
+   "base": "robot_charger",
+   "icon": "ui_loadbot",
+   "banner": "ui_hd_loadbot",
+   "tiers": [
+    {
+     "id": "loader_1",
+     "name": "初級",
+     "buy": 4000,
+     "workHours": 4,
+     "kwh": 0.4,
+     "chargeHours": 1,
+     "unitsPerMinute": 20
+    },
+    {
+     "id": "loader_2",
+     "name": "中級",
+     "buy": 10000,
+     "workHours": 12,
+     "kwh": 1.2,
+     "chargeHours": 2,
+     "unitsPerMinute": 35
+    },
+    {
+     "id": "loader_3",
+     "name": "高級",
+     "buy": 22000,
+     "workHours": 24,
+     "kwh": 2.4,
+     "chargeHours": 3,
+     "unitsPerMinute": 60
+    }
+   ],
+   "tierNote": "初／中／高三級（玩家 2026-11-18 定），比例照伐木機器人：工作 4／12／24 小時、耗電與充電時間 1／2／3 倍；升級折抵照 robots.upgradeTradeInRate",
+   "rent": [
+    {
+     "hours": 4,
+     "cost": 90
+    },
+    {
+     "hours": 12,
+     "cost": 270
+    },
+    {
+     "hours": 24,
+     "cost": 540
+    }
+   ],
+   "note": "可以買或租；農產和建材都歸它裝：把貨架上的農產、建材小屋裡的建材搬上停在旁邊的運輸列車（各裝各的車廂）；精靈 robot_loader_<move|work|rest|charge>（朝右，往左走左右翻轉）"
+  },
+  "oldSave": {
+   "giftShelfLv": 1,
+   "blockHarvestUntilReady": true,
+   "note": "舊存檔上線時每座非主島送一個 Lv1 貨架放在倉庫，跳提示；這座島放好貨架、蓋好傳送門之前不能收成（存檔旗標 v269）"
+  },
+  "texts": {
+   "shelfFull": "【{island}】貨架滿了：先運回主島",
+   "needSetup": "要在【{island}】放貨架、蓋傳送門，才能收成",
+   "giftShelf": "島間運輸開始了！每座島送你一個 Lv1 貨架（在倉庫）：放好貨架、蓋好傳送門，收成就會用運輸列車運回主島",
+   "portalHint": "點一格放傳送門，再把鐵軌接到門的一邊 · 5,000 金幣",
+   "noPair": "還沒有配對：另一座島也要蓋一座傳送門",
+   "loadBtn": "裝運",
+   "noTrain": "運輸列車不在貨架旁邊",
+   "noPower": "沒電：運輸列車停在原地等",
+   "noFuel": "沒有煤或水，也沒有電：運輸列車停著等",
+   "noStop": "貨架／建材小屋旁沒有接到傳送門的軌道",
+   "noUnload": "主島的農產倉庫／建材小屋旁沒有接到傳送門的軌道：列車在門裡等"
+  }
+ },
+ "shop270": {
+  "name": "浮島雜貨店",
+  "sub": "飼料、果凍、零食都在這裡買，買了放進農產倉庫",
+  "oldSaveGift": "送你一間「浮島雜貨店」，放在倉庫（裝飾倉庫）：用「裝飾」工具放到島上，點店舖就能買飼料和雜貨",
+  "inStorage": "浮島雜貨店還放在倉庫裡",
+  "visitBtn": "進去逛逛",
+  "visitHint": "放到島上之後，點店舖也能進去",
+  "note": "遊戲裡所有「飼料商店」字樣都改顯示 name"
+ },
+ "economy270": {
+  "sellRate": 0.15,
+  "costRate": 0.3,
+  "newbiePremium": 4,
+  "newbieMaxLevel": 4,
+  "processSellMult": 1.6,
+  "orderFreshMult": 2,
+  "orderProcMult": 2.6,
+  "storageTier21Div": 5,
+  "wheelCoinDiv": 3,
+  "texts": {
+   "wholesale": "正常批發價",
+   "newbie": "新手溢價收購",
+   "lv5Title": "新手溢價收購結束",
+   "lv5Body": "盤商之前看你是新手，用比較高的價錢收購。從現在起照正常批發價收購；想賣好價錢，走加工廠和訂單。"
+  },
+  "note": "v2.70 價格調整（方案 C）：設定檔的賣價已經是正常批發價；Lv1～newbieMaxLevel 賣東西 ×newbiePremium。加工品直接賣＝原料正常批發價合計 ×processSellMult；交訂單：生鮮箱 ×orderFreshMult、加工品 ×orderProcMult。原本的價錢在 config-history/game-config.v2.70a.json",
+  "rentRate": 0.3,
+  "rentNote": "租用機器人、耗材 ×rentRate（2026-11-30 上版前調整，原價在 config-history/game-config.v2.70.json）"
+ },
+ "tutorial270": {
+  "listTitle": "互動教學",
+  "rail": {
+   "island": "鐵道練習場",
+   "desc": "拉軌道、放採集點、待命站，看列車跑一趟，練習找出常見錯誤",
+   "coins": 200000,
+   "demoSpeed": 2.2,
+   "askTitle": "要不要先練習？",
+   "ask": "軌道很多人一開始接不好。要不要先到「鐵道練習場」練一次？不存檔、不花錢，大概 3 分鐘，做完得「鐵道練習」徽章。",
+   "askYes": "去練習",
+   "start": "開始",
+   "next": "下一步",
+   "skip": "略過這步",
+   "go": "發車",
+   "finish": "結業，回到我的農場",
+   "doing": "做完會自動亮「下一步」",
+   "here": "拉到這裡",
+   "pointHere": "採集點放這裡",
+   "noPath": "找不到從小屋到採集點的路線，先檢查一下軌道",
+   "exitTitle": "離開鐵道練習場",
+   "exitAsk": "練習場不會存起來，下次要從頭開始。確定要離開嗎？",
+   "exitYes": "離開",
+   "passed": "鐵道練習完成！回到你的農場了",
+   "left": "離開鐵道練習場，回到你的農場了",
+   "steps": {
+    "intro": {
+     "title": "歡迎來到鐵道練習場",
+     "text": "這裡是模擬場：不存檔、不花錢，隨時可以按右上角 ✕ 離開。左邊是建材小屋，右邊是礦山；我們要鋪一條軌道，讓礦車把礦載回小屋。"
+    },
+    "rail": {
+     "title": "1. 從建材小屋拉軌道",
+     "text": "在下方「建設」選「軌道」（或按這裡的「拿軌道」），從建材小屋前面的格子開始鋪到礦山旁邊發亮的格子。點一格鋪一格；按右下角的 ✋ 切成 🖌 連續模式，就能拉線：按住起點、拖到終點放開，沿直線（最多轉一個彎）一次鋪好，路上有東西擋住會自動繞過去。拉到一半想取消：電腦按右鍵或 Esc、手機第二指按下，或拖回起點再放開。（連續模式要移動地圖：電腦用右鍵拖、手機用兩指）",
+     "good": "軌道接到礦山旁邊了！"
+    },
+    "point": {
+     "title": "2. 放採集點",
+     "text": "在「建設」選「採集點」（或按「拿採集點」）。採集點要放在貼著礦山的草地上，而且旁邊（上下左右）要有接到小屋的軌道。發亮的格子都可以放。",
+     "good": "礦山接上了，機器人會從採集點採礦、倒進礦車。"
+    },
+    "park": {
+     "title": "3. 放待命站或車庫",
+     "text": "列車沒事的時候要有地方停：在「建設」選「待命站」放在軌道的盡頭，或選「車庫」蓋一座接在軌道上。",
+     "good": "列車有地方停了。"
+    },
+    "demo": {
+     "title": "4. 看列車跑一趟",
+     "text": "按「發車」：車頭拉著空礦車開到採集點，裝滿再拉回建材小屋。"
+    },
+    "err1": {
+     "title": "常見錯誤 1：軌道斷掉了",
+     "text": "練習場故意拆掉一格軌道。按「檢查我的軌道」，看紅色標在哪裡，再用軌道把缺的那格補上；補上後還是沒接起來，就用下方「整理」裡的「接軌」點那一格接上。",
+     "good": "修好了！斷掉的地方肉眼很難看出來，檢查一下最快。"
+    },
+    "err2": {
+     "title": "常見錯誤 2：採集點範圍沒蓋到",
+     "text": "採集點被放到森林旁邊了：它的範圍只蓋森林，礦山沒有採集點。檢查看看，再在礦山旁邊（接著軌道）放一個採集點。",
+     "good": "礦山又有採集點了。採集點貼著哪一片地形，就只採那一片。"
+    },
+    "err3": {
+     "title": "常見錯誤 3：兩條線接不起來",
+     "text": "新鋪了一段支線，看起來貼在一起，其實沒接上。檢查看看，再用下方「整理」裡的「接軌」（或按「拿接軌」）點那一格，選要接的那一邊。",
+     "good": "接起來了！"
+    },
+    "done": {
+     "title": "結業",
+     "text": "你學會了：拉軌道、放採集點、放待命站，還有用「檢查我的軌道」找出斷掉、放錯、沒接上的地方。真的島上點建材小屋，小選單也有「檢查我的軌道」。"
+    }
+   },
+   "note": "模擬：把存檔整份複製一份當沙盒，多一座練習島（建材小屋＋礦山＋小森林）；練習中不存檔、不算經驗和成就；做完回到真的存檔記 tutRail（只給徽章、不發金幣）",
+   "paintOn": "已經切成連續模式（右下角 🖌）：按住起點、拖到終點放開，就鋪好一條",
+   "paintTipOn": "連續模式：按住起點、拖到終點放開鋪一條軌道（擋住會自動繞路；拉到一半按右鍵或 Esc、手機第二指按下就取消）；點一下切回移動",
+   "paintTipOff": "移動模式：拖曳移動地圖、點一格鋪一格；點一下切成連續（拉線鋪軌道）",
+   "lineOk": "放開鋪 {n} 格",
+   "lineBad": "有 {n} 格擋住",
+   "lineBlocked": "路上有 {n} 格被擋住了（紅色），換一條路再拉一次",
+   "onlyRail": "練習場只能用「建設」裡跟軌道有關的東西和「整理」",
+   "lineOk2": "放開鋪 {n} 格・{c}",
+   "lineAuto": "自動繞路・放開鋪 {n} 格・{c}",
+   "lineNo": "找不到路・{c}",
+   "lineCxPC": "右鍵／Esc 取消",
+   "lineCxM": "兩指取消",
+   "lineCancel": "已取消，這條不鋪",
+   "lineNoWay": "終點或起點被擋住、或繞不過去（紅色），換個地方再拉一次",
+   "roadAsk": "這條路要鋪 {n} 格，確定後整條一起鋪。",
+   "roadFreeOn": "自由畫：滑過的空格都鋪道路",
+   "roadLineOn": "拉線：按住起點、拖到終點放開，擋住會自動繞路",
+   "roadTipOn": "連續模式：鋪道路（旁邊那顆切換拉線／自由畫；拉到一半按右鍵或 Esc、手機第二指按下就取消）；點一下切回移動",
+   "roadTipOff": "移動模式：拖曳移動地圖、點一格鋪一格；點一下切成連續（拉線或自由畫鋪道路）",
+   "roadFreeTip": "自由畫：滑過的空格都鋪；點一下切成拉線",
+   "roadLineTip": "拉線：按住起點拖到終點放開，擋住會自動繞路；點一下切成自由畫",
+   "lineXp": "用 {x} 個通行板・",
+   "roadAskXp": "過鐵軌另外放 {x} 個通行板（{c}）。",
+   "xpStock": "倉庫 {n} 個",
+   "xpBuy": "買 {n} 個 {c} 金幣"
+  },
+  "check": {
+   "title": "檢查我的軌道",
+   "markSeconds": 60,
+   "see": "在地圖上看",
+   "head": "「{isl}」：軌道 {n} 格，其中 {net} 格接到建材小屋。",
+   "allOk": "都接好了，沒有找到問題。",
+   "noRail": "這座島還沒有鋪軌道。",
+   "sum": "找到 {r} 個要修的、{y} 個提醒。點一項會移到那裡，地圖上紅色＝要修、黃色＝提醒。",
+   "noShedShort": "沒有建材小屋",
+   "noShed": "這座島沒有建材小屋：軌道要從小屋旁邊開始鋪，礦車才有地方卸貨。",
+   "notJoinedShort": "兩條線沒接起來",
+   "notJoined": "這段軌道（{n} 格）跟旁邊的軌道貼在一起，可是沒有接上：用「整理 → 接軌」點這一格，選要接的那一邊。",
+   "brokenShort": "軌道斷掉了",
+   "broken": "這段軌道（{n} 格）沒接到建材小屋：中間少了 {gap} 格，補上軌道就接起來了。",
+   "brokenFar": "這段軌道（{n} 格）沒接到建材小屋：從小屋旁邊鋪一條軌道接過來。",
+   "touchShort": "碰在一起沒接上",
+   "touch": "這兩格軌道碰在一起但沒有接上；如果是要接成一條線，用「整理 → 接軌」接起來（刻意分開的可以不用管）。",
+   "cpNoRailShort": "採集點旁邊沒有軌道",
+   "cpNoRail": "{kind}的採集點 #{n} 旁邊（上下左右）沒有接到建材小屋的軌道，礦車停不進來。",
+   "noPointShort": "{kind}沒有採集點",
+   "noPoint": "這片{kind}旁邊還沒有採集點，採集點的範圍沒蓋到這裡，機器人不會來採。在貼著它的草地放一個採集點、旁邊接上軌道。"
+  }
+ },
+ "pump270": {
+  "title": "抽水站",
+  "sub": "從旁邊的河或水井把水抽進水塔，只花電、不算水費",
+  "run": "抽水中",
+  "idle": "待命：水塔到補水線了",
+  "nopower": "停機：沒電",
+  "nosrc": "停機：旁邊沒有河或水井",
+  "dry": "停機：水井裡沒水了",
+  "rain": "待命：下雨中，雨水會補水塔",
+  "src": {
+   "river": "河",
+   "well": "水井"
+  },
+  "placeNeed": "抽水站要蓋在河或水井旁邊（上下左右）",
+  "limitMsg": "每座島最多 {n} 座抽水站",
+  "built": "抽水站蓋好了：從旁邊的{s}抽水，每秒 {r} 滴",
+  "hint": "點河或水井旁邊的草地蓋抽水站 · {c} 金幣 · 每座島最多 {n} 座"
+ },
+ "factory270": {
+  "note": "v2.70 加工廠本體；規則文件「四、加工廠 · v2.70 礦產加工定義」。成品不進農產倉庫，放加工廠貨架；礦產加工品可以直接賣（貨架面板）、升級、蓋橋、交訂單；生鮮箱只交訂單",
+  "unlockLevel": 5,
+  "entry": "material_shed",
+  "plot": 10,
+  "expansion": {
+   "max": 4,
+   "layout": [
+    2,
+    2
+   ],
+   "plots": [
+    {
+     "level": 0,
+     "cost": 0
+    },
+    {
+     "level": 8,
+     "cost": 8000
+    },
+    {
+     "level": 12,
+     "cost": 20000
+    },
+    {
+     "level": 16,
+     "cost": 40000
+    }
+   ],
+   "debrisPerPlot": 20
+  },
+  "price": {
+   "sellFeePerMin": 0.5,
+   "orderFeePerMin": 1.0,
+   "freshOrderMult": 2,
+   "xpRate": 0.5,
+   "note": "直接賣＝rawValue×processSellMult＋procMinutes×sellFeePerMin；交訂單＝rawValue×orderProcMult＋procMinutes×orderFeePerMin（items 已算好 sellPrice／orderPrice）；生鮮箱＝裝進去的農產品正常批發價合計×freshOrderMult"
+  },
+  "belt": {
+   "cost": 20,
+   "refund": 1.0,
+   "tilesPerSecond": 2,
+   "merger": {
+    "cost": 200
+   },
+   "splitter": {
+    "cost": 200,
+    "note": "分流器（轉向輪分揀機）：後面進，前面／右手邊／左手邊自動分給用得到的那邊；收回退全額"
+   }
+  },
+  "inport": {
+   "maxPerMinute": 30,
+   "sources": {
+    "buildMat": "material_shed",
+    "farm": "barn",
+    "factoryGood": "pod"
+   }
+  },
+  "machines": {
+   "saw_mill": {
+    "name": "鋸木機",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 5,
+    "cost": 3000,
+    "kwhPerHour": 0.3,
+    "icon": "ui_fac_saw_mill",
+    "recipes": [
+     {
+      "in": {
+       "wood": 4
+      },
+      "out": {
+       "plank": 1
+      },
+      "seconds": 900
+     },
+     {
+      "in": {
+       "wood": 2
+      },
+      "out": {
+       "stick": 1
+      },
+      "seconds": 600
+     }
+    ]
+   },
+   "charcoal_kiln": {
+    "name": "木炭窯",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 5,
+    "cost": 3000,
+    "kwhPerHour": 0.2,
+    "icon": "ui_fac_charcoal_kiln",
+    "recipes": [
+     {
+      "in": {
+       "wood": 3
+      },
+      "out": {
+       "charcoal": 1
+      },
+      "seconds": 1800
+     }
+    ]
+   },
+   "brick_press": {
+    "name": "製磚機",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 6,
+    "cost": 4000,
+    "kwhPerHour": 0.5,
+    "icon": "ui_fac_brick_press",
+    "recipes": [
+     {
+      "in": {
+       "stone": 4,
+       "soil": 1
+      },
+      "out": {
+       "brick": 1
+      },
+      "seconds": 1200
+     }
+    ]
+   },
+   "smelter": {
+    "name": "冶煉爐",
+    "size": [
+     2,
+     1
+    ],
+    "unlockLevel": 6,
+    "cost": 6000,
+    "kwhPerHour": 1.0,
+    "icon": "ui_fac_smelter",
+    "recipes": [
+     {
+      "in": {
+       "iron_ore": 3,
+       "coal": 1
+      },
+      "out": {
+       "iron_ingot": 1
+      },
+      "seconds": 1800
+     },
+     {
+      "in": {
+       "copper_ore": 3,
+       "coal": 1
+      },
+      "out": {
+       "copper_ingot": 1
+      },
+      "seconds": 1800
+     }
+    ]
+   },
+   "glass_kiln": {
+    "name": "玻璃窯",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 8,
+    "cost": 5000,
+    "kwhPerHour": 0.8,
+    "icon": "ui_fac_glass_kiln",
+    "recipes": [
+     {
+      "in": {
+       "soil": 3,
+       "coal": 1
+      },
+      "out": {
+       "glass": 1
+      },
+      "seconds": 1800
+     }
+    ]
+   },
+   "steel_furnace": {
+    "name": "煉鋼爐",
+    "size": [
+     2,
+     1
+    ],
+    "unlockLevel": 10,
+    "cost": 10000,
+    "kwhPerHour": 1.0,
+    "icon": "ui_fac_steel_furnace",
+    "recipes": [
+     {
+      "in": {
+       "iron_ingot": 2,
+       "coal": 2
+      },
+      "out": {
+       "steel": 1
+      },
+      "seconds": 3600
+     }
+    ]
+   },
+   "gem_grinder": {
+    "name": "水晶研磨機",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 12,
+    "cost": 12000,
+    "kwhPerHour": 0.5,
+    "icon": "ui_fac_gem_grinder",
+    "recipes": [
+     {
+      "in": {
+       "amethyst": 2
+      },
+      "out": {
+       "jewel_amethyst": 1
+      },
+      "seconds": 3600
+     },
+     {
+      "in": {
+       "rose_quartz": 2
+      },
+      "out": {
+       "jewel_rose_quartz": 1
+      },
+      "seconds": 3600
+     },
+     {
+      "in": {
+       "citrine": 2
+      },
+      "out": {
+       "jewel_citrine": 1
+      },
+      "seconds": 3600
+     },
+     {
+      "in": {
+       "smoky_quartz": 2
+      },
+      "out": {
+       "jewel_smoky_quartz": 1
+      },
+      "seconds": 3600
+     }
+    ]
+   },
+   "fresh_packer": {
+    "name": "生鮮包裝機",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 5,
+    "cost": 2500,
+    "kwhPerHour": 0.2,
+    "icon": "ui_fac_fresh_packer",
+    "fresh": true,
+    "seconds": 120,
+    "perBox": 4,
+    "perBoxOverride": {
+     "egg": 6
+    },
+    "categories": [
+     "crop",
+     "fruit",
+     "product",
+     "fish",
+     "meat",
+     "honey"
+    ],
+    "coldFrom": "2.71",
+    "coldCategories": [
+     "fish",
+     "meat"
+    ],
+    "coldIds": [
+     "egg",
+     "cow_milk",
+     "goat_milk"
+    ]
+   }
+  },
+  "upgrade": {
+   "maxLevel": 5,
+   "batchesPerLevel": 1,
+   "speedPerLevel": 0.15,
+   "costMultOfBuild": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "coalSubs": {
+   "coal": "charcoal",
+   "steamLocoCharcoal": 1
+  },
+  "stage": {
+   "slots": 12,
+   "note": "上架站暫存台最多堆幾份，滿了傳送帶塞住"
+  },
+  "pod": {
+   "cost": 1500,
+   "size": [
+    1,
+    1
+   ],
+   "cols": 4,
+   "slotsByLevel": [
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "capByLevel": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "upgradeMult": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "autoAssignPerPod": 50,
+   "bestAssignPerPod": 150,
+   "bestAssignSeconds": 60,
+   "fault": {
+    "repairCost": 200,
+    "repairSeconds": 60,
+    "maxPerDay": 2,
+    "onlineOnly": true,
+    "chancePerHour": 0.15
+   }
+  },
+  "zone": {
+   "parkRatioMax": 0.67,
+   "queueCells": 3,
+   "oneWay": true
+  },
+  "bot": {
+   "name": "搬運機器人",
+   "icon": "ui_fac_bot",
+   "tilesPerSecond": 1.5,
+   "liftSeconds": 1.0,
+   "tiers": [
+    {
+     "id": "carrier_1",
+     "name": "初級",
+     "buy": 1500,
+     "workHours": 4,
+     "kwh": 0.4,
+     "chargeHours": 1
+    },
+    {
+     "id": "carrier_2",
+     "name": "中級",
+     "buy": 4000,
+     "workHours": 12,
+     "kwh": 1.2,
+     "chargeHours": 2
+    },
+    {
+     "id": "carrier_3",
+     "name": "高級",
+     "buy": 9000,
+     "workHours": 24,
+     "kwh": 2.4,
+     "chargeHours": 3
+    }
+   ],
+   "rent": [
+    {
+     "hours": 4,
+     "cost": 45
+    },
+    {
+     "hours": 12,
+     "cost": 135
+    },
+    {
+     "hours": 24,
+     "cost": 270
+    }
+   ],
+   "dock": {
+    "cost": 800,
+    "firstFree": true,
+    "note": "充電座有方向；第一台附一座（Claude 提議）"
+   }
+  },
+  "pick": {
+   "cost": 2000,
+   "levels": [
+    {
+     "totes": 1
+    },
+    {
+     "totes": 2,
+     "cost": 3000
+    },
+    {
+     "totes": 4,
+     "cost": 6000
+    }
+   ],
+   "manualSeconds": 0,
+   "styles": 3
+  },
+  "arm": {
+   "name": "機械手臂",
+   "icon": "ui_fac_arm",
+   "tiers": [
+    4000,
+    9000,
+    18000
+   ],
+   "secondsPerItem": [
+    3,
+    2,
+    1.2
+   ],
+   "kwhPerHour": 0.3,
+   "styles": 3
+  },
+  "putarm": {
+   "name": "上架手臂",
+   "icon": "ui_fac_putarm",
+   "tiers": [
+    4000,
+    9000,
+    18000
+   ],
+   "secondsPerItem": [
+    3,
+    2,
+    1.2
+   ],
+   "kwhPerHour": 0.3,
+   "styles": 3
+  },
+  "packer": {
+   "name": "打包機",
+   "icon": "ui_fac_pack",
+   "tiers": [
+    4000,
+    9000,
+    18000
+   ],
+   "secondsPerBox": [
+    20,
+    12,
+    6
+   ],
+   "kwhPerHour": 0.3,
+   "styles": 3
+  },
+  "train": {
+   "everySeconds": 300,
+   "boxes": 20,
+   "free": true,
+   "note": "加工廠專用出貨列車，開廠就有（Claude 提議）；列車不在時出口閘門關、箱子在帶子上排隊"
+  },
+  "orders": {
+   "onlineOnly": true,
+   "sessionSeconds": 7200,
+   "idleSeconds": 600,
+   "refillRate": 1.0,
+   "firstAfterSeconds": 60,
+   "everySeconds": 600,
+   "boardMax": 3,
+   "boardPerPlot": 1,
+   "declineRefillSeconds": 600,
+   "sizes": [
+    {
+     "kinds": 1,
+     "minLevel": 5,
+     "seconds": 1800
+    },
+    {
+     "kinds": 2,
+     "minLevel": 8,
+     "seconds": 3600
+    },
+    {
+     "kinds": 3,
+     "minLevel": 12,
+     "seconds": 5400
+    }
+   ],
+   "qtyCapOfCapacity": 0.7,
+   "quickBonus": 0.1,
+   "quickIfLeft": 0.5,
+   "noRepeat": true,
+   "shortShip": {
+    "coins": "dropMissing",
+    "xp": "ratio"
+   },
+   "expire": {
+    "partial": "shipShort",
+    "empty": "cancel"
+   },
+   "customers": [
+    {
+     "id": "hardware",
+     "name": "五金行",
+     "goods": [
+      "iron_ingot",
+      "copper_ingot",
+      "steel"
+     ]
+    },
+    {
+     "id": "carpenter",
+     "name": "木工坊",
+     "goods": [
+      "plank",
+      "stick"
+     ]
+    },
+    {
+     "id": "builder",
+     "name": "建築公司",
+     "goods": [
+      "brick",
+      "glass",
+      "plank",
+      "steel"
+     ]
+    },
+    {
+     "id": "jeweler",
+     "name": "珠寶店",
+     "goods": [
+      "jewel_amethyst",
+      "jewel_rose_quartz",
+      "jewel_citrine",
+      "jewel_smoky_quartz"
+     ]
+    },
+    {
+     "id": "bbq",
+     "name": "燒烤店",
+     "goods": [
+      "charcoal"
+     ]
+    },
+    {
+     "id": "coop",
+     "name": "農會",
+     "fresh": [
+      "crop",
+      "fruit"
+     ]
+    },
+    {
+     "id": "market",
+     "name": "超市",
+     "fresh": [
+      "crop",
+      "fruit",
+      "product"
+     ],
+     "goods": [
+      "charcoal"
+     ]
+    },
+    {
+     "id": "breakfast",
+     "name": "早餐店",
+     "fresh": [
+      "product",
+      "crop"
+     ]
+    },
+    {
+     "id": "restaurant",
+     "name": "餐廳",
+     "fresh": [
+      "crop",
+      "fruit",
+      "product",
+      "honey"
+     ]
+    }
+   ]
+  },
+  "dirt": {
+   "everyBatches": 10,
+   "slowPerCell": 0.1,
+   "slowMax": 0.3,
+   "lootChance": 0.03
+  },
+  "debris": {
+   "hay": {
+    "drop": {
+     "pasture": [
+      2,
+      4
+     ]
+    },
+    "taps": 3
+   },
+   "crate": {
+    "drop": {
+     "wood": [
+      2,
+      2
+     ]
+    },
+    "taps": 3
+   },
+   "veg": {
+    "drop": {
+     "weed": [
+      2,
+      2
+     ]
+    },
+    "taps": 1
+   },
+   "rust": {
+    "drop": {
+     "iron_ore": [
+      1,
+      1
+     ]
+    },
+    "taps": 1
+   },
+   "oil": {
+    "drop": {},
+    "taps": 1
+   },
+   "bonusChance": 0.05,
+   "bonus": [
+    {
+     "coins": [
+      50,
+      300
+     ]
+    },
+    {
+     "item": "dynamite"
+    },
+    {
+     "item": "bug_jelly"
+    },
+    {
+     "item": "amethyst"
+    }
+   ]
+  },
+  "cleaner": {
+   "name": "廠房清潔機器人",
+   "unlockLevel": 5,
+   "base": "fac_cleanbase",
+   "firstBaseFree": true,
+   "tiers": [
+    {
+     "buy": 2000,
+     "workHours": 4,
+     "secondsPerItem": 20,
+     "kwh": 0.2
+    },
+    {
+     "buy": 5000,
+     "workHours": 12,
+     "secondsPerItem": 12,
+     "kwh": 0.5
+    },
+    {
+     "buy": 11000,
+     "workHours": 24,
+     "secondsPerItem": 8,
+     "kwh": 1.0
+    }
+   ],
+   "bigMult": 3,
+   "rent": [
+    {
+     "hours": 4,
+     "cost": 45
+    },
+    {
+     "hours": 12,
+     "cost": 135
+    },
+    {
+     "hours": 24,
+     "cost": 270
+    }
+   ]
+  },
+  "texts": {
+   "menu": "加工廠",
+   "leave": "離開",
+   "title": "加工廠",
+   "lockMsg": "Lv{n} 開放加工廠",
+   "boardDone": "今天的客人都來過了，休息一下再來",
+   "short": "缺貨",
+   "powerOff": "停電中",
+   "queue": "排隊中的貨架 {n} 座",
+   "podGo": "這座撿完開走",
+   "jam": "上架站滿了，傳送帶停下來",
+   "hqMenu": "加工廠",
+   "hqSub": "加工、上架、出貨（主島建材小屋也能進）",
+   "moreMenu": "加工廠"
+  },
+  "starter273": {
+   "minLevel": 5,
+   "items": {
+    "fresh_packer": 1,
+    "pick": 1,
+    "pack": 1,
+    "pod": 1,
+    "bot0": 1
+   },
+   "title": "加工廠新手包",
+   "body": "浮島盤商改照批發價收購之後，送你一份加工廠新手包：生鮮包裝機、撿貨站、打包機、貨架、初級搬運機器人各 1 台，已經放在加工廠倉庫，放下免費。從 ☰ 選單、農舍或建材小屋進加工廠，打開「佈局參考書」的「生鮮包裝＋水晶研磨」，跟著排好生鮮包裝線，農產品裝成生鮮箱就能交第一張訂單。",
+   "note": "只送給這版之前就存在、而且已經 Lv5 以上的存檔（新存檔 Lv1～4 有新手溢價收購）；一個存檔只送一次。items 的 key 是 S.fac270.store 的 key（加工機 id、pick＝撿貨站、pack＝打包機（放下是初級）、pod＝貨架、bot0＝初級搬運機器人）。玩家 2026-11-30 23:36：改送生鮮那一套（原本送鋸木機，但多數玩家建材早就賣光）。"
+  }
+ },
+ "meteor272": {
+  "note": "隕石小島（v2.72）。規則文件「建材的長期來源 · 四」。只有主島有；主島 4 塊地都開完才開始落隕石。",
+  "island": {
+   "gapTiles": 6,
+   "sizes": [
+    6,
+    8,
+    10
+   ],
+   "note": "第 1 顆砸出 6×6、第 2 顆 8×8、第 3 顆 10×10；靠主島那一邊（橋頭）不動往外長，左右置中；跟主島隔 6 格天空（橋長 6 格）",
+   "allowTools": [
+    "hand",
+    "build",
+    "railjoin",
+    "move",
+    "store",
+    "remove",
+    "shovel",
+    "tidy"
+   ],
+   "allowBuild": [
+    "material_shed",
+    "rail",
+    "rail_cross",
+    "rail_station",
+    "rail_fence",
+    "rail_lamp",
+    "collect_point",
+    "garage"
+   ],
+   "allowNote": "隕石小島不能種田、不放動物和一般建物；只能鋪軌道、放建材小屋（算主島那一間）、採集點和車庫等鐵道類（規則「二」第 3 項、「三」第 1 項）；不放充電樁（第 6 項）"
+  },
+  "schedule": {
+   "perMonth": 1,
+   "extraChance": 0.3,
+   "note": "每個月保底 1 顆，時間在該月隨機（農場種子＋年月，重開不會變）；30% 機率同月再多 1 顆。開始的那個月從「主島 4 塊地都開完」那一刻算到月底。離線時到時間的，下次上線補播落下動畫"
+  },
+  "anim": {
+   "panMs": 900,
+   "fallMs": 1300,
+   "impactFps": 12,
+   "growFadeMs": 700,
+   "smokeSeconds": 6,
+   "shakeAmp": 6,
+   "shakeSeconds": 0.9,
+   "fallFrom": [
+    -560,
+    -330
+   ],
+   "scorchPerFall": 4,
+   "maxPending": 6,
+   "note": "落下前鏡頭先移過去（看不到落點時）；fallFrom＝隕石從落點的哪個方向飛來（世界座標，左上）；新長出的地淡入"
+  },
+  "crater": {
+   "size": 3,
+   "cellReserve": [
+    800,
+    1200
+   ],
+   "fullReserve": 9000,
+   "yields": {
+    "stone": 0.45,
+    "iron_ore": 0.37,
+    "copper_ore": 0.13,
+    "crystal": 0.05
+   },
+   "veins": [
+    "iron_ore",
+    "copper_ore",
+    "crystal_mix",
+    "amethyst",
+    "rose_quartz",
+    "citrine",
+    "smoky_quartz"
+   ],
+   "edgeMargin": 1,
+   "bridgeRows": 2,
+   "gap": 1,
+   "note": "每個坑 3×3 岩石格，跟礦山同一套（每格 800～1,200 單位、10 單位＝1 份建材、整座一起採）；隕石不出煤（第 10 項），礦脈不抽煤；小島上剩下的蘊藏量 ≥ fullReserve 時新坑是空殼，不到時新坑＝fullReserve－剩下的量；坑不貼島邊、不壓橋頭兩排、坑距 1 格；長到 10×10 以後只落在挖空的舊坑"
+  },
+  "seam": {
+   "size": 2,
+   "reserve": 1000,
+   "impactChance": 0.5,
+   "quakeChance": 0.3,
+   "note": "煤層露頭 2×2，只出煤（約 1,000 單位＝100 份）；每顆隕石 50%、地震帶的地震 30% 抬出；小島上還有沒採完的煤層時不再抬"
+  },
+  "shards": {
+   "perFall": 12,
+   "wishChance": 0.25,
+   "mineChance": 0.02,
+   "pickSeconds": 0,
+   "lifeHours": 0,
+   "note": "每顆隕石噴 12 塊隕石碎塊到主島（點一下撿）；流星許願每次 25% 給 1 塊流星碎塊；mineChance＝採隕石坑每採到 1 份建材有 2% 挖到 1 塊（Claude 補：規則只寫「偶爾」）；lifeHours 0＝地上的碎塊不會消失（Claude 補）"
+  },
+  "pier": {
+   "shards": 6,
+   "settleHours": 2,
+   "perLine": 3,
+   "span": 2,
+   "looks": [
+    "meteor",
+    "star"
+   ],
+   "note": "每座橋墩 6 塊碎塊（隕石、流星算同一種材料）、放下後 2 小時定位；每座撐 2 格，6 格＝3 座；單線 3 座，再補 3 座升級成複線；外觀玩家自己選"
+  },
+  "decks": [
+   {
+    "id": "stone",
+    "name": "石板橋",
+    "unlockLevel": 7,
+    "cost": 3000,
+    "hours": 4
+   },
+   {
+    "id": "wood",
+    "name": "木棧橋",
+    "unlockLevel": 8,
+    "cost": 4000,
+    "hours": 6
+   },
+   {
+    "id": "steel",
+    "name": "鋼桁架橋",
+    "unlockLevel": 10,
+    "cost": 6000,
+    "hours": 8
+   },
+   {
+    "id": "arch",
+    "name": "石拱橋",
+    "unlockLevel": 12,
+    "cost": 7000,
+    "hours": 10
+   },
+   {
+    "id": "susp",
+    "name": "懸索橋",
+    "unlockLevel": 15,
+    "cost": 9000,
+    "hours": 12
+   },
+   {
+    "id": "iron",
+    "name": "隕鐵橋",
+    "unlockLevel": 18,
+    "cost": 12000,
+    "hours": 16
+   }
+  ],
+  "deckRules": {
+   "doubleCostRate": 0.5,
+   "doubleHoursRate": 0.5,
+   "freeBackTo": "stone",
+   "note": "複線：橋墩補齊後加寬付該款金幣一半、工期一半；換款式付新款金幣、照新款工期，施工中舊橋照走；換回石板橋免費但一樣要工期"
+  },
+  "cross": {
+   "animalsNeedDouble": true,
+   "note": "動物：有路可走、沒被柵欄圍住、橋是複線才會走過去，可能大便，鏟屎官機器人跟過去清；採礦機器人化身列車頭過橋回主島重型充電樁充電；小島沒河、不長雜草，掃地機器人不去",
+   "landTiles": 2,
+   "waitAfterBackSeconds": 1.5,
+   "poopOnBridge": false,
+   "rideNote": "Claude 補：採礦機器人（伐木／採礦／整地）不走橋上的空格，在橋頭變成列車頭沿著軌道過橋；可以搭的軌道＝橋面上整條鋪好、一格一格接上的那一排，兩頭再往陸地多算 landTiles 格接上的軌道（上下車的地方）。橋上兩台迎面猜拳：離下車那頭近的贏（一樣近時回充電樁的贏），輸的退回上車那格、等對方離開（至少 waitAfterBackSeconds 秒）再走；跟列車迎面一律列車贏；等太久（ghostSeconds）就穿過去，同 v2.46。poopOnBridge false＝大便不拉在橋上（拉到橋上的換到同一個活動範圍裡別的空格）"
+  },
+  "whale": {
+   "nightChance": 0.03,
+   "specialNightChance": 0.06,
+   "skeletonMult": 2,
+   "monthlyVisit": true,
+   "boneChance": 0.3,
+   "bonePity": 4,
+   "bones": [
+    "skull",
+    "jaw",
+    "spine",
+    "ribs",
+    "fin",
+    "tail"
+   ],
+   "skeleton": {
+    "size": 3,
+    "flip": true
+   },
+   "note": "隕石小島出現後才看得到天鯨：每晚 3%，滿月或流星雨夜 6%；骨架放好後再加倍、每月一次游到骨架旁停一下；隕石坑挖空時 30% 露出一塊骨頭，連 3 坑沒有第 4 坑必出，6 塊不重複"
+  },
+  "badges": [
+   {
+    "id": "meteor_fall",
+    "name": "天外來客",
+    "stat": "falls",
+    "tiers": [
+     1,
+     5,
+     15,
+     40
+    ]
+   },
+   {
+    "id": "star_bridge",
+    "name": "星橋工程師",
+    "stat": "bridge",
+    "tiers": [
+     "single",
+     "double",
+     "styles3",
+     "styles6"
+    ]
+   },
+   {
+    "id": "meteor_miner",
+    "name": "隕石礦工",
+    "stat": "mined",
+    "tiers": [
+     500,
+     3000,
+     15000,
+     60000
+    ]
+   },
+   {
+    "id": "star_collector",
+    "name": "拾星者",
+    "stat": "shards",
+    "tiers": [
+     12,
+     100,
+     400,
+     1000
+    ]
+   },
+   {
+    "id": "strata_hunter",
+    "name": "地層獵人",
+    "stat": "seams",
+    "tiers": [
+     1,
+     5,
+     15,
+     40
+    ]
+   },
+   {
+    "id": "sky_whale",
+    "name": "天鯨之骨",
+    "stat": "skeleton",
+    "tiers": [
+     1
+    ],
+    "hidden": true
+   }
+  ],
+  "texts": {
+   "islandName": "隕石小島",
+   "tapInfo": "{name} {w}×{h}（落下 {n} 顆隕石）。這裡是岩地，只能鋪軌道、放建材小屋、採集點和車庫",
+   "notHere": "隕石小島是岩地：只能鋪軌道、放建材小屋、採集點和車庫",
+   "moveNo": "隕石小島只能放鐵道類的東西",
+   "firstFall": "一顆隕石落在主島外面的天空，砸出了一座隕石小島！",
+   "grow": "又一顆隕石落下，隕石小島長大成 {w}×{h}",
+   "fallMax": "又一顆隕石落在隕石小島上"
+  }
  }
 };
