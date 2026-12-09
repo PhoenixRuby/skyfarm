@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72",
+  "configVersion": "2.72.1",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -6151,7 +6151,44 @@
   ],
   "maxItems": 12,
   "robotLog": true,
-  "robotLogMinOfflineSeconds": 120
+  "robotLogMinOfflineSeconds": 120,
+  "robotCard2721": {
+   "note": "v2.72.1 農場新聞「機器人工作成果」卡：每座島一塊，一格一格（機器人圖示＋labels＋數字），停工的那格標紅；最下面金幣（moneyTrash／moneyRecycle／合計）和污水（sewageSweep／sewageTrash）。order＝格子順序，沒列到的照機器人原本的順序排在後面",
+   "title": "機器人工作成果",
+   "other": "整座農場",
+   "labels": {
+    "sweep": "掃地",
+    "water": "澆水",
+    "feed": "餵食",
+    "poop": "鏟屎",
+    "trashbot": "倒垃圾",
+    "recyclebot": "資源回收",
+    "wellbot": "提水",
+    "snow": "鏟雪",
+    "honey": "採蜜"
+   },
+   "order": [
+    "sweep",
+    "water",
+    "feed",
+    "poop",
+    "trashbot",
+    "recyclebot",
+    "wellbot",
+    "snow",
+    "honey"
+   ],
+   "clean": "很乾淨",
+   "weeds": "雜草",
+   "trash": "垃圾",
+   "stop": "停工中",
+   "part": "缺耗材",
+   "batt": "沒電",
+   "moneyTrash": "垃圾處理",
+   "moneyRecycle": "資源回收",
+   "sewageSweep": "洗地污水",
+   "sewageTrash": "處理污水"
+  }
  },
  "robots": {
   "ownOrRent": true,
@@ -18004,6 +18041,114 @@
    "firstFall": "一顆隕石落在主島外面的天空，砸出了一座隕石小島！",
    "grow": "又一顆隕石落下，隕石小島長大成 {w}×{h}",
    "fallMax": "又一顆隕石落在隕石小島上"
+  }
+ },
+ "parkStyles2721": {
+  "note": "v2.72.1 垃圾車停車場 7 款：都是垃圾車停車場，只是外觀不同；parking＝原本那款（免費）。其他款每款付一次金幣解鎖（整座農場），之後每座島的停車場各自選、換回解鎖過的免費。圖 bg_pad2721_<id>_<方向>；方向＝停車場在島的哪一邊（玩家 2026-12-08 20:47：左上 nw 用 NE 圖、右上 ne 用 SE、左下 sw 用 NW、右下 se 用 SW）",
+  "default": "parking",
+  "list": [
+   {
+    "id": "parking",
+    "name": "停車場",
+    "cost": 0
+   },
+   {
+    "id": "grass",
+    "name": "天然草皮",
+    "cost": 2000
+   },
+   {
+    "id": "natural",
+    "name": "天然岩石",
+    "cost": 3000
+   },
+   {
+    "id": "wood",
+    "name": "木棧",
+    "cost": 3000
+   },
+   {
+    "id": "stone",
+    "name": "石板",
+    "cost": 4000
+   },
+   {
+    "id": "garden",
+    "name": "泥土花園",
+    "cost": 4000
+   },
+   {
+    "id": "industrial",
+    "name": "工業風",
+    "cost": 6000
+   }
+  ],
+  "sides": {
+   "sw": {
+    "left": [
+     79,
+     165.5
+    ],
+    "front": [
+     565,
+     408.5
+    ],
+    "back": [
+     322,
+     44
+    ]
+   },
+   "ne": {
+    "left": [
+     79,
+     165.5
+    ],
+    "front": [
+     565,
+     408.5
+    ],
+    "back": [
+     322,
+     44
+    ]
+   },
+   "se": {
+    "right": [
+     808,
+     165.5
+    ],
+    "front": [
+     322,
+     408.5
+    ],
+    "back": [
+     565,
+     44
+    ]
+   },
+   "nw": {
+    "right": [
+     808,
+     165.5
+    ],
+    "front": [
+     322,
+     408.5
+    ],
+    "back": [
+     565,
+     44
+    ]
+   }
+  },
+  "texts": {
+   "panelTip": "都是垃圾車停車場，換的只是外觀。每一款付一次就解鎖，之後每座島都能免費換。",
+   "use": "使用中",
+   "owned": "換這款",
+   "buy": "解鎖 {cost}",
+   "bought": "解鎖「{name}」，{pad}換好了",
+   "changed": "{pad}換成「{name}」",
+   "trash": "打開垃圾站"
   }
  }
 }

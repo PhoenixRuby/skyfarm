@@ -91222,6 +91222,354 @@
       ],
       "sx": 737,
       "sy": 184
+    },
+    "bg_pad2721_parking_nw": {
+      "file": "bg_pad2721_parking_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_parking_ne": {
+      "file": "bg_pad2721_parking_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_parking_sw": {
+      "file": "bg_pad2721_parking_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_parking_se": {
+      "file": "bg_pad2721_parking_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_natural_nw": {
+      "file": "bg_pad2721_natural_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_natural_ne": {
+      "file": "bg_pad2721_natural_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_natural_sw": {
+      "file": "bg_pad2721_natural_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_natural_se": {
+      "file": "bg_pad2721_natural_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_stone_nw": {
+      "file": "bg_pad2721_stone_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_stone_ne": {
+      "file": "bg_pad2721_stone_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_stone_sw": {
+      "file": "bg_pad2721_stone_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_stone_se": {
+      "file": "bg_pad2721_stone_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_wood_nw": {
+      "file": "bg_pad2721_wood_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_wood_ne": {
+      "file": "bg_pad2721_wood_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_wood_sw": {
+      "file": "bg_pad2721_wood_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_wood_se": {
+      "file": "bg_pad2721_wood_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_industrial_nw": {
+      "file": "bg_pad2721_industrial_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_industrial_ne": {
+      "file": "bg_pad2721_industrial_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_industrial_sw": {
+      "file": "bg_pad2721_industrial_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_industrial_se": {
+      "file": "bg_pad2721_industrial_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_garden_nw": {
+      "file": "bg_pad2721_garden_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_garden_ne": {
+      "file": "bg_pad2721_garden_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_garden_sw": {
+      "file": "bg_pad2721_garden_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_garden_se": {
+      "file": "bg_pad2721_garden_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_grass_nw": {
+      "file": "bg_pad2721_grass_nw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_grass_ne": {
+      "file": "bg_pad2721_grass_ne.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_grass_sw": {
+      "file": "bg_pad2721_grass_sw.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "bg_pad2721_grass_se": {
+      "file": "bg_pad2721_grass_se.png",
+      "frames": 1,
+      "frameWidth": 890,
+      "frameHeight": 765,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_podfault2722": {
+      "file": "ui_hd_podfault2722.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
     }
   }
 }
