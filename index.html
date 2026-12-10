@@ -786,7 +786,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
     el.onload = () => window[name] ? ok(window[name]) : no(new Error(src)); el.onerror = () => no(new Error(src)); document.head.appendChild(el); });
   try {
     if (location.protocol === 'file:') throw new Error('file');
-    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-882a75c730'), getJSON('sprites/atlas.json?v=2.72.1-882a75c730')]);   // v2.33.1: same version as the page
+    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-c2166f8d26'), getJSON('sprites/atlas.json?v=2.72.1-c2166f8d26')]);   // v2.33.1: same version as the page
   } catch (e) {
     try { [CFG, ATLAS_JSON] = await Promise.all([viaScript('game-config.js', 'GAME_CONFIG'), viaScript('sprites/atlas.js', 'GAME_ATLAS')]); }
     catch (e2) { document.getElementById('loading').textContent = '讀不到遊戲定義檔。\n請確認 game-config.json（或 game-config.js）和 sprites 資料夾跟這個頁面放在一起。'; return; }
@@ -14484,7 +14484,7 @@ body:not(.m) .zoomctl{display:flex}
    四、手機發燙：選項列分頁／作物分類列的定位每秒 4 次（原本每個畫面更新都算）；設定「手機與效能」（解析度、每秒張數、
        沒操作時降速、動態效果）
    五、選項列分頁最後一個捲不到（placeTrayTabs 先設寬再縮，瀏覽器把捲動位置截掉）＋列尾留空白 ===== */
-var BUILD69 = '2.72.1-882a75c730';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
+var BUILD69 = '2.72.1-c2166f8d26';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
 var PS69 = null, PK69 = null;                     // var：resize() 在本檔執行前就會被叫到，不能用 const（TDZ）
 const okBuild69 = () => !/^__/.test(BUILD69);
 const shortVer69 = v => String(v || '').split('-')[0];
@@ -35630,6 +35630,425 @@ setInterval(() => { try { if (S && !S.fix2722f && S.mc268) patchLulu2722f(); } c
   return r; }; }
 
 window.__farm2722f = { fix: (tr, line) => fix269(tr, line), unstick: () => unstick2722f(), cnt: (g, f) => mcCnt2722f(g, f), stamp: (T, late) => stamp2722f(T, Date.now(), late), lulu: o => patchLulu2722f(o), LULU: LULU2722F, shape: (M, x, y, i, st, freeN) => shapeApply2543(M, x, y, SHAPES2543[i], st, freeN) };
+
+/* ===== g189_v2723：v2.72.3（玩家 2026-12-10 晚上，v2.72.2＋g188 已上版之後）=====
+   一、每月挑戰「交訂單」補算離線交掉的訂單（玩家 2026-12-10 21:54「要補算訂單」）：
+       g182 poll272i 拿 F.ord.done 跟「上次看到的數字」比，但上次的數字只放在 RT（記憶體），每次開遊戲第一次輪詢才重新記 →
+       離開遊戲時列車開走（付錢＝訂單完成）、開遊戲「回憶離開的這段時間」算掉的訂單，有時會被當成起點而不算。
+       改成把上次看到的數字存在每月挑戰裡（S.mc268.od272i）：下次開遊戲照存檔的數字比，離線交的也算進去。
+       這個月第一次（舊存檔、或剛換月）沒有記錄：用現在的數字當起點，不往回補（之前的查不到是哪個月交的）。
+       F.ord.done 變小（換農場、資料重設）時只重設起點，不扣。 */
+
+// 重新宣告 g182：手搖發電照舊；訂單的起點改存在 S.mc268
+function poll272i(){ if (!S) return; const P = RT.pl272i && RT.pl272i.S === S ? RT.pl272i : (RT.pl272i = { S, cool: {}, ord: null });
+  for (let mi = 0; mi < S.maps.length; mi++){ const M = S.maps[mi]; for (const k in M.tiles){ const T = M.tiles[k]; if (!T || T.t !== 'device' || !DEV[T.id] || DEV[T.id].kind !== 'crank') continue;
+      const key = mi + '|' + k, c = T.cool || 0; if (key in P.cool && c > P.cool[key]) cnt268('crank'); P.cool[key] = c; } }
+  try { ordPoll2723(); } catch(e){} }
+function ordPoll2723(){ const F = S.fac270, d = F && F.ord ? (F.ord.done || 0) : null; if (d == null) return; const C = mc268(); if (!C) return;
+  if (typeof C.od272i !== 'number' || d < C.od272i){ C.od272i = d; return; }
+  if (d > C.od272i){ cnt268('order', d - C.od272i); C.od272i = d; } }
+
+window.__farm2723 = { ordPoll: () => ordPoll2723(), poll: () => poll272i() };
+
+/* ---------- 二、面板照玩家示意圖（玩家 2026-12-10 22:02：上架站、打包機、優化上架；離島貨架的品項沒有圖、最高級膠囊跑版）---------- */
+IMGSRC.ui_hd_fpack2723 = IMGSRC.ui_hd_fpack2723 || IMGSRC.ui_fac_pack; if (typeof HD54 === 'object'){ HD54['打包機'] = 'fpack2723'; IMGSRC.ui_hd_fbest2723 = IMGSRC.ui_hd_fbest2723 || IMGSRC.ui_fac_pod; HD54['優化上架'] = 'fbest2723'; }
+const ic2723 = e => `<i class="ic2723" aria-hidden="true">${e}</i>`;
+const coin2723 = n => `<span class="cn2723">${coinImg()}<b>${fmtN(n)}</b></span>`;
+const sheet2723 = cls => { const sh = document.querySelector('#modal .sheet'); if (sh){ sh.classList.remove('stg2723', 'pck2723', 'bst2723', 'cln2723'); if (cls) sh.classList.add(cls); } };
+{ const _om2723 = openModal; openModal = function(title, ...a){ sheet2723(null); return _om2723(title, ...a); }; }
+
+// 上架站（重新宣告 g150 fStageInfo270）
+function fStageInfo270(o){ const F = fac270b();
+  openModal('上架站', null, (k, el) => { sheet2723('stg2723'); const draw = () => { const c = {}; for (const id of (o.items || [])) c[id] = (c[id] || 0) + 1;
+    const lv = o.arm || 0, up = lv < 3 ? (FPUT270.tiers || [4000, 9000, 18000])[lv] : 0, n = (o.items || []).length, full = n >= FSTG270, ids = Object.keys(c), noSlot = ids.filter(id => !fSlotsOf270(F, id));
+    const sec = lv ? (FPUT270.secondsPerItem || [3, 2, 1.2])[lv - 1] : 0;
+    el.innerHTML = `<div class="w2723"><p class="ds2723">加工好的東西先放在這裡（最多 ${FSTG270} 份），再上到貨架。放進哪一格照你在貨架上指定的儲位；<br>沒有指定格子、或格子滿了，就一直堆在這裡，滿了傳送帶會停。</p>
+      <section class="cd2723"><h6 class="tb2723">${ic2723('📦')}待上架商品<small>${n} / ${FSTG270} 份</small></h6>${full ? `<p class="full2723">${FSTG270} / ${FSTG270} 滿了：傳送帶停了，前面的加工機也會跟著停</p>` : ''}
+        ${ids.length ? `<div class="gl2723">${ids.map(id => `<div class="ir2723${fSlotsOf270(F, id) ? '' : ' no'}">${fIcoHTML270(id)}<span>${escapeHTML(fName270(id))}</span><b>× ${c[id]}</b>${fSlotsOf270(F, id) ? '' : '<em>（沒有指定格子）</em>'}</div>`).join('')}</div>` : '<p class="emp2723">現在是空的</p>'}
+        ${noSlot.length ? `<button class="go2723" data-go2723="slot">👉 幫它們指定格子<small>（${noSlot.map(id => escapeHTML(fName270(id))).join('、')}）</small></button>` : ''}</section>
+      <section class="cd2723"><h6 class="tb2723">${ic2723('⚙️')}搬運與上架效率</h6><div class="efr2723">
+        <span>${ic2723('🤖')}搬運機器人：<b class="y2723">${F.bots.length} 台</b></span><i></i><span>${ic2723('🗂️')}上架手臂：<b>${lv ? 'Lv ' + lv : '沒有'}</b></span><i></i>
+        <span>${ic2723('🕒')}${lv ? `每 <b>${sec}</b> 秒放 1 份` : '要自己點藍燈放'}</span></div>
+        ${F.bots.length ? '' : '<p class="wn2723">還沒有搬運機器人：點上架站手動上架</p>'}${fPort270(F, o) ? '' : '<p class="wn2723">上架站四周要留一格空地給貨架停（上架口）</p>'}</section>
+      <div class="ft2723">${up ? `<button class="btn bg2723" data-sa2723="1">${ic2723('💪')}<span>${lv ? `升級 Lv ${lv + 1}` : '買上架手臂'}</span><i></i>${coin2723(up)}</button>` : '<span class="max2723">上架手臂已經是最高級</span>'}</div></div>`;
+    paintIcons(el);
+    const b = el.querySelector('[data-sa2723]'); if (b) b.onclick = () => { const go = () => { if (!spend(up)) return; o.arm = lv + 1; save(); draw(); };
+      if (typeof noAsk47 === 'function' && noAsk47('machine')) return go(); buyAsk47({ cat: 'machine', title: lv ? '升級上架手臂' : '買上架手臂', q: '貨架到上架口時自動把東西放進指定的格子', price: up }, go); };
+    const g = el.querySelector('[data-go2723]'); if (g) g.onclick = () => slotGo2723(F, noSlot); };
+    draw(); }); }
+// 幫沒有指定格子的東西找一座有空格的貨架，打開它的「儲位」
+function slotGo2723(F, ids){ const pods = Object.entries(F.pods || {}).map(([pid, p]) => ({ pid, p, free: p.sl.filter(s => !s.id).length })).sort((a, b) => b.free - a.free);
+  if (!pods.length){ toast('還沒有貨架：先在貨架區放一座貨架，再指定格子', false, 3600); return; }
+  if (!pods[0].free) toast('貨架的格子都指定好了：可以把用不到的格子改成這些東西，或再放一座貨架', false, 4200);
+  RT.slot2723 = ids.slice(); openPod270(pods[0].p); }
+// 打開貨架「儲位」時，把要指定的東西寫在上面、空格發亮
+{ const _op2723 = openPod270; openPod270 = function(...a){ const r = _op2723(...a);
+  try { const ids = RT.slot2723; RT.slot2723 = null; const el = $('modalBody'); if (ids && ids.length && el){ const p = document.createElement('p'); p.className = 'hint2723';
+      p.innerHTML = `👉 點下面<b>發亮的空格</b>，選「${ids.map(id => escapeHTML(fName270(id))).join('」「')}」，上架站的東西就會放上來`; el.insertBefore(p, el.firstChild);
+      el.querySelectorAll('.fps270.empty').forEach(b => b.classList.add('glow2723')); } } catch(e){ console.warn(e); }
+  return r; }; }
+
+// 打包機（重新宣告 g151 openPack270）
+function openPack270(o){ const F = fac270c(); openModal('打包機', null, (k, el) => { sheet2723('pck2723'); const draw = () => { const lv = o.lv || 1, up = lv < 3 ? (FPACK270.tiers || [4000, 9000, 18000])[lv] : 0;
+    const st = o.q ? '打包中…' : o.out ? '等前面的帶子讓位' : '待命';
+    el.innerHTML = `<div class="w2723"><p class="ds2723">擺在傳送帶中間：訂單散貨從後面進來，裝好箱子往 ${FARW270[o.d]} 送。<br><span class="lvp2723">Lv ${lv}</span>：每箱 <em>${fPackSec270(o)} 秒</em>、每小時 <em>${FPACK270.kwhPerHour || .3} 度</em>。</p>
+      <hr class="hr2723"><h6 class="tb2723 st2723 ${o.q ? 'on' : o.out ? 'wait' : ''}">${st}</h6>
+      <div class="ft2723 l">${up ? `<button class="btn bg2723" data-pk2723="up"><span>升到 Lv ${lv + 1}</span><i></i>${coin2723(up)}</button>` : '<span class="max2723">已經是最高級</span>'}
+        <button class="btn gh2723" data-pk2723="sk">${ic2723('🖌️')}換造型</button><button class="btn gh2723" data-pk2723="rot">${ic2723('🔄')}換方向</button></div></div>`;
+    el.querySelectorAll('[data-pk2723]').forEach(b => b.onclick = () => { const a = b.dataset.pk2723;
+      if (a === 'sk'){ o.sk = ((o.sk || 0) + 1) % 3; save(); draw(); return; } if (a === 'rot'){ o.d = FROT270[(FROT270.indexOf(o.d) + 1) % 4]; fBump270(F); save(); draw(); return; }
+      const go = () => { if (!spend(up)) return; o.lv = lv + 1; save(); draw(); }; if (typeof noAsk47 === 'function' && noAsk47('machine')) return go(); buyAsk47({ cat: 'machine', title: '升級打包機', q: '越高級打包越快', price: up }, go); }); };
+    draw(); }); }
+
+// 優化上架（原本的「最佳上架」確認框）
+function best2723(cost, cb){ pendingPrompt = () => cb(false);
+  openModal('優化上架', null, (k, el) => { sheet2723('bst2723');
+    el.innerHTML = `<div class="w2723"><p class="ds2723">自動分析並重新排整個貨架區：熱門的東西分散到好幾座、常一起訂的放同一座，撿貨時叫的貨架趟數更少。<br>重排時每座貨架約 ${Math.round(FPOD270.bestAssignSeconds || 60)} 秒不能用。</p>
+      <section class="cd2723 cst2723">${ic2723('💰')}<i></i><span>費用</span>${coin2723(cost)}</section>
+      <div class="ft2723 l"><button class="btn bg2723" id="cfYes">${ic2723('🚀')}立即優化</button><button class="btn gh2723" id="cfNo">先不要</button></div></div>`;
+    $('cfYes').onclick = () => { pendingPrompt = null; closeModal(); cb(true); };
+    $('cfNo').onclick = () => { pendingPrompt = null; closeModal(); cb(false); }; }); }
+{ const _cb2723 = confirmBox; confirmBox = function(title, html, yes, cb){
+  if (title === '最佳上架'){ try { const F = fac270b(); return best2723((FPOD270.bestAssignPerPod || 150) * Object.keys(F.pods).length, cb); } catch(e){ console.warn(e); } }
+  return _cb2723(title, html, yes, cb); }; }
+// 貨架面板的按鈕字也改成「優化上架」
+{ const _op2723b = openPod270; openPod270 = function(...a){ const r = _op2723b(...a); try { const b = document.querySelector('#modalBody [data-pa270="best"]'); if (b) b.innerHTML = b.innerHTML.replace('最佳上架', '優化上架'); } catch(e){} return r; }; }
+
+// 離島貨架：品項圖示要畫（itemIconHTML 是 canvas，要 paintIcons）；「已經是最高級」膠囊不要擠成直的
+{ const _os2723 = openShelf269; openShelf269 = function(mi){ const r = _os2723(mi); try { const el = $('modalBody'); if (el) paintIcons(el); } catch(e){} return r; }; }
+
+// 加工廠面板的按鈕列（g157／g17x 的 pb272）：電腦版排成一列（照內容寬度），手機直的才整排滿版（玩家 2026-12-10 22:07）
+css38.textContent += `
+body:not(.m-port) #modalBody .pb272{flex-direction:row;flex-wrap:wrap;align-items:stretch}
+body:not(.m-port) #modalBody .pb272 .btn{width:auto;flex:0 1 auto;min-width:200px;max-width:100%}
+body:not(.m-port) #modalBody .pb272 .btn span{flex:1 1 auto}
+`;
+css38.textContent += `
+/* v2.72.3 面板 */
+#modal .sheet.stg2723,#modal .sheet.pck2723,#modal .sheet.bst2723{max-width:min(880px,96vw)}
+.w2723{display:flex;flex-direction:column;gap:14px}
+.ds2723{max-width:none;margin:2px 0;padding:2px 0 2px 14px;border-left:4px solid #6fb2f2;font-size:15px;line-height:1.7}
+.ds2723 em{font-style:normal;font-weight:700;color:#c98a0c}.lvp2723{display:inline-block;padding:1px 10px;border-radius:999px;background:#2f6fcb;color:#fff;font-weight:800}
+.ic2723{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:1.5em;font-size:1.1em}
+.cd2723{border:1.5px solid #9cc6ef;border-radius:16px;background:#f3f8fe;padding:0 14px 12px;overflow:hidden}
+.tb2723{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px -14px;padding:7px 26px 7px 14px;background:#dcebfb;color:#1d3550;font-size:15px;font-weight:800;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.tb2723 small{font-weight:600;font-size:12px;opacity:.75;margin-left:6px}
+.gl2723{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.ir2723{display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px solid rgba(60,90,130,.18);font-size:15px}
+.ir2723 canvas,.ir2723 img{width:30px;height:30px;flex:none}.ir2723>span{flex:1;min-width:0}.ir2723 .orgico{flex:none}.ir2723 b{font-size:16px;white-space:nowrap}.ir2723 em{font-style:normal;color:#d9443a;font-weight:700;font-size:13px;white-space:nowrap}
+.full2723{margin:0 0 6px;color:#d9443a;font-weight:700}.emp2723{margin:4px 0;opacity:.7}
+.go2723{display:block;margin:10px 0 0;padding:8px 14px;border-radius:12px;border:1.5px dashed #2f6fcb;background:#fff;color:#1f4f99;font-weight:800;font-size:14px;cursor:pointer;text-align:left}.go2723 small{font-weight:600;opacity:.8}
+.efr2723{display:flex;align-items:center;flex-wrap:wrap;gap:6px 0;font-size:15px}.efr2723 span{display:inline-flex;align-items:center;gap:2px;padding:4px 10px}.efr2723>i{width:1px;height:26px;background:rgba(60,90,130,.3)}
+.y2723{color:#c98a0c}.wn2723{margin:6px 0 0;color:#d9443a;font-size:13px;font-weight:700}
+.ft2723{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}.ft2723.l{justify-content:flex-start}
+.bg2723{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:16px;font-size:17px;font-weight:800;background:#1e6fc8;border:2px solid #4aa3ff;color:#fff;box-shadow:0 0 0 3px rgba(74,163,255,.25)}
+.bg2723>i{width:1px;height:26px;background:rgba(255,255,255,.4)}.cn2723{display:inline-flex;align-items:center;gap:6px}.cn2723 img{width:24px;height:24px}.cn2723 b{font-size:18px}
+.gh2723{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:16px;font-size:16px;font-weight:800;background:#fff;border:1.5px solid #b9c7d6;color:#1d3550}
+.max2723{display:inline-flex;align-items:center;white-space:nowrap;padding:10px 18px;border-radius:14px;background:rgba(63,176,106,.16);color:#2d6a33;font-weight:800}
+.hr2723{border:none;border-top:1px solid rgba(60,90,130,.2);margin:0}
+.st2723{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);align-self:flex-start}.st2723.on{background:#d9f0d0;color:#2d6a33}.st2723.wait{background:#fde9c8;color:#8a5a10}
+.cst2723{display:flex;align-items:center;gap:14px;padding:14px 18px;font-size:17px;font-weight:700}.cst2723 .ic2723{font-size:30px;width:auto}.cst2723>i{width:1px;height:30px;background:rgba(60,90,130,.3)}.cst2723 .cn2723 b{font-size:24px;color:#c98a0c}
+.hint2723{margin:0 0 8px;padding:8px 12px;border-radius:12px;background:#fff6d8;color:#6a4a00;font-weight:700}
+.fps270.glow2723{box-shadow:0 0 0 3px #f5b400,0 0 12px rgba(245,180,0,.7);animation:gl2723 1.2s ease-in-out infinite}@keyframes gl2723{50%{box-shadow:0 0 0 3px #f5b400,0 0 2px rgba(245,180,0,.2)}}
+body.night .ds2723{color:#e8f0fc}body.night .ds2723 em,body.night .y2723,body.night .cst2723 .cn2723 b{color:#ffcf4a}
+body.night .cd2723{background:rgba(30,60,110,.35);border-color:rgba(110,170,240,.55)}body.night .tb2723{background:rgba(110,170,240,.22);color:#eaf3ff}
+body.night .ir2723{border-color:rgba(160,190,230,.18);color:#eaf3ff}body.night .ir2723 em,body.night .full2723,body.night .wn2723{color:#ff8a7a}
+body.night .go2723{background:rgba(255,255,255,.06);color:#9fd0ff;border-color:#6fb2f2}body.night .efr2723{color:#eaf3ff}body.night .efr2723>i,body.night .cst2723>i{background:rgba(220,235,255,.3)}
+body.night .gh2723{background:rgba(255,255,255,.1);border-color:rgba(220,235,255,.45);color:#eaf3ff}body.night .hr2723{border-color:rgba(160,190,230,.25)}
+body.night .max2723{background:rgba(63,176,106,.22);color:#9be3b0}body.night .cst2723{color:#eaf3ff}body.night .hint2723{background:rgba(255,200,90,.16);color:#ffd98a}
+body.night .st2723{background:rgba(110,170,240,.22)}body.night .st2723.on{background:rgba(63,176,106,.28);color:#bff0cc}body.night .st2723.wait{background:rgba(255,200,90,.2);color:#ffd98a}
+body.m .gl2723,body.m-port .gl2723{grid-template-columns:1fr}body.m-port .ds2723{font-size:14px}body.m-port .bg2723,body.m-port .gh2723{flex:1;justify-content:center;padding:10px 12px;font-size:15px}
+body.m-port .efr2723{flex-direction:column;align-items:flex-start}
+body.m-port .ft2723 .bg2723{flex:1 1 100%}body.m-port .ft2723 .gh2723{flex:1 1 40%}body.m-port .ft2723 .btn{white-space:nowrap}body.m-port .efr2723>i{display:none}
+.shb270 .pill.ok{flex:1 1 100%;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:10px 14px;border-radius:14px;font-size:14px}
+.shl269 span canvas.ico{width:22px;height:22px}
+`;
+Object.assign(window.__farm2723, { cleaners: () => openCleaners270(), stage: o => fStageInfo270(o), pack: o => openPack270(o), best: (c, cb) => best2723(c, cb), slotGo: ids => slotGo2723(fac270b(), ids) });
+
+/* ---------- 三、廠房清潔機器人照玩家示意圖（玩家 2026-12-10 22:18）---------- */
+// 重新宣告 g152 openCleaners270
+function openCleaners270(){ const F = fac270d(), TN = ['初級', '中級', '高級'];
+  const draw = el => { const bs = fCBases270(F), tiers = FCLN270.tiers || [], now = Date.now(), deb = Object.values(F.deb), d1 = deb.filter(d => !d.dirt).length, d2 = deb.length - d1, lvOk = S.player.level >= (FCLN270.unlockLevel || 5);
+    const ico = `<img class="cli2723" src="${IMGSRC.ui_fac_clean || ''}" alt="">`;
+    el.innerHTML = `<div class="w2723"><p class="ds2723">履帶式小車，只在加工廠工作：先清掃廠房的雜物、再清加工機旁邊的碎屑和油漬。<br>住在清潔基座，沒電回基座充。</p>
+      <section class="cd2723 cls2723"><h6 class="tb2723">${ic2723('🧹')}目前狀態</h6><span>${ic2723('📦')}待清雜物 <b>${d1}</b> 個</span><i></i><span>${ic2723('✨')}日常髒污 <b>${d2}</b> 格</span><em class="own2723">${ic2723('🤖')}現有 ${F.cln.length} 台</em></section>
+      ${deb.length ? '<p class="sub2723">也可以自己點一下雜物、髒污來清。</p>' : ''}
+      ${F.cln.length ? `<div class="cll2723">${F.cln.map(c => { const T = fCTier270(c); return `<span>${TN[c.tier || 0]}${c.until ? '（租的）' : ''}：${({ idle: '待命', go: '過去清', clean: '清潔中', home: '回基座', charge: c.nopow ? '充電：停電中' : '充電中' })[c.st] || '待命'} · 電量 ${Math.round(c.batt / (T.workHours * 3600) * 100)}%${c.until ? ` · 還有 ${fmtLeft270((c.until - now) / 1000)}` : ''}</span>`; }).join('')}</div>` : ''}
+      ${bs.length ? '' : `<div class="nob2723"><span>還沒有清潔基座：先放一座（第一座免費）</span><button class="btn bg2723" data-cb2723="1">放清潔基座</button></div>`}
+      ${lvOk ? '' : `<p class="wn2723">Lv ${FCLN270.unlockLevel || 5} 才能買</p>`}
+      <h6 class="tb2723 sec2723">買</h6>${tiers.map((T, i) => `<div class="cd2723 buy2723">${ico}<span class="bn2723"><b>${TN[i]}</b><small>工作 ${T.workHours} 小時・每 ${T.secondsPerItem} 秒清 1 個（大件 ×${FCLN270.bigMult || 3}）・每次 ${T.kwh} 度</small></span><i></i>
+        <button class="btn bg2723 pr2723" data-cl2723="${i}" ${bs.length && lvOk ? '' : 'disabled'}>${coin2723(T.buy)}</button></div>`).join('')}
+      <h6 class="tb2723 sec2723">租（初級）</h6><div class="rnt2723">${(FCLN270.rent || []).map((r, i) => `<button class="btn gh2723" data-cr2723="${i}" ${bs.length ? '' : 'disabled'}>${ic2723('🕒')}<span>${r.hours} 小時</span><i></i>${coin2723(r.cost)}</button>`).join('')}</div></div>`;
+    paintIcons(el);
+    const cb = el.querySelector('[data-cb2723]'); if (cb) cb.onclick = () => { RT.ft270.tool = 'cbase'; closeModal(); fUI270(); toast('點地板放清潔基座'); };
+    el.querySelectorAll('[data-cl2723]').forEach(b => b.onclick = () => { const i = +b.dataset.cl2723, T = tiers[i], pay = () => { if (!spend(T.buy)) return; try { logCoinReason61('加工廠：清潔機器人'); } catch(e){} fNewCln270(F, i); draw(el); };
+      if (typeof noAsk47 === 'function' && noAsk47('robot')) return pay(); buyAsk47({ cat: 'robot', title: `買廠房清潔機器人（${TN[i]}）`, q: '只在加工廠工作：清擴廠雜物和日常髒污', price: T.buy }, pay); });
+    el.querySelectorAll('[data-cr2723]').forEach(b => b.onclick = () => { const r = (FCLN270.rent || [])[+b.dataset.cr2723]; if (!spend(r.cost)) return; fNewCln270(F, 0, Date.now() + r.hours * 3600e3); draw(el); }); };
+  openModal('廠房清潔機器人', null, (k, el) => { sheet2723('cln2723'); draw(el); }); }
+css38.textContent += `
+#modal .sheet.cln2723{max-width:min(880px,96vw)}
+.cls2723{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:0 10px 0 0;font-size:15px}.cls2723 .tb2723{margin:0 8px 0 0;align-self:stretch;padding:12px 28px 12px 16px}
+.cls2723>i{width:1px;height:26px;background:rgba(60,90,130,.3)}.cls2723 b{font-size:17px}.own2723{margin-left:auto;font-style:normal;font-weight:800;padding:6px 14px;border-radius:12px;background:#cfe6ff;color:#14385f}
+.sub2723{margin:-6px 0 0;font-size:13px;opacity:.8}.cll2723{display:flex;flex-direction:column;gap:4px;font-size:13px;opacity:.9;margin-top:-6px}
+.nob2723{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#d9443a;font-weight:700}
+.sec2723{margin:2px 0 -4px;align-self:flex-start;border-radius:10px 0 0 10px}
+.buy2723{display:flex;align-items:center;gap:14px;padding:10px 14px}.buy2723 .cli2723{width:54px;height:40px;object-fit:contain}.bn2723{flex:1;display:flex;flex-direction:column;gap:2px}.bn2723 b{font-size:19px}.bn2723 small{font-size:14px;opacity:.85}
+.buy2723>i{width:1px;height:40px;background:rgba(60,90,130,.3)}.pr2723{min-width:170px;justify-content:center}.pr2723:disabled{opacity:.5}
+.rnt2723{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.rnt2723 .gh2723{justify-content:center}.rnt2723 .gh2723>i{width:1px;height:24px;background:rgba(60,90,130,.3)}
+body.night .own2723{background:rgba(140,200,255,.85);color:#0d2a4a}body.night .cls2723>i,body.night .buy2723>i,body.night .rnt2723 .gh2723>i{background:rgba(220,235,255,.3)}body.night .cls2723,body.night .buy2723{color:#eaf3ff}body.night .nob2723{color:#ff8a7a}
+body.m-port .rnt2723{grid-template-columns:1fr}body.m-port .buy2723{flex-wrap:wrap}body.m-port .buy2723>i{display:none}body.m-port .pr2723{flex:1 1 100%}body.m-port .own2723{margin-left:0}
+`;
+
+/* ---------- 四、介面小圖示先在背景載好（玩家 2026-12-10 22:19：選單、面板的圖常常要等一下才出來）----------
+   原因：介面圖（ui_*）一張一個檔，1,385 張，全部解開約 295 MB，所以原本是「用到才載」（g64／g135）。
+   選單、面板用 <img src="sprites/ui_xxx.png">（沒有 ?v=），地圖、小圖示畫布用 ?v=雜湊 的網址 → 兩邊不共用瀏覽器記憶體裡的圖；
+   第一次打開某個面板時才開始下載／解碼，所以先空白、過一下才出現（GitHub Pages 又只讓瀏覽器快取 10 分鐘，之後要再問一次網站）。
+   修法：進到農場後，趁閒的時候（每次 4 張）把「小的介面圖」用跟 <img> 一樣的網址先載好、解碼、留在記憶體：
+   電腦 128×128 以內＋面板抬頭圖示（約 630 張、約 23 MB），手機 96×96 以內＋抬頭圖示（約 460 張、約 12 MB）；大張的背景圖照舊用到才載。 */
+function uiPreList2723(){ const lim = (typeof isM === 'function' && isM()) ? 96 : 128, out = [];
+  for (const k of Object.keys(IMGSRC)){ if (!k.startsWith('ui_')) continue; const A = ATLAS[k]; if (!A) continue;
+    const w = (A.frameWidth || 0) * (A.frames || 1), h = A.frameHeight || 0; if ((w <= lim && h <= lim) || (k.startsWith('ui_hd_') && w <= 200 && h <= 200)) out.push(k); }
+  // 選單、工具列、加工廠先載
+  const pri = k => /^ui_(tool_|hd_|fac_|coin|shed|news|forecast|bill|robot_charger|battery|electric|weather_)/.test(k) ? 0 : 1;
+  return out.sort((a, b) => pri(a) - pri(b)); }
+function uiPreload2723(){ if (RT.uiPre2723) return; const list = uiPreList2723(); RT.uiPre2723 = { keep: [], left: list.length, done: 0, srcs: new Set() };
+  const P = RT.uiPre2723, idle = window.requestIdleCallback || (f => setTimeout(f, 60));
+  const next = () => { if (!list.length) return; const k = list.shift(), src = IMGSRC[k]; if (!src || P.srcs.has(src) || /^data:|^blob:/.test(src)){ P.left--; return idle(next); }
+    P.srcs.add(src); const im = new Image(); im.decoding = 'async';
+    const fin = () => { P.left--; P.done++; idle(next); };
+    im.onload = () => { P.keep.push(im); (im.decode ? im.decode().catch(() => {}) : Promise.resolve()).then(fin); }; im.onerror = fin; im.src = src; };
+  for (let i = 0; i < 4; i++) idle(next); }
+{ const t = setInterval(() => { try { if (typeof S !== 'undefined' && S && S.maps){ clearInterval(t); setTimeout(uiPreload2723, 3000); } } catch(e){} }, 1000); }
+Object.assign(window.__farm2723, { uiPre: () => RT.uiPre2723 && { left: RT.uiPre2723.left, done: RT.uiPre2723.done }, uiList: () => uiPreList2723().length });
+
+/* ---------- 五、切到別的分頁再回來，畫面瞬間沒圖（玩家 2026-12-10 22:31，電腦版 Chrome）----------
+   原因：g64 每分鐘把「超過 5 分鐘沒畫到」的圖丟掉（省手機記憶體），用到時再重新載入。分頁在背景時畫面不畫（requestAnimationFrame 停了），
+   但計時器照跑（背景分頁一分鐘一次）→ 在別的分頁待超過 5 分鐘，地圖、建物、動物的圖全部被當成「沒在用」丟掉，切回來時要重新載入、解碼，先空白一下。
+   修法（只限電腦版）：分頁藏起來時，現在已經載好的圖先標成「還在用」；切回來時從那一刻重新算 5 分鐘。真的很久沒畫到的圖（例如關掉的面板）照舊會丟。 */
+// 只在電腦版（滑鼠、沒有觸控）這樣做；手機、平板照原本的做法，背景時記憶體照樣放掉（玩家 22:36：手機比較擔心發燙，效能已經優化過一次）
+const desk2723 = () => { try { return !(typeof isM === 'function' && isM()) && !(window.matchMedia && matchMedia('(pointer: coarse)').matches); } catch(e){ return false; } };
+document.addEventListener('visibilitychange', () => { try { const now = performance.now();
+  if (document.hidden){ if (!desk2723()) return; for (const e of Object.values(LZ64.files)) if (e.ok){ e.used = now + 864e5; e.pin2723 = 1; } }
+  else { for (const e of Object.values(LZ64.files)) if (e.pin2723){ e.pin2723 = 0; e.used = now; } } } catch(e){} });
+Object.assign(window.__farm2723, { desk: () => desk2723(), lzFake: () => { LZ64.files.__t2723 = { src: '__t2723', keys: [], im: new Image(), ok: true, used: performance.now() - 6 * 60e3 }; }, lz: () => { const now = performance.now(), L = Object.values(LZ64.files).filter(e => e.ok); return { ok: L.length, pinned: L.filter(e => e.used > now + 36e5).length, fresh: L.filter(e => now - e.used < 5000).length }; } });
+
+/* ===== g190_v2723s：v2.72.3 · 五 離島貨架可以擴充（玩家 2026-12-10 22:18 選 A；規則文件「v2.72.3 · 五」）=====
+   一座島最多 SH269.maxPerIsland（4）座貨架；容量加在一起、東西放在一起（還是 S.sh269[mi].it 一份）。
+   資料：S.sh269[mi] = { lv, it, k, ex: [{ lv, k }] }——原本那座（lv、k）就是第 1 座，ex 是第 2～4 座（k＝null 是收在倉庫）。
+     規定：只要這座島有放任何一座，S.sh269[mi].k 一定是放著的那座（第 1 座收回時跟放著的那座對調），
+     所以舊程式用 sh.k 找「貨架在哪」（裝貨機器人待命、g163 等）都照常能用。
+   第 1 座免費；第 2、3、4 座照 SH269.extraCost（5,000／10,000／20,000）付一次，收回倉庫再放免費、等級保留。每座各自從 Lv1 升級（價錢照 upgradeCost）。
+   列車：停靠站找「任何一座貨架旁、離傳送門最近」的軌道（plan269 重新宣告）；裝貨機器人走到離車頭最近那座（ldWork270 重新宣告）。
+   收回：剩下的幾座放得下貨架上的東西才能收；最後一座要空了才能收（照舊）。
+   滿了：提示「先運回主島，或再放一座貨架、升級貨架」（TX269.shelfFull）。
+   存檔：旗標 v2723s（補 ex: []）。 */
+const SHX2723s = { max: SH269.maxPerIsland || 4, cost: SH269.extraCost || [5000, 10000, 20000] };
+const shNm2723s = () => SH269.name || '貨架';
+
+/* ---------- 1. 資料 ---------- */
+function shs269(){ S.sh269 = S.sh269 || {};
+  for (let mi = 0; mi < S.maps.length; mi++){ if (mi === MAIN269) continue; const sh = S.sh269[mi];
+    if (!sh) S.sh269[mi] = { lv: 1, it: {}, k: null, ex: [] }; else if (!Array.isArray(sh.ex)) sh.ex = []; }
+  return S.sh269; }
+const shAll2723s = sh => sh ? [sh, ...(Array.isArray(sh.ex) ? sh.ex : (sh.ex = []))] : [];
+// 對照地圖：每座的格子要真的是貨架、不能兩座指同一格；搬走的接回沒人認的貨架格；第 1 座沒放時跟放著的那座對調
+function shSync2723s(mi){ const sh = shOf269(mi), M = S.maps[mi]; if (!sh || !M || !M.tiles) return sh; const E = shAll2723s(sh);
+  let bad = false; const seen = new Set();
+  for (const e of E){ if (e.k == null) continue; if (!isSh269(M.tiles[e.k]) || seen.has(e.k)){ bad = true; break; } seen.add(e.k); }
+  if (bad){ const cells = shCells270y(mi), set = new Set(cells), used = new Set(), lost = [];
+    for (const e of E){ if (e.k == null) continue; if (set.has(e.k) && !used.has(e.k)) used.add(e.k); else { e.k = null; lost.push(e); } }
+    for (const c of cells){ if (used.has(c)) continue; const e = lost.shift(); if (!e) break; e.k = c; used.add(c); } }
+  if (sh.k == null){ const o = sh.ex.find(e => e.k != null); if (o){ const lv = sh.lv; sh.lv = o.lv; sh.k = o.k; o.lv = lv; o.k = null; } }
+  return sh; }
+function shPlaced269(mi){ const sh = shOf269(mi); if (!sh) return false; shSync2723s(mi); return sh.k != null; }
+const shOn2723s = mi => { const sh = shOf269(mi); if (!sh) return []; shSync2723s(mi); return shAll2723s(sh).filter(e => e.k != null); };
+function shCapT2723s(mi){ const sh = shOf269(mi); if (!sh) return 0; const on = shOn2723s(mi); return on.length ? on.reduce((a, e) => a + shCap269(e.lv), 0) : shCap269(sh.lv); }
+const shFreeT2723s = mi => { const sh = shOf269(mi); return sh ? Math.max(0, shCapT2723s(mi) - shUsed269(sh)) : 0; };
+function shMiOf2723s(sh){ if (!sh || !S || !S.sh269) return null; for (const k in S.sh269) if (S.sh269[k] === sh) return +k; return null; }
+// 下一座：倉庫裡有收著的就免費；不然要買（null＝已經 4 座）
+function shNext2723s(mi){ const sh = shOf269(mi); if (!sh) return null; shSync2723s(mi); const E = shAll2723s(sh), st = E.find(e => e.k == null);
+  if (st) return { i: E.indexOf(st) + 1, cost: 0, e: st };
+  if (E.length >= SHX2723s.max) return null;
+  const c = SHX2723s.cost[E.length - 1]; return { i: E.length + 1, cost: c != null ? c : SHX2723s.cost[SHX2723s.cost.length - 1] || 5000, e: null }; }
+// 同一座島沒人認的貨架格收掉（g163 每座島載入時檢查一次；現在可以有好幾座，只收多出來的）
+function shDedupe270y(mi){ const sh = shOf269(mi); if (!sh) return 0; shSync2723s(mi); const M = S.maps[mi]; if (!M || !M.tiles) return 0;
+  const mine = new Set(shAll2723s(sh).map(e => e.k).filter(k => k != null)); let n = 0;
+  for (const k of shCells270y(mi)){ if (!mine.has(k)){ delete M.tiles[k]; n++; } }
+  if (n){ RT.decoVer++; RT.regionsAt = 0; } return n; }
+
+/* ---------- 2. 容量改成加總：用到容量的函式重新宣告 ---------- */
+function shFill269(sh){ const mi = shMiOf2723s(sh), u = shUsed269(sh), c = mi != null ? shCapT2723s(mi) : shCap269(sh.lv); return u <= 0 ? 'empty' : u >= c * .6 ? 'full' : 'half'; }
+function shWhy269(mi, need){ if (mi === MAIN269) return null; const m = missing269(mi);
+  if (m.length) return (TX269.needSetup ? tx269(TX269.needSetup, mi) : `要在【${isName269(mi)}】放貨架、蓋傳送門，才能收成`) + '：' + m.join('、');
+  const f = shFreeT2723s(mi); if (need > f) return tx269(TX269.shelfFull || '【{island}】貨架滿了：先運回主島，或再放一座貨架、升級貨架', mi) + `（還剩 ${f} 份）`;
+  return null; }
+function fullHive(){ const at = RB.kinds.honey.collectAtJars || 10; for (let mi = 0; mi < S.maps.length; mi++){ const M = S.maps[mi];
+    if (mi !== MAIN269 && (!ready269(mi) || shFreeT2723s(mi) < 1)) continue; if (mi === MAIN269 && invFree() < 1) continue;
+    for (const k in M.tiles){ const T = M.tiles[k]; if (isHive(T) && honeyStored(T) >= at) return { mi, k, T }; } } return null; }
+function honeyStep(dt){
+  const U = S.robots.honey; U.acc = (U.acc || 0) + dt / 30;
+  while (U.acc >= 1){ U.acc -= 1; const h = fullHive(); if (!h){ U.acc = 0; break; }
+    const sh = h.mi === MAIN269 ? null : shOf269(h.mi), room = () => sh ? shFreeT2723s(h.mi) : invFree();
+    for (const id of Object.keys(h.T.honey)){ const n = Math.min(h.T.honey[id], room()); if (n <= 0) break; if (sh) sh.it[id] = (sh.it[id] || 0) + n; else invAdd(id, n); h.T.honey[id] -= n; if (!h.T.honey[id]) delete h.T.honey[id]; }
+    const [x, y] = pkey(h.k); RT.honeyBot = { mi: h.mi, x, y }; } }
+
+/* ---------- 3. 放、收回、升級 ---------- */
+function placeShelf269(M, x, y){ const mi = S.cur, k = tkey(x, y), T = M.tiles[k], { cx, cy } = center(x, y), nm = shNm2723s();
+  if (mi === MAIN269){ toast(`【${isName269(MAIN269)}】的收成直接進農產倉庫，不用${nm}`); return; }
+  const sh = shOf269(mi); if (!sh) return; shSync2723s(mi);
+  if (isSh269(T)){ openShelf269(mi, k); return; }
+  const nx = shNext2723s(mi); if (!nx){ toast(String(TX269.shelfMax || '這座島已經有 {n} 座貨架（最多 {n} 座）').replace(/\{n\}/g, SHX2723s.max) + '：可以升級貨架，或先運回主島'); return; }
+  if (T && T.t !== 'weed'){ toast(`${nm}要放在空草地上`); return; }
+  const go = () => { const T2 = M.tiles[k]; if (T2 && T2.t !== 'weed'){ toast(`${nm}要放在空草地上`); return; }
+    let e = nx.e;
+    if (!e){ RT.coinWhy.push(`第 ${nx.i} 座${nm}`); try { if (!spend(nx.cost)) return; } finally { RT.coinWhy.pop(); } e = { lv: 1, k: null }; sh.ex.push(e); }
+    if (T2) pullWeed(M, k, cx, cy);
+    M.tiles[k] = { t: 'device', id: 'shelf269' }; e.k = k; shSync2723s(mi); RT.decoVer++; RT.regionsAt = 0; RT.ld270 = null; sfx('place');
+    floatText(cx, cy - 30, `${nm} Lv ${e.lv}`, '#6a4a1a', 11);
+    const n = shOn2723s(mi).length, m = missing269(mi);
+    if (m.length) toast(`還要：${m.join('、')}`, false, 4200);
+    else if (n > 1) toast(`【${isName269(mi)}】第 ${n} 座${nm}放好了：${n} 座一共可以放 ${fmtN(shCapT2723s(mi))} 份（東西放在一起，列車停哪一座旁都能裝）`, true, 4200);
+    else toast(`【${isName269(mi)}】可以收成了：收成先放${nm}，用運輸列車運回主島`, true, 3600);
+    afterAction(); UIbuildTray(); updateHint(); };
+  if (!nx.cost || noAsk47('build')) return go();
+  buyAsk47({ cat: 'build', title: `再放一座${nm}（第 ${nx.i} 座）`, spr: ['ui_shelf', 0], price: nx.cost, okText: '確定購買',
+    q: `這座島的${nm}容量加在一起、東西放在一起。新的這座從 Lv 1（${fmtN(shCap269(1))} 份）開始，可以各自升級；收回倉庫再放免費。` }, go); }
+function storeShelf269(mi, k){ const sh = shOf269(mi); if (!sh || !shPlaced269(mi)) return; const nm = shNm2723s(), on = shOn2723s(mi);
+  const e = (k != null && on.find(q => q.k === k)) || on[on.length - 1]; if (!e) return;
+  const used = shUsed269(sh), rest = shCapT2723s(mi) - shCap269(e.lv);
+  if (on.length === 1 && used > 0){ toast(`${nm}上還有東西：先運回主島，空了才能收回`); return; }
+  if (on.length > 1 && used > rest){ toast(`${nm}上有 ${fmtN(used)} 份，收掉這座剩下的只放得下 ${fmtN(rest)} 份：先運回主島一些再收`, false, 4200); return; }
+  delete S.maps[mi].tiles[e.k]; e.k = null; shSync2723s(mi); RT.decoVer++; RT.regionsAt = 0; RT.ld270 = null; sfx('click');
+  if (on.length === 1) toast(`${nm}收回倉庫了（等級保留，再放免費）；放回去之前這座島不能收成`, false, 3600);
+  else toast(`${nm}收回倉庫了（等級保留，再放免費）：這座島還有 ${on.length - 1} 座，一共 ${fmtN(shCapT2723s(mi))} 份`, false, 3600);
+  afterAction(); UIbuildTray(); }
+function upShelf269(mi, k){ const sh = shOf269(mi); if (!sh) return false; const max = SH269.maxLevel || 10, nm = shNm2723s();
+  const e = (k != null && shAll2723s(sh).find(q => q.k === k)) || sh;
+  if (e.lv >= max){ toast(`${nm}已經是最高級 Lv ${max}`); return false; }
+  const cost = (SH269.upgradeCost || [])[e.lv] || Math.round(1000 * Math.pow(1.4, e.lv - 1) / 10) * 10;
+  RT.coinWhy.push(`${nm}升級`); try { if (!spend(cost)) return false; } finally { RT.coinWhy.pop(); }
+  e.lv++; RT.decoVer++; sfx('levelup');
+  const n = shOn2723s(mi).length; toast(n > 1 ? `${nm}升到 Lv ${e.lv}：${n} 座一共可以放 ${fmtN(shCapT2723s(mi))} 份` : `${nm}升到 Lv ${e.lv}：可以放 ${fmtN(shCap269(e.lv))} 份`, true);
+  afterAction(); return true; }
+
+/* ---------- 4. 面板：上面是加總，中間每座一列（升級、收回），下面「再放一座」 ---------- */
+const SVG2723s = { add: '<svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="#4caf50" stroke="#2e7d32" stroke-width="1.4"/><path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>' };
+function openShelf269(mi, k){ const nm = shNm2723s(); if (k != null) RT.shTap2723s = { mi, k };
+  openModal(nm, null, (_, el) => { const sh = shOf269(mi); if (!sh){ el.innerHTML = '<p>主島沒有貨架</p>'; return; }
+    shSync2723s(mi); const E = shAll2723s(sh), on = E.filter(e => e.k != null), u = shUsed269(sh), c = shCapT2723s(mi), max = SH269.maxLevel || 10, m = missing269(mi), nx = shNext2723s(mi);
+    const tap = RT.shTap2723s && RT.shTap2723s.mi === mi ? RT.shTap2723s.k : null;
+    const ids = Object.keys(sh.it).filter(id => sh.it[id] > 0).sort((a, b) => sh.it[b] - sh.it[a]);
+    const row = (e, i) => { const nxt = e.lv < max ? (SH269.upgradeCost || [])[e.lv] : null, kk = e.k == null ? '' : e.k;
+      return `<div class="sr2723s${e.k != null && e.k === tap ? ' cur' : ''}${e.k == null ? ' off' : ''}"><img src="${IMGSRC['ui_shelf'] || ''}" alt=""><div class="si2723s"><b>第 ${i + 1} 座</b><span class="lv270">Lv ${e.lv}</span><small>${fmtN(shCap269(e.lv))} 份${e.k == null ? ' · 收在倉庫（再放免費）' : ''}</small></div>`
+        + (e.k == null ? '' : (nxt != null ? `<button class="btn up270" data-shup269="${kk}">${SVGSH270.up}<span>Lv ${e.lv + 1}（${fmtN(shCap269(e.lv + 1))} 份）</span><em>${coinImg()}${fmtN(nxt)}</em></button>` : `<span class="pill ok">已經是最高級 Lv ${max}</span>`)
+          + `<button class="btn ghost" data-shst269="${kk}">${SVGSH270.store}<span>收回倉庫</span></button>`) + '</div>'; };
+    const one = E.length === 1;   // 只有 1 座：照原本的版面（升級、收回倉庫在下面那排），多一個「再放一座」
+    const oneBtns = () => { const nxt = sh.lv < max ? (SH269.upgradeCost || [])[sh.lv] : null, kk = sh.k == null ? '' : sh.k;
+      return (nxt != null ? `<button class="btn up270" data-shup269="${kk}">${SVGSH270.up}<span>升到 Lv ${sh.lv + 1}（${fmtN(shCap269(sh.lv + 1))} 份）</span><em>${coinImg()}${fmtN(nxt)}</em></button>` : `<span class="pill ok">已經是最高級 Lv ${max}</span>`)
+        + (sh.k != null ? `<button class="btn ghost" data-shst269="${kk}">${SVGSH270.store}<span>收回倉庫</span></button>` : ''); };
+    el.innerHTML = `<div class="sh269 sh270 sh2723s"><div class="shh270"><img class="big270" src="${IMGSRC['ui_hd_shelf'] || ''}" alt=""><div class="shr270">`
+      + `<div class="sht270"><b>【${escapeHTML(isName269(mi))}】${nm}</b>${one ? `<span class="lv270">Lv ${sh.lv}</span>` : `<span class="lv270 n2723s">${on.length} 座</span>`}</div>`
+      + `<div class="bar269 bar270"><i style="width:${Math.min(100, Math.round(u / Math.max(1, c) * 100))}%"></i></div>`
+      + `<div class="cnt270">${SVGSH270.box}<b>${fmtN(u)} / ${fmtN(c)} 份</b>${u >= c ? '<small>滿了：這座島暫停收成 · 再放一座貨架或升級</small>' : ''}</div></div></div>`
+      + (m.length ? `<div class="inf270 warn">${SVGSH270.info}<p>還不能收成：${m.map(escapeHTML).join('、')}</p></div>`
+        : `<div class="inf270">${SVGSH270.info}<p>這座島的收成先放這裡，還不算進農產倉庫；<br>用運輸列車經${PT269.name || '傳送門'}運回【${escapeHTML(isName269(MAIN269))}】才算入倉。${on.length > 1 ? `<br>${on.length} 座的容量加在一起、東西放在一起，列車停在哪一座旁邊都能裝。` : ''}</p></div>`)
+      + (ids.length ? `<div class="emp270 has">${SVGSH270.box}<b>貨架上有 ${ids.length} 種</b></div><div class="shl269">${ids.map(id => `<span>${itemIconHTML(id)}${escapeHTML(itemName(id))}<b>×${fmtN(sh.it[id])}</b></span>`).join('')}</div>`
+        : `<div class="emp270">${SVGSH270.box}<b>貨架是空的</b></div>`)
+      + (one ? '' : `<div class="sl2723s">${E.map(row).join('')}</div>`)
+      + `<div class="shb269 shb270">${one ? oneBtns() : ''}${nx ? `<button class="btn ad2723s" data-shadd2723s>${SVG2723s.add}<span>再放一座${nm}（第 ${nx.i} 座）</span><em>${nx.cost ? `${coinImg()}${fmtN(nx.cost)}` : '免費'}</em></button>` : `<span class="pill ok">已經 ${SHX2723s.max} 座（最多）</span>`}</div></div>`;
+    el.querySelectorAll('[data-shup269]').forEach(b => b.onclick = () => { if (upShelf269(mi, b.dataset.shup269 || null)) openShelf269(mi); });
+    el.querySelectorAll('[data-shst269]').forEach(b => b.onclick = () => { closeModal(); storeShelf269(mi, b.dataset.shst269 || null); });
+    const ad = el.querySelector('[data-shadd2723s]'); if (ad) ad.onclick = () => { closeModal(); shPick2723s(); }; }); }
+// 「再放一座」：選好貨架工具，點空草地放
+function shPick2723s(){ try { setTool('build'); } catch(e){ S.sel.tool = 'build'; } S.sel.build = 'shelf269'; UIbuildTray(); updateHint();
+  const nx = shNext2723s(S.cur); if (nx) toast(`點空草地放第 ${nx.i} 座${shNm2723s()}${nx.cost ? `（${fmtN(nx.cost)} 金幣，放好才扣）` : '（免費）'}`, false, 3600); }
+
+/* ---------- 5. 點擊、搬移：知道是哪一座 ---------- */
+{ const _od2723s = openDevice; openDevice = function(M, k, T){ if (isSh269(T)){ const mi = S.maps.indexOf(M); RT.shTap2723s = { mi, k }; return openShelf269(mi, k); } return _od2723s(M, k, T); }; }
+{ const _act2723s = act; act = function(x, y){
+  try { if (S && !UI.expand && !RT.mv && !RT.gmv){ const M = curMap(); if (inMap(M, x, y)){ const k = tkey(x, y), T = M.tiles[k], tool = S.sel.tool;
+        if (isSh269(T) && tool !== 'move' && tool !== 'railjoin'){ const mi = S.cur; RT.shTap2723s = { mi, k };
+          if (tool === 'remove' || tool === 'store'){ storeShelf269(mi, k); return; }
+          openShelf269(mi, k); return; } } } } catch(e){ console.warn(e); }
+  return _act2723s(x, y); }; }
+// 搬好：哪一座搬走就改哪一座的格子（g163 會把 sh.k 指到第一個貨架格，對多座不對）
+{ const _dm2723s = dropMove; dropMove = function(...a){ const m = RT.mv; let mi = null, from = null, snap = null, before = null;
+  try { if (m && m.o && m.o.cells && m.o.cells.length === 1 && isSh269(S.maps[m.mi].tiles[m.o.cells[0]])){ mi = m.mi; from = m.o.cells[0]; const sh = shOf269(mi);
+      if (sh){ snap = shAll2723s(sh).map(e => [e, e.k]); before = new Set(shCells270y(mi)); } } } catch(e){}
+  const r = _dm2723s(...a);
+  try { if (snap){ for (const [e, k] of snap) e.k = k; const M = S.maps[mi];
+      if (!isSh269(M.tiles[from])){ const nk = shCells270y(mi).find(c => !before.has(c)), hit = snap.find(([, k]) => k === from); if (hit) hit[0].k = nk || null; }
+      shSync2723s(mi); RT.ld270 = null; RT.decoVer++; } } catch(e){ console.warn(e); }
+  return r; }; }
+// 拖到倉庫：收的是拖的那一座
+{ const _sto2723s = storeMoved; storeMoved = function(...a){ const m = RT.mv; let mi = null, k = null;
+  try { if (m && m.o && m.o.cells && isSh269(S.maps[m.mi].tiles[m.o.cells[0]])){ mi = m.mi; k = m.o.cells[0]; } } catch(e){}
+  if (mi == null) return _sto2723s(...a);
+  setStoreTarget(null); RT.mv = null; updateHint(); storeShelf269(mi, k); try { updMoveBar(); } catch(e){} }; }
+
+/* ---------- 6. 畫：每座畫自己的等級；一半／滿照整座島的加總 ---------- */
+{ const _dd2723s = drawDevice; drawDevice = function(T, k, cx, cy, t){ if (!isSh269(T)) return _dd2723s(T, k, cx, cy, t);
+  const mi = S.cur, sh = shOf269(mi); if (!sh) return _dd2723s(T, k, cx, cy, t);
+  const e = shAll2723s(sh).find(q => q.k === k) || sh, lv = Math.max(1, Math.min(10, e.lv || 1));
+  spr(`shelf_${lv}_${shFill269(sh)}`, 0, cx, cy);
+  if (S.snow && S.snow.cover && ATLAS['snow_shelf_' + lv]){ let g = false; try { g = glassAt(mi, k); } catch(er){} if (!g) spr('snow_shelf_' + lv, 0, cx, cy); }
+  if (shFreeT2723s(mi) <= 0) bubble(cx, cy - 58, '滿了', 'ui_shelf', '#ffe9e4'); }; }
+
+/* ---------- 7. 列車停靠站：任何一座貨架旁都算；裝貨機器人走到最近那座 ---------- */
+function plan269(line, mi, kinds){ const M = S.maps[mi], P = ptOf269(line, mi), out = { pk: P && P.k, stops: [], miss: [] }; if (!M || !P) { out.miss = kinds.slice(); return out; }
+  const D = dist269(M, P.k), best = {};
+  for (const kd of kinds){ let cand = [];
+    if (kd === 'farm'){ if (mi === MAIN269){ const bc = barnCells269(M); cand = bc.length ? [...adjRails269(M, bc)] : [P.k]; }
+      else { const on = shOn2723s(mi); if (on.length) cand = [...adjRails269(M, on.map(e => e.k))]; } }
+    else if (kd === 'mat' && shedOf84(mi)){ const h = cartHome89(mi); cand = shedSides89(mi).filter(k => isRail89(M.tiles[k])); if (h && isRail89(M.tiles[h.k])) cand.unshift(h.k); }
+    cand = cand.filter(k => D.has(k)).sort((a, b) => D.get(a) - D.get(b)); if (!cand.length){ out.miss.push(kd); continue; } best[kd] = cand[0]; }
+  for (const kd of Object.keys(best)){ const k = best[kd], s = out.stops.find(q => q.k === k); if (s) s.kinds.push(kd); else out.stops.push({ k, kinds: [kd], d: D.get(k) }); }
+  out.stops.sort((a, b) => a.d - b.d); return out; }
+function ldWork270(mi){ const tr = trOf269(mi); if (!tr || tr.at !== mi || tr.sub !== 'stop' || !tr.mv || !tr.mv.cells || !tr.mv.cells.length) return null;
+  const lk = tr.mv.cells[0], [lx, ly] = pkey(lk), kinds = (tr.stops && tr.stops[tr.si] && tr.stops[tr.si].kinds) || [];
+  let tx = null, ty = null; const on = shOn2723s(mi);
+  if (kinds.includes('farm') && on.length){ let bd = 1e9; for (const e of on){ const [x, y] = pkey(e.k), d = Math.abs(x - lx) + Math.abs(y - ly); if (d < bd){ bd = d; tx = x; ty = y; } } }
+  else { try { const sd = shedOf84(mi); if (sd && sd.T){ const [w, h] = bldSize('material_shed'); let bd = 1e9;
+        for (let i = 0; i < w; i++) for (let j = 0; j < h; j++){ const x = sd.T.rx + i, y = sd.T.ry + j, d = Math.abs(x - lx) + Math.abs(y - ly); if (d < bd){ bd = d; tx = x; ty = y; } } } } catch(e){} }
+  if (tx == null){ return { x: lx + .03, y: ly + .72, k: tkey(lx, Math.round(ly + .72)), face: -1 }; }
+  const d = Math.hypot(tx - lx, ty - ly) || 1, ux = (tx - lx) / d, uy = (ty - ly) / d, x = lx + ux * .55, y = ly + uy * .55;
+  const bx = Math.round(lx + ux), by = Math.round(ly + uy), back = (bx + by) < (lx + ly) ? tkey(bx, by) : lk;
+  return { x, y, k: back, face: (ux - uy) > 0 ? -1 : 1 }; }
+
+/* ---------- 8. 選項列、提示 ---------- */
+{ const _ut2723s = UIbuildTray; UIbuildTray = function(){ _ut2723s(); try { if (!S || S.sel.tool !== 'build' || RT.borrow34) return; const mi = S.cur; if (mi === MAIN269) return;
+    const tray = $('tray'), old = tray && tray.querySelector('.item[data-id="shelf269"]'); if (!old) return; const sh = shOf269(mi); if (!sh) return;
+    const on = shOn2723s(mi), nx = shNext2723s(mi), sn = shNm2723s();
+    const l1 = !on.length ? `免費 · Lv ${sh.lv}` : nx ? `${on.length} 座 · 下一座 ${nx.cost ? coinImg() + fmtN(nx.cost) : '免費'}` : `${on.length} 座（最多）`;
+    const l2 = on.length ? `${fmtN(shUsed269(sh))} / ${fmtN(shCapT2723s(mi))} 份` : '這座島還沒放';
+    const se = trayItem('building', 'shelf269', sn, [l1, l2], b269() === 'shelf269', false, {});
+    se.onclick = () => { S.sel.build = 'shelf269'; UIbuildTray(); updateHint(); }; se.hidden = old.hidden; old.replaceWith(se); } catch(e){ console.warn(e); } }; }
+{ const tb = TOOLS.find(q => q.id === 'build'); if (tb){ const h = tb.hint; tb.hint = () => { const b = b269();
+  if (b === 'shelf269' && S.cur !== MAIN269){ const nx = shNext2723s(S.cur), nm = shNm2723s(), on = shOn2723s(S.cur).length;
+    if (!on) return `點空草地放${nm}（第 1 座免費）· 這座島的收成先放${nm}，再用運輸列車運回主島 · 一座島最多 ${SHX2723s.max} 座`;
+    return nx ? `點空草地再放一座${nm}（第 ${nx.i} 座 · ${nx.cost ? fmtN(nx.cost) + ' 金幣' : '免費'}）· 容量加在一起 · 點已經放的${nm}看內容、升級` : `這座島已經有 ${SHX2723s.max} 座${nm}（最多）· 點${nm}看內容、升級`; }
+  return h(); }; } }
+
+/* ---------- 9. 存檔 ---------- */
+{ const _ns2723s = normalizeState; normalizeState = function(d){ const r = _ns2723s(d), s = r || d;
+  try { if (s && s.maps && !s.v2723s){ if (s.sh269) for (const k in s.sh269){ const q = s.sh269[k]; if (q && !Array.isArray(q.ex)) q.ex = []; } s.v2723s = 1; } } catch(e){ console.warn(e); } return r; }; }
+
+(function(){ const st = document.createElement('style'); st.textContent = `.sh2723s .sl2723s{display:flex;flex-direction:column;gap:6px;margin:8px 0 4px}
+.sh2723s .sr2723s{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 10px;border:1.5px solid #c9d6e6;border-radius:12px;background:#fff}
+.sh2723s .sr2723s.cur{border-color:#2f7ddb;box-shadow:0 0 0 2px rgba(47,125,219,.18)}.sh2723s .sr2723s.off{opacity:.7;background:#f3f5f8}
+.sh2723s .sr2723s>img{width:40px;height:40px;object-fit:contain;flex:none}.sh2723s .si2723s{display:flex;align-items:center;gap:6px;flex:1;min-width:150px;flex-wrap:wrap}
+.sh2723s .si2723s b{font-size:15px;color:#1f2f45}.sh2723s .si2723s .lv270{font-size:13px;padding:1px 8px}.sh2723s .si2723s small{color:#5a6b80}
+.sh2723s .sr2723s .btn{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:12px;font-weight:700;font-size:13px}
+.sh2723s .sr2723s .btn.ghost{background:#fff;color:#1f2f45;border:1.5px solid #c9d6e6}.sh2723s .sr2723s .up270{background:#2f6fcb;color:#fff;border:none;box-shadow:0 3px 0 #1f4f99}
+.sh2723s .sr2723s .up270 em{font-style:normal;display:inline-flex;align-items:center;gap:3px;margin-left:4px}.sh2723s .sr2723s .up270 em img{width:16px;height:16px}
+.sh2723s .sr2723s .btn svg{width:18px;height:18px}.sh2723s .sr2723s .pill{white-space:nowrap}
+.sh2723s .ad2723s{background:#e9f6e6;color:#1f4a1f;border:1.5px solid #8cc78a}.sh2723s .ad2723s em{font-style:normal;display:inline-flex;align-items:center;gap:4px;margin-left:6px}.sh2723s .ad2723s em img{width:18px;height:18px}
+.sh2723s .lv270.n2723s{background:#4a8f3c}
+.sh2723s .sr2723s .btn span{white-space:nowrap}body.m-port .sh2723s .sr2723s .btn{flex:1 1 100%;justify-content:center}
+body.night .sh2723s .sr2723s{background:#1e2c40;border-color:#3a4d6a}body.night .sh2723s .sr2723s.off{background:#18222f}body.night .sh2723s .si2723s b{color:#e8f0fc}body.night .sh2723s .si2723s small{color:#a8b8cc}
+body.night .sh2723s .sr2723s .btn.ghost{background:#1e2c40;color:#e8f0fc;border-color:#3a4d6a}body.night .sh2723s .ad2723s{background:rgba(76,175,80,.18);color:#d8f2d4;border-color:#4f8a4c}`; document.head.appendChild(st); })();
+
+window.__farm2723s = { shSync: mi => shSync2723s(mi), on: mi => shOn2723s(mi), cap: mi => shCapT2723s(mi), free: mi => shFreeT2723s(mi), next: mi => shNext2723s(mi), place: (M, x, y) => placeShelf269(M, x, y), store: (mi, k) => storeShelf269(mi, k), up: (mi, k) => upShelf269(mi, k), open: (mi, k) => openShelf269(mi, k), plan: (l, mi, k) => plan269(l, mi, k), work: mi => ldWork270(mi), dedupe: mi => shDedupe270y(mi), pick: () => shPick2723s() };
 
   })(CFG, ATLAS_JSON);
 })();
