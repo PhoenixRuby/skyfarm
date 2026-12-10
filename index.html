@@ -786,7 +786,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
     el.onload = () => window[name] ? ok(window[name]) : no(new Error(src)); el.onerror = () => no(new Error(src)); document.head.appendChild(el); });
   try {
     if (location.protocol === 'file:') throw new Error('file');
-    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-3dd7d4818e'), getJSON('sprites/atlas.json?v=2.72.1-3dd7d4818e')]);   // v2.33.1: same version as the page
+    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-882a75c730'), getJSON('sprites/atlas.json?v=2.72.1-882a75c730')]);   // v2.33.1: same version as the page
   } catch (e) {
     try { [CFG, ATLAS_JSON] = await Promise.all([viaScript('game-config.js', 'GAME_CONFIG'), viaScript('sprites/atlas.js', 'GAME_ATLAS')]); }
     catch (e2) { document.getElementById('loading').textContent = '讀不到遊戲定義檔。\n請確認 game-config.json（或 game-config.js）和 sprites 資料夾跟這個頁面放在一起。'; return; }
@@ -14484,7 +14484,7 @@ body:not(.m) .zoomctl{display:flex}
    四、手機發燙：選項列分頁／作物分類列的定位每秒 4 次（原本每個畫面更新都算）；設定「手機與效能」（解析度、每秒張數、
        沒操作時降速、動態效果）
    五、選項列分頁最後一個捲不到（placeTrayTabs 先設寬再縮，瀏覽器把捲動位置截掉）＋列尾留空白 ===== */
-var BUILD69 = '2.72.1-3dd7d4818e';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
+var BUILD69 = '2.72.1-882a75c730';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
 var PS69 = null, PK69 = null;                     // var：resize() 在本檔執行前就會被叫到，不能用 const（TDZ）
 const okBuild69 = () => !/^__/.test(BUILD69);
 const shortVer69 = v => String(v || '').split('-')[0];
@@ -35131,6 +35131,7 @@ window.__farm2721b = { openPad: openPad2721, setStyle: setPadStyle2721, buy: buy
    十三、貼在島後面的停車場：畫完世界再畫一次停車場，只畫在「停車場前面沒有格子」的地方，停車場後面的魚池、建物不會再穿過停車場。
    十四、加工廠的東西收回倉庫再拿出來，等級（lv）、手臂（arm）、外觀（sk）照舊（F.storeLv）。
    十五、「有新版本」提示改成一張卡片（手機上原本擠成直的）。
+   十六、加工廠生產單缺原料時，寫出其他島還有多少、要運輸列車運回主島。
    五、選項列收起來時的膠囊（g99 #cap2522「目前：有機肥 … 倉庫還有 n 包」）在施肥後不會變：倉庫數量一變就重畫選項列（收起來時才需要）。 */
 
 /* ---------- 一、貨架故障 ---------- */
@@ -35527,7 +35528,108 @@ body.night #swBar.up2722{background:rgba(28,40,60,.97);color:#e9eef4;border-colo
 body.night #swBar.up2722 .later69{background:transparent;color:#e9eef4;border-color:rgba(200,215,235,.35)}
 `; document.head.appendChild(st); }
 
-window.__farm2722 = { podFault: podFault2722, ordSkin: ordSkin2722, bfLayAt: bfLayAt2722, wildDaily: t => wildDaily40(t), bfShift: bfShift2722, take: (id, q) => invTake(id, q), edges: (M, st, P) => islandEdges2722(M, st || 2, P ? padBox2722(P) : null), body: (M, im, P) => buildBody2722(M, im, P), hub: () => hub2722(), step: (dt, t) => stepTr269(dt, t), rekey: rekey2722, merge: () => merge2722(Date.now()), bar: v => showBar69(v), thumb: (bl, w, h) => islIso63({ blocks: bl, tiles: {} }, w || 168, h || 112, false) };
+/* ---------- 十六、加工廠原料不夠時，寫出其他島還有多少（玩家 2026-12-09 23:12：其他島有木材，加工廠卻說沒有）---------- */
+// 加工廠只用主島建材小屋的原料（規則：其他島的小屋是轉運站，要運輸列車運回主島）。生產單「倉庫 0」看不出其他島有，
+// 所以缺的那一項後面加一行「其他島還有 n：運輸列車運回主島才能用」（運輸列車還沒買／還沒配對時寫要先做什麼）。
+function otherMat2722(id){ let n = 0; for (let mi = 0; mi < S.maps.length; mi++){ if (mi === MAIN269) continue; try { n += +(mats84(mi)[id] || 0); } catch(e){} } return n; }
+function matHint2722(id){ const n = otherMat2722(id); if (n <= 0) return '';
+  let why = '運輸列車運回主島才能用'; try { const tr = trs269() && Object.values(S.tr269 || {})[0]; if (!tr) why = '要先在主島建材小屋買運輸列車，運回主島才能用'; else if (!shedOf84(MAIN269)) why = '主島要有建材小屋，運輸列車才會載建材回來'; } catch(e){}
+  return `其他島還有 ${fmtN(n)}：${why}`; }
+function matHintPaint2722(root){ try { root.querySelectorAll('.jneed273 > span.lack:not([data-oh2722])').forEach(sp => { sp.dataset.oh2722 = 1;
+    const nm = (sp.textContent.split('×')[0] || '').trim(), id = Object.keys(CFG.items).find(k => fName270(k) === nm); if (!id) return; const h = matHint2722(id); if (!h) return;
+    sp.insertAdjacentHTML('beforeend', `<em class="oh2722">${escapeHTML(h)}</em>`); }); } catch(e){} }
+{ const _om2722m = openModal; openModal = function(...a){ const r = _om2722m(...a); try { const el = $('modalBody'); matHintPaint2722(el); if (!RT.mo2722m){ (RT.mo2722m = new MutationObserver(() => matHintPaint2722(el))).observe(el, { childList: true, subtree: true }); } } catch(e){} return r; }; }
+{ const st = document.createElement('style'); st.textContent = `.jneed273 .oh2722{display:block;font-style:normal;font-size:11.5px;color:#b5651d;margin-top:2px;line-height:1.35}body.night .jneed273 .oh2722{color:#ffc58a}`; document.head.appendChild(st); }
+
+window.__farm2722 = { podFault: podFault2722, ordSkin: ordSkin2722, bfLayAt: bfLayAt2722, wildDaily: t => wildDaily40(t), bfShift: bfShift2722, take: (id, q) => invTake(id, q), edges: (M, st, P) => islandEdges2722(M, st || 2, P ? padBox2722(P) : null), body: (M, im, P) => buildBody2722(M, im, P), hub: () => hub2722(), step: (dt, t) => stepTr269(dt, t), rekey: rekey2722, merge: () => merge2722(Date.now()), bar: v => showBar69(v), matHint: id => matHint2722(id), thumb: (bl, w, h) => islIso63({ blocks: bl, tiles: {} }, w || 168, h || 112, false) };
+
+/* ===== g188_v2722f：v2.72.2 追加修正（玩家 2026-12-10 晚上回報，存檔 lulu_Lv31_2026-12-10）=====
+   一、運輸列車卡在小島上、貨架滿了一直沒人來收：
+       g187 讓全部小島共用一列（S.tr269 只存一列、key＝現在跑的那座島，其他島讀到同一列），
+       但 g134 的 fix269(tr, line) 看到 mv.key 不是 'tp:'+line 就整個換成新的 mv（cells 清空）。
+       打開別座島的運輸列車面板（貨架面板「運輸列車：開往【琥珀島】」→ openTrain269(1) → fix269(tr, 1)），
+       下一步 stepTr269 又用真正的 key 呼叫 fix269(tr, 3)，再清一次 → 列車還在【星砂島】跑（sub＝run），但車廂格子沒了，
+       plan2Leg269 一直失敗（why＝route，畫面寫「軌道接不到下一站」），最後一站之後不會跳過，idle2722 也永遠不成立 → 永遠卡住。
+       修法：fix269 重新宣告，先找出這列車真正的線（S.tr269 裡的 key），只有 mv 真的對不上那條線才重建；
+       已經卡住的舊存檔（在島上、run／stop、車廂格子是空的）：直接走傳送門回主島（車上的貨照舊卸），之後照常輪到貨夠了的島。
+   二、每月挑戰「收成 n 份提摩西草」一直是 0：
+       ① g127 的 deliver 計數只算 category＝'crop'，牧草（提摩西草、苜蓿草、牧草）在 items 裡是 'feed' → 主島收成也不算；
+       ② g130 非主島的 deliver 包裝直接放上貨架、不再往裡面呼叫 → 小島收成的作物、畜產、魚、蜂蜜全部沒算進每月挑戰。
+       修法：最外層再包一次 deliver：小島收成（真的放上貨架才算）照 g127／g182 的規則算；主島只補算牧草（其他 g127 已經算過）。
+   三、每月挑戰記時間（玩家 2026-12-10 20:47）：每個任務記 t0（這一輪開始）、at（完成），收成題（hv:作物）另記 a0（開始時成就「crop:作物」的累計個數）。
+       以後計數又漏掉時，可以用「現在的成就累計 − a0」補回。舊存檔進行中的那一輪不知道什麼時候開始：t0 記第一次載入新版的時間並加 late:1。
+       一個任務多 40 字左右，一個月最多 48 個任務，月底跟著挑戰一起清掉。
+   四、只補 lulu（黑嚕嚕，Lv31）2026-12 第 8 輪「收成 540 份提摩西草」：條件全部符合才動（流星種子 met272.seed、月份、題目、目標、還沒完成），
+       進度補成「成就累計 crop:timothy − 99」（今天以前最多收過 99 份：銅牌 100 份是 12-10 09:58 才拿到），只做一次（S.fix2722f）。
+   五、每月挑戰「放柵欄 n 段」沿邊柵欄不算（玩家 mi，Lv23，2026-12-10 21:02 截圖 0／17）：g182 只在「點一格、那格變成柵欄」時算，
+       g103 的沿邊柵欄存在 M.ef254（不在格子上）→ 永遠不算。現在放沿邊柵欄走 g106 的 8 種樣子選單（shapeApply2543：多的先用倉庫再付錢、少的收回倉庫），
+       整格柵欄走 g109 placeWhole257（efPay254）。算法：shapeApply2543 照「這格沿邊柵欄淨增加幾段」算（換邊、整格改沿邊的那一段 freeN 不算，換來換去不會一直加）；
+       shapeApply2543 以外呼叫 efPay254 成功（g109 放整格）算 1 段。搬移不經過這兩個，不算。
+*/
+
+/* ---------- 一、運輸列車 ---------- */
+// 重新宣告 g134：線號以 S.tr269 裡的 key 為準（一列車共用時，別座島的面板傳進來的 line 不是它真正跑的線）
+function fix269(tr, line){ const raw = (S && S.tr269) || {}, own = Object.keys(raw).find(q => raw[q] === tr), ln = own != null ? +own : line;
+  if (!tr.mv || tr.mv.key !== 'tp:' + ln) tr.mv = mvNew269(ln); const V = tr.mv; V.cells = V.cells || []; V.fc = V.fc || []; V.job = V.job || { kind: 'tp', leg: 'tp' };
+  tr.load = tr.load || { farm: {}, mat: {} }; tr.load.farm = tr.load.farm || {}; tr.load.mat = tr.load.mat || {};
+  if (!tr.sub){ const has = sumO269(tr.load.farm) + sumO269(tr.load.mat) > 0; tr.at = null; V.cells = [];
+    if (tr.ph === 'home' || !tr.ph || !has){ tr.ph = 'home'; tr.sub = 'home'; } else { tr.ph = 'back'; tr.sub = 'tunnel'; tr.to = MAIN269; tr.tt = 0; } }
+  if (tr.at != null && !S.maps[tr.at]){ tr.at = null; V.cells = []; tr.ph = 'home'; tr.sub = 'home'; } }
+// 在島上跑／停站，車廂格子卻是空的（被舊的 fix269 清掉）：走傳送門回主島
+function unstick2722f(){ const raw = (S && S.tr269) || {}; let n = 0;
+  for (const k of Object.keys(raw)){ const tr = raw[k], V = tr && tr.mv; if (!tr || !V || tr.at == null) continue;
+    if ((tr.sub === 'run' || tr.sub === 'stop') && !(V.cells || []).length){
+      V.key = 'tp:' + k; V.cells = []; V.fc = []; V.path = null; V.i = 0; V.el = 0; V.blk = 0; V.by = null; V.rsv = null; V.hid = 0; V.st = 'wait';
+      tr.at = null; tr.sub = 'tunnel'; tr.ph = 'back'; tr.to = MAIN269; tr.tt = 0; tr.why = ''; tr.miss = null; tr.rt = 0; n++; } }
+  if (n) RT.decoVer++; return n; }
+{ const _stp2722f = stepTr269; stepTr269 = function(dt, t){ try { unstick2722f(); } catch(e){ if (!RT.err2722f){ RT.err2722f = 1; console.warn(e); } } return _stp2722f(dt, t); }; }
+
+/* ---------- 二、每月挑戰：牧草、小島收成 ---------- */
+function mcCnt2722f(goods, onlyFeed){ for (const g of goods || []){ if (!g || !(g.qty > 0)) continue; const I = CFG.items[g.id]; if (!I) continue; const id = I.organicOf || g.id;
+    if ((I.category === 'crop' || I.category === 'feed') && CFG.crops[id]){ if (onlyFeed && I.category !== 'feed') continue; cnt268('hv:' + id, g.qty); cnt268('hv', g.qty); continue; }
+    if (onlyFeed) continue;
+    if (I.category === 'product' || I.category === 'meat'){ cnt268('prod:' + id, g.qty); cnt268('prod', g.qty); }
+    else if (I.category === 'fish') cnt268('fish', g.qty);
+    else if (I.category === 'honey' && RT.inAct268) cnt268('honey', g.qty); } }
+{ const _dl2722f = deliver; deliver = function(goods, ...a){ let mode = 0, mi = null, before = 0;
+  try { if (S && (RT.inAct268 || user268())){ mi = S.cur;
+      if (mi !== MAIN269 && !RT.dl269){ const sh = shOf269(mi); mode = 2; before = sh ? sumO269(sh.it) : 0; }   // 小島：g130 直接放貨架，不會經過 g127
+      else { mode = 1; mcCnt2722f(goods, true); } } } catch(e){}                                               // 主島：g127 已算作物，這裡只補牧草
+  const r = _dl2722f(goods, ...a);
+  try { if (mode === 2){ const sh = shOf269(mi); if (sh && sumO269(sh.it) > before) mcCnt2722f(goods, false); } } catch(e){}
+  return r; }; }
+
+/* ---------- 三、每月挑戰記時間 ---------- */
+const achKey2722f = k => { const m = /^hv:(.+)$/.exec(k || ''); return m ? 'crop:' + m[1] : null; };
+function stamp2722f(T, now, late){ const st = (S && S.ach && S.ach.s) || {};
+  for (const t of T || []){ if (!t || t.t0) continue; t.t0 = now; if (late) t.late = 1; const a = achKey2722f(t.k); if (a && !late) t.a0 = st[a] || 0; } return T; }
+{ const _g2722f = gen268; gen268 = function(C, r){ const T = _g2722f(C, r); try { stamp2722f(T, Date.now(), false); } catch(e){} return T; }; }
+{ const _c2722f = check268; check268 = function(...a){ let C = null, before = null;
+  try { C = S && S.mc268; if (C && C.T && C.T[C.r]){ if (C.T[C.r].some(t => !t.t0)) stamp2722f(C.T[C.r], Date.now(), true); before = C.T[C.r]; } } catch(e){}
+  const r = _c2722f(...a);
+  try { const now = Date.now(); if (before) for (const t of before) if (t.done && !t.at) t.at = now; } catch(e){}
+  return r; }; }
+
+/* ---------- 四、只補 lulu 的提摩西草 ---------- */
+const LULU2722F = { seed: 583874571, m: '2026-12', k: 'hv:timothy', n: 540, before: 99 };
+function patchLulu2722f(opt = {}){ if (!S || S.fix2722f) return 'done'; const C = S.mc268; if (!C || !C.T) return 'noMC';
+  const P = LULU2722F, seed = S.met272 && S.met272.seed;
+  if (seed !== P.seed || (!opt.anyMonth && C.m !== P.m)){ S.fix2722f = 1; return 'other'; }
+  const T = C.T[C.r] || [], t = T.find(q => q && q.k === P.k && q.n === P.n && !q.done);
+  if (!t){ S.fix2722f = 1; return 'noTask'; }
+  const ach = ((S.ach && S.ach.s) || {})['crop:timothy'] || 0, want = Math.max(0, ach - P.before), cur = C.c[P.k] || 0;
+  if (want > cur){ const d = want - cur; C.c[P.k] = want; C.c.hv = (C.c.hv || 0) + d; RT.mcDirty268 = 1; }
+  S.fix2722f = { at: Date.now(), ach, set: Math.max(want, cur) }; return 'patched'; }
+setInterval(() => { try { if (S && !S.fix2722f && S.mc268) patchLulu2722f(); } catch(e){ if (!RT.err2722fp){ RT.err2722fp = 1; console.warn(e); } } }, 2000);
+
+/* ---------- 五、沿邊柵欄算進「放柵欄」 ---------- */
+{ const _ep2722f = efPay254; efPay254 = function(st, ...a){ const ok = _ep2722f(st, ...a); try { if (ok && S && !RT.shp2722f) cnt268('fence'); } catch(e){} return ok; }; }
+{ const _sa2722f = shapeApply2543; shapeApply2543 = function(M, x, y, target, st, freeN, ...a){ let before = 0; try { before = efOf254(M, x, y).length; } catch(e){}
+  RT.shp2722f = (RT.shp2722f || 0) + 1; let r; try { r = _sa2722f(M, x, y, target, st, freeN, ...a); } finally { RT.shp2722f--; }
+  try { if (r && S){ const d = efOf254(M, x, y).length - before - (freeN || 0); if (d > 0) cnt268('fence', d); } } catch(e){}
+  return r; }; }
+
+window.__farm2722f = { fix: (tr, line) => fix269(tr, line), unstick: () => unstick2722f(), cnt: (g, f) => mcCnt2722f(g, f), stamp: (T, late) => stamp2722f(T, Date.now(), late), lulu: o => patchLulu2722f(o), LULU: LULU2722F, shape: (M, x, y, i, st, freeN) => shapeApply2543(M, x, y, SHAPES2543[i], st, freeN) };
 
   })(CFG, ATLAS_JSON);
 })();
