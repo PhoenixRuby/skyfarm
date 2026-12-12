@@ -786,7 +786,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
     el.onload = () => window[name] ? ok(window[name]) : no(new Error(src)); el.onerror = () => no(new Error(src)); document.head.appendChild(el); });
   try {
     if (location.protocol === 'file:') throw new Error('file');
-    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-c2166f8d26'), getJSON('sprites/atlas.json?v=2.72.1-c2166f8d26')]);   // v2.33.1: same version as the page
+    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.1-ea87733ad2'), getJSON('sprites/atlas.json?v=2.72.1-ea87733ad2')]);   // v2.33.1: same version as the page
   } catch (e) {
     try { [CFG, ATLAS_JSON] = await Promise.all([viaScript('game-config.js', 'GAME_CONFIG'), viaScript('sprites/atlas.js', 'GAME_ATLAS')]); }
     catch (e2) { document.getElementById('loading').textContent = '讀不到遊戲定義檔。\n請確認 game-config.json（或 game-config.js）和 sprites 資料夾跟這個頁面放在一起。'; return; }
@@ -14484,7 +14484,7 @@ body:not(.m) .zoomctl{display:flex}
    四、手機發燙：選項列分頁／作物分類列的定位每秒 4 次（原本每個畫面更新都算）；設定「手機與效能」（解析度、每秒張數、
        沒操作時降速、動態效果）
    五、選項列分頁最後一個捲不到（placeTrayTabs 先設寬再縮，瀏覽器把捲動位置截掉）＋列尾留空白 ===== */
-var BUILD69 = '2.72.1-c2166f8d26';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
+var BUILD69 = '2.72.1-ea87733ad2';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
 var PS69 = null, PK69 = null;                     // var：resize() 在本檔執行前就會被叫到，不能用 const（TDZ）
 const okBuild69 = () => !/^__/.test(BUILD69);
 const shortVer69 = v => String(v || '').split('-')[0];
@@ -36049,6 +36049,745 @@ body.night .sh2723s .sr2723s{background:#1e2c40;border-color:#3a4d6a}body.night 
 body.night .sh2723s .sr2723s .btn.ghost{background:#1e2c40;color:#e8f0fc;border-color:#3a4d6a}body.night .sh2723s .ad2723s{background:rgba(76,175,80,.18);color:#d8f2d4;border-color:#4f8a4c}`; document.head.appendChild(st); })();
 
 window.__farm2723s = { shSync: mi => shSync2723s(mi), on: mi => shOn2723s(mi), cap: mi => shCapT2723s(mi), free: mi => shFreeT2723s(mi), next: mi => shNext2723s(mi), place: (M, x, y) => placeShelf269(M, x, y), store: (mi, k) => storeShelf269(mi, k), up: (mi, k) => upShelf269(mi, k), open: (mi, k) => openShelf269(mi, k), plan: (l, mi, k) => plan269(l, mi, k), work: mi => ldWork270(mi), dedupe: mi => shDedupe270y(mi), pick: () => shPick2723s() };
+
+/* ===== g191_v2723b：顧客訂單「怎麼完成？」＋「帶我去」＋加工廠「哪裡卡住了？」小幫手（規則文件「v2.72.3」二、三；玩家 2026-12-10 21:54 提出、22:02 確認）=====
+   二、顧客訂單「怎麼完成？」
+     ‧ 入口：訂單卡片左下角「❓ 怎麼完成？」（開這張單第一個不夠的那一項）；品項膠囊寫「貨架上不夠」的那一項可以點（開那一項）。
+     ‧ 面板：上面切換品項；抬頭＝圖示＋名稱＋「貨架上 a／b」；一條流程圖（一步一格）；下面每一步標 ✓ 做好了／✗ 還沒／⏳ 進行中，
+       第一個 ✗ 標橘色「現在卡在這裡」，寫一句說明＋數字＋按鈕，每一步旁邊一句「為什麼」。
+     ‧ 生鮮箱：原料（農產倉庫）→ 生鮮包裝機 → 生產單 → 裝箱中 → 上架（上架站、指定格子）→ 貨架上 → 撿貨、打包、出貨。
+       加工品：原料改看主島建材小屋，機器改那台加工機。別的島有原料 → 運輸列車；作物不夠 →「去種」（回農場、選好播種和那種作物）。
+     ‧ 「帶我去」：關掉看板、鏡頭留在加工廠，要做事的地方發亮＋跳動箭頭＋泡泡；打開面板後要按的按鈕也發亮。
+       上面一條藍色進度列「訂單小幫手｜第 n 步：……｜✕」，做完一步自動帶下一步。
+   三、加工廠「🔍 哪裡卡住了？」
+     ‧ 入口：加工廠標題列一顆按鈕（有問題時紅點＋數字）；點加工廠裡紅色（和停電）的狀態泡泡也開它，直接看那一條。
+     ‧ 從出問題的地方往下游一路找到真正的原因，畫成一串小卡片（最後一張是原因），下面寫解法＋「帶我去」；地圖上把這一串框起來、標號碼。
+     ‧ 找的問題（照程式裡實際有的狀態）：停電、加工機出口塞住（往下游追：沒接帶子、接錯、分流器沒地方收、上架站滿、接到不收的機器、繞圈）、
+       上架站滿（沒有指定格子／指定的格子滿了／沒有貨架／沒有上架口／沒有搬運機器人／機器人都在充電／等人工點藍燈／上架太慢）、
+       帶子接錯、分流器沒地方收、貨架故障、撿貨紅燈缺貨、沒有撿貨站、訂單箱滿了、播種牆出口沒接帶子、沒有打包機、出口前面沒接帶子、
+       加工機原料不夠、沒接到進料口、加工機旁邊髒了（清潔機器人為什麼還沒清：沒有清潔機器人／走不到／在充電／充不了電／先清擴廠雜物／在清別的地方）。
+       都沒問題時寫「目前整條線都在動 ✓」並列出正在做什麼。
+   ‧ 「沒有指定格子」的另一個解法：「不需要：從上架站收回倉庫」（加工品回倉庫；生鮮箱拆回原本的農產品）。
+   ‧ fGoods270 包裝：訂單上要的東西（還沒做出來的生鮮箱也算）可以先指定格子。
+   window.__farm2723b ===== */
+const MARK191 = { ok: '✓', no: '✗', run: '⏳', off: '○' };
+const fbB191 = id => String(id).startsWith('fb_') ? String(id).slice(3) : null;
+const freshMid191 = () => Object.keys(FMC270).find(k => FMC270[k].fresh) || 'fresh_packer';
+const img191 = (n, cls) => IMGSRC[n] ? `<img class="${cls || 'i191'}" src="${IMGSRC[n]}" alt="">` : '';
+const machIco191 = mid => IMGSRC['ui_fac_' + mid] ? 'ui_fac_' + mid : 'ui_fac_saw_mill';
+const clk191 = s => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+const objNm191 = o => !o ? '' : o.t === 'mach' ? ((FMC270[o.id] || {}).name || '加工機') : ({ belt: '傳送帶', merge: '匯流器', split: '分流器', stage: '上架站', pick: '撿貨站', pack: '打包機', dock: '充電座' })[o.t] || '東西';
+const objIco191 = o => !o ? '' : o.t === 'mach' ? machIco191(o.id) : ({ belt: 'ui_fac_belt', merge: 'ui_fac_merge', split: 'ui_fac_split', stage: 'ui_fac_stage', pick: 'ui_fac_pick', pack: 'ui_fac_pack', dock: 'ui_fac_dock' })[o.t] || '';
+
+// 誰做這樣東西：生鮮箱＝生鮮包裝機；加工品＝出這個東西的配方
+function prod191(id){ const b = fbB191(id); if (b){ const mid = freshMid191(); return { mid, fresh: true, fid: b, rin: { [b]: fPer270(b) }, unit: '箱' }; }
+  for (const [mid, D] of Object.entries(FMC270)){ const ri = (D.recipes || []).findIndex(R => id in R.out); if (ri >= 0) return { mid, rec: ri, rin: D.recipes[ri].in, per: D.recipes[ri].out[id] || 1, unit: '份' }; }
+  return null; }
+// 別的島有多少（離島貨架＋那座島的建材小屋）
+function isl191(key){ let n = 0; const at = [];
+  for (let mi = 0; mi < (S.maps || []).length; mi++){ if (mi === MAIN269 || (S.maps[mi] && S.maps[mi].prac270)) continue; let k = 0;
+    try { const sh = S.sh269 && S.sh269[mi]; if (sh && sh.it) k += sh.it[key] || 0; } catch(e){}
+    try { const m = S.mats243 && S.mats243[mi]; if (m) k += m[key] || 0; } catch(e){}
+    if (key === 'coal') try { const m = S.mats243 && S.mats243[mi]; if (m) k += m[fCoalSub270()] || 0; } catch(e){}
+    if (k > 0){ n += k; at.push(mi); } }
+  return { n, at }; }
+const cropOf191 = id => { id = String(id); if (CFG.crops && CFG.crops[id]) return id; const b = id.replace(/^org_/, ''); return CFG.crops && CFG.crops[b] ? b : null; };
+// 這樣東西在路上（帶子、上架站、加工機出口、正在做）的份數
+function flow191(F, id){ let belt = 0, stage = 0, mout = 0, run = 0;
+  for (const o of Object.values(F.o)){ if ((o.t === 'belt' || o.t === 'merge' || o.t === 'split') && o.it && String(o.it.id) === id) belt++;
+    if (o.t === 'stage') stage += (o.items || []).filter(q => q === id).length;
+    if (o.t === 'mach'){ mout += (o.out || []).filter(q => q === id).length; if (o.run && o.run.out === id) run += o.run.n || 0; } }
+  return { belt, stage, mout, run, all: belt + stage + mout + run }; }
+const cst191 = n => n ? `${fmtN(n)} 金幣` : '免費';
+const podCost191 = (F, id) => { const p = Object.values(F.pods).find(q => q.sl.some(x => x.id === id)) || Object.values(F.pods)[0]; return !p ? '' : p.lv >= 5 ? '已經最高級' : cst191((FPOD270.cost || 1500) * ((FPOD270.upgradeMult || [1, 2, 3, 4])[p.lv - 1] || p.lv)); };
+// 全部訂單還要多少、廠裡已經有多少（貨架、路上、上架站）、生產單還要做多少
+function dem191(F, id){ let d = 0; for (const o of F.ord.list) if (o.st === 'open' || o.st === 'pick') d += Math.max(0, (o.items[id] || 0) - (o.picked[id] || 0) - (o.short[id] || 0)); return d; }
+function sup191(F, id){ const fl = flow191(F, id), pod = fPodStock270(F, id); let q = 0; const jobs = [];
+  for (const m of Object.values(F.o)) if (m.t === 'mach') (m.jobs || []).forEach(j => { if (fJobOut273(m, j) === id){ q += j.cont ? Infinity : fLeft273(j); jobs.push({ m, j }); } });
+  return { pod, fl, q, have: pod + fl.all, jobs }; }
+// 訂單用不到的生產單（那樣東西廠裡已經夠、或根本沒有訂單要）
+function spare191(F, m){ return (m.jobs || []).filter(j => { const id = fJobOut273(m, j); return dem191(F, id) <= sup191(F, id).have; }); }
+// 這張單的這一項：還要撿幾份、貨架上有幾份給它
+function shelf191(F, o, id){ const need = Math.max(0, (o.items[id] || 0) - (o.picked[id] || 0) - (o.short[id] || 0));
+  const mine = (o.plan || []).filter(e => e.id === id).reduce((a, e) => a + e.n, 0); let free = fPodStock270(F, id);
+  for (const q of F.ord.list) for (const e of (q.plan || [])) if (e.id === id) free -= e.n;
+  return { need, have: Math.min(need, mine + Math.max(0, free)) }; }
+const slotFree191 = (F, id) => Object.values(F.pods).reduce((a, p) => a + p.sl.filter(s => s.id === id).reduce((b, s) => b + Math.max(0, fPodCap270(p.lv) - (s.n || 0)), 0), 0);
+const machs191 = (F, mid) => Object.values(F.o).filter(o => o.t === 'mach' && o.id === mid);
+const reach191 = (F, o) => { try { return fReach273(F).mach.has(o); } catch(e){ return true; } };
+const exitOk191 = F => { const q = fAt270(F, FEXX270, 0); return !!q && (q.t === 'belt' || q.t === 'merge') && q.d === 'mv'; };
+const firstEmpty191 = (F, x, y) => { for (let r = 1; r < 6; r++) for (let dx = -r; dx <= r; dx++) for (let dy = -r; dy <= r; dy++){ const a = x + dx, b = y + dy; if (fIn270(F, a, b) && !fAt270(F, a, b) && !fZat270(F, a, b)) return [a, b]; } return null; };
+
+/* ---------- 二、這一項怎麼完成：一步一步的狀態 ---------- */
+function how191(F, o, id){ fac270c(); const P = prod191(id), nm = fName270(id), sh = shelf191(F, o, id), fl = flow191(F, id), now = Date.now();
+  const missing = Math.max(0, sh.need - sh.have - fl.all), steps = [];
+  const D = P ? (FMC270[P.mid] || {}) : {}, unit = P ? P.unit : '份', ms = P ? machs191(F, P.mid) : [];
+  const jobs = []; for (const m of ms) (m.jobs || []).forEach((j, i) => { if (fJobOut273(m, j) === id) jobs.push({ m, j, i }); });
+  const queued = jobs.reduce((a, q) => a + (q.j.cont ? Infinity : Math.max(0, fLeft273(q.j))), 0);
+  const tgtM = (jobs[0] && jobs[0].m) || ms.find(m => reach191(F, m)) || ms[0] || null;
+  const batches = P && P.per ? Math.ceil(missing / P.per) : missing;
+  // 1. 原料
+  if (P){ const keys = Object.keys(P.rin), lack = [];
+    const parts = keys.map(k => { const per = P.rin[k], inb = ms.reduce((a, m) => a + fHave273(m.inb || {}, k), 0), want = Math.max(0, per * batches - inb), have = fStockKey273(k), I = isl191(k);
+      if (have < want) lack.push({ k, want, have, isl: I }); return `${P.fresh ? '農產倉庫' : '主島建材小屋'} ${fName270(k)} <b>${fmtN(have)}／${fmtN(want)}</b>${I.n ? `<small>（別的島還有 ${fmtN(I.n)}）</small>` : ''}`; });
+    const ok = !missing || !lack.length, btns = [];
+    if (!ok){ const L = lack[0], crop = cropOf191(L.k);
+      if (L.isl.n) btns.push({ l: '🚂 運輸列車運回主島', a: 'train' });
+      if (crop) btns.push({ l: `🌱 去種${fName270(crop)}`, a: 'plant', k: L.k }); }
+    steps.push({ k: 'raw', ico: P.fresh ? fIcoName270(P.fid) : fIcoName270(keys[0]), e: '🌾', t: '原料', st: ok ? 'ok' : 'no',
+      txt: !missing ? '貨架上和路上的已經夠了，不用再做' : parts.join('<br>') + (P.fresh ? `<br><small>${fPer270(P.fid)} 份裝 1 箱</small>` : ''),
+      why: P.fresh ? '生鮮包裝機從主島的農產倉庫拿原料；別的島收成的要先用運輸列車運回主島' : '加工機從主島的建材小屋拿原料；別的島的建材要先用運輸列車運回主島',
+      lack: lack[0] ? { k: lack[0].k, isl: lack[0].isl.n, crop: cropOf191(lack[0].k) } : null, btns }); }
+  // 2. 加工機
+  if (P){ const lk = S.player.level < (D.unlockLevel || 1), ok = ms.length > 0 || !missing;
+    steps.push({ k: 'mach', ico: machIco191(P.mid), e: '🏭', t: D.name || '加工機', st: ok ? 'ok' : 'no', mid: P.mid,
+      txt: ms.length ? `加工廠裡有 ${ms.length} 台${escapeHTML(D.name || '')}` : !missing ? '不用再做' : lk ? `${escapeHTML(D.name || '')}要 Lv${D.unlockLevel} 才能放` : `加工廠裡還沒有${escapeHTML(D.name || '')}${F.store[P.mid] ? '（倉庫裡有，放出來免費）' : `（${fmtN(D.cost || 0)} 金幣）`}`,
+      why: `「${nm}」要用${D.name || '加工機'}做`, btns: ok || lk ? [] : [{ l: '🧭 帶我去放', a: 'go' }] }); }
+  // 3. 生產單
+  if (P){ const first = jobs.find(q => q.i === 0), st = !missing ? 'ok' : !jobs.length ? 'no' : queued < batches ? 'no' : first ? 'ok' : 'run';
+    const left = Math.max(0, batches - (queued === Infinity ? batches : queued));
+    const qfull = st === 'no' && ms.length && ms.every(m => (m.jobs || []).length >= FJQ273), sp = qfull ? ms.map(m => ({ m, j: spare191(F, m)[0] })).find(q => q.j) : null;
+    if (qfull){ const m = sp ? sp.m : tgtM, names = [...new Set((m.jobs || []).map(j => fName270(fJobOut273(m, j))))];
+      steps.push({ k: 'job', ico: 'ui_fac_tote', e: '📝', t: '生產單', st: 'no', m, n: jobs.length ? left : batches, full: true, spare: sp && sp.j,
+        txt: `${escapeHTML(D.name || '')}的生產單排滿 ${FJQ273} 張了（${escapeHTML(names.join('、'))}），排不進「${escapeHTML(nm)}」` + (sp ? `<br><small>「${escapeHTML(fName270(fJobOut273(sp.m, sp.j)))}」廠裡已經夠訂單用了，可以取消</small>` : '<br><small>要先做這個的話，取消一張比較不急的</small>'),
+        why: `一台加工機最多排 ${FJQ273} 張生產單；做訂單用不到的東西會佔位置，要的東西反而排不進去`,
+        btns: sp ? [{ l: `✂️ 取消用不到的「${fName270(fJobOut273(sp.m, sp.j))}」`, a: 'cancel' }, { l: '🧭 帶我去', a: 'go' }] : [{ l: '🧭 帶我去', a: 'go' }] }); }
+    else steps.push({ k: 'job', ico: 'ui_fac_tote', e: '📝', t: '生產單', st, m: tgtM, n: jobs.length ? left : batches,
+      txt: !missing ? '不用再排' : !ms.length ? '先放加工機' : !jobs.length ? `${escapeHTML(D.name || '')}沒有排「${escapeHTML(nm)}」的單：還要做 <b>${batches}</b> ${unit}` : queued < batches ? `只排了 ${queued} ${unit}，還差 <b>${left}</b> ${unit}` : first ? `已經排了${queued === Infinity ? '（持續生產）' : ` ${queued} ${unit}`}` : `排在第 ${jobs[0].i + 1} 張，前面的單做完才開始`,
+      why: '加工機只做生產單上的東西；排了單，進料口才會自動送原料過來',
+      btns: st === 'no' && ms.length ? [{ l: `📝 去排生產單（填好 ${jobs.length ? left : batches} ${unit}）`, a: 'job' }, { l: '🧭 帶我去', a: 'go' }] : [] }); }
+  // 4. 加工中／裝箱中
+  if (P){ const cur = jobs.find(q => q.i === 0), m = cur && cur.m; let st, txt, btns = [];
+    if (m && m.st === 'power'){ st = 'no'; txt = '停電，暫停中'; btns = [{ l: '🔍 哪裡卡住了？', a: 'stuck', o: m }]; }
+    else if (m && m.st === 'jam'){ st = 'no'; txt = '出口塞住：做好的東西送不出去'; btns = [{ l: '🔍 哪裡卡住了？', a: 'stuck', o: m }, { l: '🧭 帶我去', a: 'go' }]; }
+    else if (m && !reach191(F, m)){ st = 'no'; txt = `${escapeHTML(D.name || '')}沒有接到進料口：從左後牆的進料口拉傳送帶到這台`; btns = [{ l: '🧭 帶我去', a: 'go' }]; }
+    else if (m && m.run && m.run.jid === cur.j.id){ const e = fEta273(m, cur.j, 0); st = 'run'; txt = cur.j.cont ? `持續生產中，已經做了 ${fDone273(m, cur.j)} ${unit}` : `做到第 <b>${fDone273(m, cur.j)}／${cur.j.n}</b> ${unit}${e != null && isFinite(e) ? `，還要約 ${fmtLeft270(e)}` : ''}`;
+      try { const dn = fDirtAround270(F, m); if (dn) { txt += `<br><small>旁邊髒了 ${dn} 格，做得比較慢</small>`; btns = [{ l: '🔍 為什麼沒人清？', a: 'stuck', o: m, k: 'd:' }]; } } catch(e){} }
+    else if (m){ const w = fJobWhy273(F, m, cur.j); st = /原料不夠/.test(w) ? 'no' : 'run'; txt = escapeHTML(w); }
+    else if (fl.all){ st = 'run'; txt = `在路上：${[fl.run && `正在做 ${fl.run}`, fl.mout && `加工機出口 ${fl.mout}`, fl.belt && `帶子上 ${fl.belt}`, fl.stage && `上架站 ${fl.stage}`].filter(Boolean).join('、')}`; }
+    else if (!missing){ st = 'ok'; txt = '不用再做'; }
+    else { st = jobs.length ? 'run' : 'off'; txt = jobs.length ? '排隊中，前面的單做完才開始' : '排了生產單才會開始'; }
+    if (m && st !== 'no' && fl.all && !(m.run && m.run.jid === cur.j.id)) txt += `<br><small>路上：${fl.all} ${unit}</small>`;
+    steps.push({ k: 'make', ico: machIco191(P.mid), e: '⚙️', t: P.fresh ? '裝箱中' : '加工中', st, txt, m, why: '原料從進料口順著帶子送進加工機；停電、出口塞住都會停下來', btns }); }
+  // 5. 上架
+  { const sts = fStages270(F), slots = fSlotsOf270(F, id), pods = Object.keys(F.pods).length, free = slotFree191(F, id), noBot = !F.bots.length;
+    const atStage = sts.find(q => (q.items || []).includes(id)), waitPort = atStage && !atStage.arm && F.bots.some(b => b.task && b.task.k === 'put' && b.task.st === atStage._id && b.st === 'port');
+    let st = 'ok', txt = `貨架上有 ${slots} 格放「${escapeHTML(nm)}」`, btns = [], sub = null;
+    if (!sts.length){ st = 'no'; sub = 'stage'; txt = '加工廠裡還沒有上架站'; btns = [{ l: '🧭 帶我去放', a: 'go' }]; }
+    else if (!pods){ st = 'no'; sub = F.zones.length ? 'pod' : 'zone'; txt = F.zones.length ? '貨架區裡還沒有貨架' : '還沒有貨架區和貨架'; btns = [{ l: '🧭 帶我去放', a: 'go' }]; }
+    else if (!slots){ st = 'no'; sub = 'slot'; txt = `貨架上沒有指定「${escapeHTML(nm)}」的格子`; btns = [{ l: '👉 去指定格子', a: 'slot' }, { l: '🧭 帶我去', a: 'go' }]; }
+    else if (!free && atStage){ st = 'no'; sub = 'full'; txt = `指定給「${escapeHTML(nm)}」的格子都滿了`; btns = [{ l: '🗄️ 打開那座貨架', a: 'pod' }]; }
+    else if (atStage && noBot){ st = 'no'; sub = 'put'; txt = `上架站上有 ${fl.stage} ${unit}在等：還沒有搬運機器人，要自己點上架站上架`; btns = [{ l: '🧭 帶我去', a: 'go' }]; }
+    else if (waitPort){ st = 'no'; sub = 'put'; txt = '貨架到上架口了：點上架站、點藍燈的格子放（沒有上架手臂）'; btns = [{ l: '🧭 帶我去', a: 'go' }]; }
+    else if (atStage && (atStage.items || []).length >= FSTG270 && (() => { const w = stageWhy191(F, atStage); if (!w || w.y) return false; st = 'no'; txt = `上架站滿了：${escapeHTML(w.c.replace(/^⚠ ?/, ''))}${w.d ? `<br><small>${escapeHTML(w.d)}</small>` : ''}`; btns = [{ l: '🔍 哪裡卡住了？', a: 'stuck', o: atStage, k: 's:' }]; return true; })()){}
+    else if (atStage){ st = 'run'; txt = `上架中（上架站上 ${fl.stage} ${unit}）`; }
+    steps.push({ k: 'stage', ico: 'ui_fac_stage', e: '📥', t: '上架', st, sub, txt, stage: atStage || sts[0], why: '貨架只放你指定過格子的商品，沒有指定就一直堆在上架站；上架站滿了傳送帶會停', btns }); }
+  // 6. 貨架上
+  { const ok = sh.have >= sh.need; steps.push({ k: 'shelf', ico: 'ui_fac_pod', e: '🗄️', t: '貨架上', st: ok ? 'ok' : fl.all || jobs.length ? 'run' : 'off',
+      txt: sh.need ? `已經上架 <b>${sh.have}／${sh.need}</b> ${unit}` : '這一項撿好了', why: '撿貨只從貨架上拿；別張單已經預留的不算', btns: [] }); }
+  // 7. 撿貨、打包、出貨
+  { const picks = fPicks270(F), packs = Object.values(F.o).filter(q => q.t === 'pack'), T = F.train || {}, left = Math.max(0, (T.at - now) / 1000);
+    let st = 'run', sub = null, btns = [];
+    const tr = T.st === 'dock' ? `列車在站（${(T.load || []).length}/${FTRN270.boxes || 20} 箱）` : `列車還要 ${clk191(left)} 進站`;
+    let txt = `${fOrdSt270(o) || ''}・${tr}・列車 ${Math.round((FTRN270.everySeconds || 300) / 60)} 分鐘一班，<b>開走時才付錢、才算完成</b>`;
+    if (!picks.length){ st = 'no'; sub = 'pick'; txt = '加工廠裡還沒有撿貨站'; btns = [{ l: '🧭 帶我去放', a: 'go' }]; }
+    else if (!packs.length){ st = 'no'; sub = 'pack'; txt = '加工廠裡還沒有打包機'; btns = [{ l: '🧭 帶我去放', a: 'go' }]; }
+    else if (!exitOk191(F)){ st = 'no'; sub = 'exit'; txt = '右後牆的出口前面沒有接帶子（往 ↗）'; btns = [{ l: '🧭 帶我去', a: 'go' }]; }
+    else if (o.st === 'open' && picks.every(s => F.ord.list.filter(q => q.ps === s._id && q.st === 'pick').length >= fTotes270(s))){ st = 'run'; txt = '撿貨站的訂單箱都在用，排隊中（升級撿貨站可以多幾個訂單箱）・' + tr; }
+    steps.push({ k: 'ship', ico: 'ui_fac_pick', e: '🚂', t: '撿貨、出貨', st, sub, txt, why: '撿好的單上傳送帶 → 打包機裝箱 → 右後牆出口 → 出貨列車', btns }); }
+  const cur = steps.findIndex(s => s.st === 'no');
+  return { id, nm, P, need: sh.need, have: sh.have, missing, steps, cur, done: sh.need <= 0 }; }
+
+// 這張單先看哪一項：第一個不夠的
+function pickItem191(F, o){ const ids = Object.keys(o.items); for (const id of ids){ const sh = shelf191(F, o, id); if (sh.have < sh.need) return id; } return ids[0]; }
+
+/* ---------- 面板 ---------- */
+IMGSRC.ui_hd_how191 = IMGSRC.ui_hd_how191 || IMGSRC.ui_fac_tote || IMGSRC.ui_fac_pick; IMGSRC.ui_hd_stuck191 = IMGSRC.ui_hd_stuck191 || IMGSRC.ui_factory;
+if (typeof HD54 === 'object'){ HD54['怎麼完成？'] = 'how191'; HD54['哪裡卡住了？'] = 'stuck191'; }
+const sheet191 = cls => { const sh = document.querySelector('#modal .sheet'); if (sh){ sh.classList.remove('hw191s', 'sk191s'); if (cls) sh.classList.add(cls); } };
+function openHow191(oid, id){ const F = fac270c(), o = F.ord.list.find(q => q.id === oid); if (!o){ toast('這張訂單已經不在看板上了'); return; }
+  RT.hw191 = { oid, id: id && o.items[id] ? id : pickItem191(F, o) };
+  openModal('怎麼完成？', null, (k, el) => { sheet191('hw191s'); const draw = () => { const H = RT.hw191, o2 = F.ord.list.find(q => q.id === H.oid);
+      if (!o2){ el.innerHTML = '<p>這張訂單已經交出去或取消了</p><div class="row"><button class="btn" data-hb191="back">‹ 回訂單</button></div>'; bind(); return; }
+      const A = how191(F, o2, H.id), left = (o2.dl - Date.now()) / 1000;
+      const tabs = Object.keys(o2.items).map(q => { const s = shelf191(F, o2, q), ok = s.have >= s.need; return `<button data-ht191="${q}" class="${q === H.id ? 'on' : ''} ${ok ? 'ok' : 'bad'}">${fIcoHTML270(q)}<span>${escapeHTML(fName270(q))}</span><i>${ok ? '✓' : '!'}</i></button>`; }).join('');
+      const flow = A.steps.map((s, i) => `${i ? '<u>›</u>' : ''}<button class="hc191 ${s.st}${i === A.cur ? ' cur' : ''}" data-hj191="${i}">${s.ico && IMGSRC[s.ico] ? img191(s.ico) : `<em>${s.e}</em>`}<span>${escapeHTML(s.t)}</span><i>${MARK191[s.st]}</i></button>`).join('');
+      const rows = A.steps.map((s, i) => `<div class="hr191 ${s.st}${i === A.cur ? ' cur' : ''}" id="hr191_${i}"><i class="hm191">${MARK191[s.st]}</i><div><b>${i + 1}. ${escapeHTML(s.t)}${i === A.cur ? '<em class="hn191">現在卡在這裡</em>' : ''}</b>
+          <p>${s.txt}</p><small>為什麼：${escapeHTML(s.why)}</small>${s.btns.length && (s.st === 'no' || s.k === 'make') ? `<div class="hb191">${s.btns.map((b, j) => `<button class="btn ${j ? 'ghost' : ''}" data-hx191="${i}:${j}">${escapeHTML(b.l)}</button>`).join('')}</div>` : ''}</div></div>`).join('');
+      el.innerHTML = `<div class="hw191"><div class="htp191"><button class="btn ghost hbk191" data-hb191="back">‹ 回訂單</button><div class="ht191">${tabs}</div></div>
+        <div class="hh191">${fIcoHTML270(H.id)}<div><b>${escapeHTML(A.nm)}</b><small>👥 ${escapeHTML(o2.cname)}${o2.st === 'load' ? '' : ` · 剩 ${fClock270(left)}`}</small></div><span class="hq191 ${A.have >= A.need ? 'ok' : ''}">貨架上 <b>${A.have}／${A.need}</b></span></div>
+        <div class="hf191">${flow}</div>
+        ${A.cur < 0 ? `<p class="hok191">${A.done ? '✓ 這一項撿好了' : '✓ 每一步都在動，等一下就好'}</p>` : ''}
+        <div class="hs191">${rows}</div>
+        ${A.cur >= 0 ? `<div class="hg191"><button class="btn" data-hb191="guide">🧭 小幫手帶我一步一步做</button></div>` : ''}</div>`;
+      paintIcons(el); bind(); };
+    const bind = () => { el.querySelectorAll('[data-ht191]').forEach(b => b.onclick = () => { RT.hw191.id = b.dataset.ht191; draw(); });
+      el.querySelectorAll('[data-hj191]').forEach(b => b.onclick = () => { const r = el.querySelector('#hr191_' + b.dataset.hj191); if (r) r.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); });
+      el.querySelectorAll('[data-hb191]').forEach(b => b.onclick = () => { const a = b.dataset.hb191; if (a === 'back') return openOrders270(); if (a === 'guide') return guideStart191({ oid: RT.hw191.oid, id: RT.hw191.id }); });
+      el.querySelectorAll('[data-hx191]').forEach(b => b.onclick = () => { const [i, j] = b.dataset.hx191.split(':').map(Number), o2 = F.ord.list.find(q => q.id === RT.hw191.oid); if (!o2) return;
+        const A = how191(F, o2, RT.hw191.id), s = A.steps[i], btn = s && s.btns[j]; if (btn) doBtn191(F, o2, A, s, btn); }); };
+    draw(); clearInterval(RT.hiv191); RT.hiv191 = setInterval(() => { if ($('modal').hidden || $('modalTitle').textContent !== '怎麼完成？'){ clearInterval(RT.hiv191); return; } if (!el.querySelector(':focus')) { const y = el.scrollTop; draw(); el.scrollTop = y; } }, 1000); }); }
+// 按鈕
+function doBtn191(F, o, A, s, b){
+  if (b.a === 'go') return guideStart191({ oid: o.id, id: A.id });
+  if (b.a === 'train'){ try { closeModal(); } catch(e){} return openTrList270p(); }
+  if (b.a === 'plant') return plant191(b.k);
+  if (b.a === 'stuck') return inFac191(() => openStuck191(b.o ? (b.k || 'm:') + b.o._id : null));
+  if (b.a === 'slot') return inFac191(() => slotGo2723(F, [A.id]));
+  if (b.a === 'pod'){ const p = Object.values(F.pods).find(q => q.sl.some(x => x.id === A.id)); if (p) return inFac191(() => openPod270(p)); return; }
+  if (b.a === 'cancel' && s.spare){ fCancelJob273(s.m, s.spare.id); save(); toast(`取消了「${fName270(fJobOut273(s.m, s.spare))}」的生產單`); try { openHow191(o.id, A.id); } catch(e){} return; }
+  if (b.a === 'job'){ const m = s.m; if (!m) return; const P = A.P; RT.pre191 = { o: m, fid: P.fid || null, rec: P.rec || 0, n: Math.max(1, s.n || 1) }; return inFac191(() => openMach270(m)); } }
+function inFac191(fn){ if (RT.fprac270){ toast('訓練廠裡不能用，回到自己的加工廠再試'); return; } if (RT.fac270) return fn(); try { closeModal(); } catch(e){} enterFac270(); setTimeout(() => { if (RT.fac270) fn(); }, 80); }
+function plant191(key){ const crop = cropOf191(key); if (!crop){ toast(`${fName270(key)}不是種出來的：去收成或養起來，放進農產倉庫`); return; }
+  try { closeModal(); } catch(e){} if (RT.fac270) exitFac270();
+  if (typeof isUnlocked === 'function' && !isUnlocked(crop)){ toast(lockedMsg(crop)); return; }
+  setTool('seed'); S.sel.seed = crop; try { UIbuildTray(); updateHint(); } catch(e){}
+  const org = String(key).startsWith('org_'); toast(`選好「${fName270(crop)}」了：點空田種下去${org ? '（施有機肥才會收成有機的）' : ''}，收成後放進農產倉庫`, false, 4200); }
+// 加工機面板：小幫手或「去排生產單」幫忙填好
+{ const _om191 = openMach270; openMach270 = function(o, ...a){ try { let g = RT.pre191 && RT.pre191.o === o ? RT.pre191 : null; RT.pre191 = null;
+    if (!g){ const sp = guideSpec191(); if (sp && sp.k === 'job' && sp.m === o){ const key = 'g:' + (RT.og191 && RT.og191.oid) + ':' + sp.n; if (!(RT.mo273 && RT.mo273.o === o && RT.mo273.g191 === key)) g = { o, fid: sp.fid, rec: sp.rec, n: sp.n, key }; } }
+    if (g) RT.mo273 = { o, rec: g.rec || 0, fid: g.fid || null, n: Math.max(1, g.n || 1), cont: false, tab: null, g191: g.key || 'd' }; } catch(e){ console.warn(e); }
+  return _om191(o, ...a); }; }
+// 訂單上要的東西可以先指定格子（還沒做出來的生鮮箱也算）
+{ const _g191 = fGoods270; fGoods270 = function(F, ...a){ const r = _g191(F, ...a); try { const s = new Set(r); for (const o of ((F.ord && F.ord.list) || [])) if (o.st === 'open' || o.st === 'pick') for (const id in o.items) s.add(id); return [...s]; } catch(e){ return r; } }; }
+
+/* ---------- 訂單卡片：「❓ 怎麼完成？」、品項膠囊可以點 ---------- */
+function ordSkin191(el){ const F = S.fac270; if (!F || !F.ord) return;
+  el.querySelectorAll('.fo270').forEach((c, i) => { const o = F.ord.list[i]; if (!o || c.dataset.s191 === o.id) return; c.dataset.s191 = o.id;
+    if (o.st !== 'open' && o.st !== 'pick') return; const ids = Object.keys(o.items);
+    c.querySelectorAll('.foi270 > span').forEach((s, j) => { if (!ids[j] || !/貨架上不夠/.test(s.textContent)) return; s.classList.add('lk191'); s.dataset.hw191 = o.id + '|' + ids[j]; s.title = '怎麼完成？'; });
+    let row = c.querySelector(':scope > .row'); if (!row){ row = document.createElement('div'); row.className = 'row ob2722'; c.appendChild(row); }
+    if (!row.querySelector('[data-hw191]')) row.insertAdjacentHTML('afterbegin', `<button class="btn ghost hwb191" data-hw191="${o.id}|">❓ 怎麼完成？</button>`); }); }
+{ const _oo191 = openOrders270; openOrders270 = function(...a){ const r = _oo191(...a);
+  try { const el = $('modalBody'); ordSkin191(el); if (RT.mo191) RT.mo191.disconnect();
+    (RT.mo191 = new MutationObserver(() => { if ($('modalTitle').textContent.trim() === '顧客訂單') ordSkin191(el); else { RT.mo191.disconnect(); RT.mo191 = null; } })).observe(el, { childList: true }); } catch(e){ console.warn(e); }
+  return r; }; }
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-hw191]'); if (!b || $('modal').hidden || $('modalTitle').textContent.trim() !== '顧客訂單') return;
+  e.stopPropagation(); e.preventDefault(); const [oid, id] = b.dataset.hw191.split('|'); openHow191(oid, id || null); }, true);
+
+/* ---------- 三、哪裡卡住了？ ---------- */
+const card191 = (o, s, x, y, extra) => Object.assign({ o, x: x != null ? x : o.x, y: y != null ? y : o.y, nm: objNm191(o), ico: objIco191(o), s }, extra || {});
+// 上架站為什麼滿
+function stageWhy191(F, st){ const now = Date.now(), cnt = {}; for (const id of (st.items || [])) cnt[id] = (cnt[id] || 0) + 1; const ids = Object.keys(cnt), noSlot = ids.filter(id => !fSlotsOf270(F, id)), nms = L => L.map(id => fName270(id)).join('」「');
+  if (noSlot.length) return { c: `⚠ ${noSlot.length} 種商品沒有指定格子`, d: noSlot.map(id => fName270(id)).join('、'), fix: `在貨架上幫「${nms(noSlot)}」指定格子，上架站的東西就會放上去`, go: { k: 'slot', ids: noSlot },
+      alt: [{ l: '不需要這些：從上架站收回倉庫', fn: () => unstage191(F, st, noSlot) }],
+      opts: [{ l: `幫「${nms(noSlot)}」指定格子`, cost: '免費', eff: '上架站的東西會放上貨架，以後也放得上去', star: noSlot.some(id => dem191(F, id) > 0) || true, go: { k: 'slot', ids: noSlot } },
+        { l: '不需要這些：從上架站收回倉庫', cost: '免費', eff: '立刻空出上架站（生鮮箱拆回農產品）', warn: '如果還有生產單在做它們，等一下又會堆回來', fn: () => unstage191(F, st, noSlot) }] };
+  if (!Object.keys(F.pods).length) return { c: '⚠ 還沒有貨架', fix: '在貨架區放一座貨架，指定格子', go: { k: F.zones.length ? 'pod' : 'zone' } };
+  // 有一種放不上去，就會一直佔著上架站
+  const full = ids.filter(id => !slotFree191(F, id));
+  // 做太多了：訂單要的比廠裡已經有的少 → 不是格子不夠，是生產單排太多
+  const over = full.map(id => ({ id, dem: dem191(F, id), sup: sup191(F, id) })).filter(q => q.sup.have > q.dem);
+  if (over.length){ const lim = {}; over.forEach(q => lim[q.id] = Math.min(cnt[q.id], q.sup.have - q.dem)); const sj = over.flatMap(q => q.sup.jobs);
+    return { c: `⚠「${nms(over.map(q => q.id))}」做太多了，貨架放不下`, d: over.map(q => `${fName270(q.id)}：訂單只要 ${q.dem} 份，貨架上 ${q.sup.pod}、上架站 ${q.sup.fl.stage}${q.sup.fl.all - q.sup.fl.stage ? `、路上 ${q.sup.fl.all - q.sup.fl.stage}` : ''}${q.sup.q ? `，生產單還要做 ${q.sup.q === Infinity ? '（持續生產）' : q.sup.q}` : ''}`).join('；'),
+      fix: `升級貨架只是多放一些，還是會滿。上架站上多出來的收回倉庫（生鮮箱拆回農產品）${sj.length ? '，再把這些生產單取消' : ''}；以後照訂單要的量排生產單`,
+      go: sj.length ? { k: 'jobcancel', m: sj[0].m, jid: sj[0].j.id, txt: `取消「${fName270(fJobOut273(sj[0].m, sj[0].j))}」的生產單（訂單用不到）` } : null,
+      alt: [{ l: `收回倉庫（多的 ${Object.values(lim).reduce((a, b) => a + b, 0)} 份）`, fn: () => unstage191(F, st, Object.keys(lim), lim) }, ...(sj.length ? [{ l: `取消這些生產單（${sj.length} 張）`, fn: () => { sj.forEach(q => fCancelJob273(q.m, q.j.id)); save(); toast(`取消了 ${sj.length} 張生產單`); } }] : [])],
+      opts: [...(sj.length ? [{ l: `收回多的 ${Object.values(lim).reduce((a, b) => a + b, 0)} 份＋取消多的生產單（${sj.length} 張）`, cost: '免費', eff: '立刻空出上架站，以後也不會再多做', star: true, fn: () => { unstage191(F, st, Object.keys(lim), lim); sj.forEach(q => fCancelJob273(q.m, q.j.id)); save(); } }] : []),
+        { l: `只收回倉庫（多的 ${Object.values(lim).reduce((a, b) => a + b, 0)} 份）`, cost: '免費', eff: '立刻空出上架站（生鮮箱拆回農產品）', star: !sj.length, warn: sj.length ? '生產單還在做，等一下又會滿' : '', fn: () => unstage191(F, st, Object.keys(lim), lim) },
+        ...(sj.length ? [{ l: '帶我去加工機，自己取消生產單', cost: '免費', eff: '以後不會再多做；上架站上的要等慢慢消化', go: { k: 'jobcancel', m: sj[0].m, jid: sj[0].j.id, txt: `取消「${fName270(fJobOut273(sj[0].m, sj[0].j))}」的生產單（訂單用不到）` } }] : []),
+        { l: '升級貨架', cost: podCost191(F, over[0].id), eff: '多放一些', warn: '只是晚一點又滿：訂單用不到這麼多', go: { k: 'podopen', id: over[0].id } }] }; }
+  if (full.length){ const emp = Object.values(F.pods).some(p => p.sl.some(x => !x.id));
+    return { c: `⚠「${nms(full)}」指定的格子滿了`, d: full.map(id => `${fName270(id)}：上架站 ${cnt[id]} 份、格子 0 空位、訂單還要 ${dem191(F, id)} 份`).join('；'),
+      fix: '這些放不上去，會一直佔著上架站：多指定幾格給它們、升級貨架，或交掉訂單、賣掉空出位置', go: { k: 'podopen', id: full[0] },
+      opts: [{ l: `多指定幾格給「${nms(full)}」`, cost: emp ? '免費' : '要先升級貨架', eff: '上架站的東西會放上去', star: emp, go: { k: 'podopen', id: full[0] } },
+        { l: '升級貨架（多幾格、每格放更多）', cost: podCost191(F, full[0]), eff: '每一格都放得更多', star: !emp, go: { k: 'podopen', id: full[0] } },
+        { l: '從上架站收回倉庫', cost: '免費', eff: '立刻空出上架站', warn: '訂單要用的話，收回去之後還要再做一次', fn: () => unstage191(F, st, full) }] }; }
+  if (!fPort270(F, st)) return { c: '⚠ 上架站四周沒有空地給貨架停', fix: '上架站旁邊要留一格空地（不能是貨架區的停車格），機器人才能把貨架載過來', go: { k: 'cell', x: st.x, y: st.y, txt: '把上架站旁邊清出一格空地' } };
+  if (!F.bots.length) return { c: '⚠ 沒有搬運機器人', fix: '買一台搬運機器人；或點上架站自己上架', go: { k: 'bot' }, alt: [{ l: '自己上架', fn: () => { closeModal(); openStage270(st); } }] };
+  // 已經有一台在幫這座上架站：載過來、上架中都不算卡住；只有「到了沒有手臂、等人點」才算
+  const mine = F.bots.find(b => b.task && b.task.k === 'put' && b.task.st === st._id);
+  if (mine) return mine.st === 'port' && !st.arm ? { c: '⚠ 貨架到了，等你點藍燈放', fix: '沒有上架手臂：點上架站，點藍燈的格子把東西放上去；買上架手臂就會自動放', go: { k: 'cell', x: st.x, y: st.y, txt: '點上架站，點藍燈的格子放', panel: '上架站' } } : null;
+  // 放得下的貨架都在忙
+  const cand = Object.values(F.pods).filter(p => fPutList270(F, p, st).length), free = cand.filter(p => !fPodBusy270(F, p, now));
+  if (cand.length && !free.length){ const p = cand[0], [x, y] = fPodPos270(F, p);
+    if (cand.every(q => q.fault)) return { c: '⚠ 放這些東西的貨架故障了', fix: `點那座貨架付 ${(FPOD270.fault || {}).repairCost || 200} 修理`, go: { k: 'cell', x, y, txt: '點這座貨架修理', panel: '加工廠貨架' } };
+    const pk = cand.some(q => { const b = q.bot && F.bots.find(r => r.id === q.bot); return b && b.task && b.task.k === 'pick'; });
+    if (pk) return { c: '放這些東西的貨架被載去撿貨站了', d: '撿貨比上架優先：撿完、載回貨架區之後才會來上架', fix: '等它回來；常常這樣的話，同一種東西多指定一座貨架的格子，撿貨和上架就不會搶同一座', go: { k: 'podopen', id: ids[0] }, y: true };
+    return { c: '放這些東西的貨架正在被搬', fix: '等它放回貨架區就會來上架', go: null, y: true }; }
+  // 貨架有空，但沒有機器人接這份工作
+  const idle = F.bots.filter(b => b.st === 'idle' && !b.task && b.batt > fBattMax270(b) * .15);
+  if (!idle.length){ const chg = F.bots.filter(b => ['tocharge', 'enter', 'charge', 'leave'].includes(b.st) || b.batt <= fBattMax270(b) * .15);
+    if (chg.length === F.bots.length) return F.bots.some(b => b.nopow) ? { c: '⚠ 搬運機器人沒電可以充', fix: '停電了：回農場打開市電，或讓電池充電', go: { k: 'power' }, alt: [{ l: '回農場看電力', fn: () => { closeModal(); exitFac270(); } }] }
+      : { c: '⚠ 搬運機器人都在充電', fix: '等它們充好；或再買一台、多放一座充電座', go: { k: 'bot' }, y: true };
+    const pk = F.bots.filter(b => b.task && b.task.k === 'pick').length, pt = F.bots.filter(b => b.task && b.task.k === 'put').length;
+    return { c: `⚠ 搬運機器人都在忙，輪不到上架`, d: `你有 ${F.bots.length} 台：${[pk && `${pk} 台在跑撿貨`, pt && `${pt} 台在幫別座上架站`, chg.length && `${chg.length} 台在充電`].filter(Boolean).join('、')}。撿貨比上架優先`,
+      fix: '多買一台搬運機器人，撿貨和上架才跑得過來（升級上架手臂沒有用：手臂只負責貨架到了之後放東西）', go: { k: 'bot' },
+      opts: [{ l: '多買一台搬運機器人', cost: cst191(((FBOT270.tiers || [])[0] || {}).buy), eff: '撿貨和上架一起跑，上架站不會一直滿', star: true, go: { k: 'bot' } },
+        { l: '先等', cost: '免費', eff: '撿貨空下來就會來上架', warn: '一台機器人時常常會這樣，訂單多的時候會來不及', wait: true }] }; }
+  return null; }   // 有空的機器人、有空的貨架：下一秒就會派工作，不算卡住
+function unstage191(F, st, ids, lim){ let n = 0; const left = Object.assign({}, lim || {}); st.items = (st.items || []).filter(id => { if (!ids.includes(id)) return true; if (lim){ if (!(left[id] > 0)) return true; left[id]--; } const b = fbB191(id);
+    if (b) S.inv[b] = (S.inv[b] || 0) + fPer270(b); else S.inv[id] = (S.inv[id] || 0) + 1; n++; return false; });
+  save(); toast(`從上架站收回 ${n} 份到倉庫${ids.some(fbB191) ? '（生鮮箱拆回農產品）' : ''}`); }
+// 加工機出口往下游追
+function trace191(F, m){ const ch = [card191(m, '出口塞住')], it = (m.out || [])[0], seen = new Set();
+  let [x, y] = fOutCell270(m), d = m.d;
+  for (let n = 0; n < 300; n++){ const key = x + ',' + y; if (seen.has(key)) return { ch, c: '⚠ 帶子繞成一圈', fix: '帶子接回自己，東西一直轉：把其中一格轉向，接到上架站', go: { k: 'cell', x, y, txt: '點這格帶子轉方向' } }; seen.add(key);
+    if (!fIn270(F, x, y)){ if (fEdge270(F, x, y)) return { ch, c: '⚠ 出口只收訂單箱', fix: '加工好的東西要送到上架站，不能直接送去出口：把帶子改接到上架站', go: { k: 'cell', x: ch[ch.length - 1].x, y: ch[ch.length - 1].y, txt: '點這格帶子轉方向' } };
+      return { ch, c: '⚠ 帶子的盡頭接到牆', fix: '最後一格帶子沒有接到任何東西：轉方向，接到上架站', go: { k: 'cell', x: ch[ch.length - 1].x, y: ch[ch.length - 1].y, txt: '點這格帶子轉方向' } }; }
+    const q = fAt270(F, x, y);
+    if (!q) return { ch, c: '⚠ 出口外面沒有接帶子', fix: `從${objNm191(ch[ch.length - 1].o)}的出口鋪傳送帶，一路接到上架站`, go: { k: 'belt', x, y, d } };
+    if (q.t === 'belt' || q.t === 'merge'){ ch.push(card191(q, q.blk === 'no' ? '接錯了' : q.it ? '滿了' : '空的'));
+      if (q.blk === 'no') return { ch, c: '⚠ ' + (q.blkMsg || '接錯了'), fix: '把帶子改接到用得到的加工機，或接到上架站', go: { k: 'cell', x: q.x, y: q.y, txt: '點這格帶子轉方向' } };
+      if (!q.it) return null; d = q.d; const [dx, dy] = FD270[d]; x += dx; y += dy; continue; }
+    if (q.t === 'split'){ ch.push(card191(q, q.blk === 'no' ? '沒有地方收' : '分東西'));
+      if (q.blk === 'no') return { ch, c: '⚠ 分流器：每個出口都沒有地方收', fix: '分流器的出口要接到用得到這樣東西的地方（上架站、加工機）', go: { k: 'cell', x: q.x, y: q.y, txt: '點分流器看每個出口接到哪裡' } };
+      if (!q.it) return null; d = q.go || q.d; const [dx, dy] = FD270[d]; x += dx; y += dy; continue; }
+    if (q.t === 'stage'){ const n = (q.items || []).length; ch.push(card191(q, `${n}／${FSTG270}${n >= FSTG270 ? ' 滿了' : ''}`)); if (n < FSTG270) return null;
+      const w = stageWhy191(F, q); return w ? Object.assign({ ch }, w) : null; }
+    if (q.t === 'mach'){ ch.push(card191(q, '不收')); return { ch, c: `⚠ ${objNm191(q)}不收${it ? fName270(it) : '這樣東西'}`, fix: `${objNm191(q)}只收它正在做的生產單要的原料（放滿也不收）：幫它排要用的生產單，或把帶子改接到上架站`, go: { k: 'cell', x: q.x, y: q.y, txt: '點這台看生產單' } }; }
+    if (q.t === 'pick' || q.t === 'pack'){ ch.push(card191(q, '不收')); return { ch, c: `⚠ ${objNm191(q)}不收加工好的東西`, fix: '加工好的東西要先送到上架站、上貨架；撿貨站、打包機只處理訂單', go: { k: 'cell', x: ch[ch.length - 2].x, y: ch[ch.length - 2].y, txt: '點這格帶子轉方向' } }; }
+    ch.push(card191(q, '不收')); return { ch, c: `⚠ 接到${objNm191(q)}`, fix: '這裡不收東西：把帶子改接到上架站', go: { k: 'cell', x: ch[ch.length - 2].x, y: ch[ch.length - 2].y, txt: '點這格帶子轉方向' } }; }
+  return null; }
+// 加工機旁邊髒了：清潔機器人為什麼還沒清（照 g152 fCleaners270 實際的做法）
+function dirtWhy191(F, m){ fac270d(); const cells = [], seen = new Set();
+  for (const [x, y] of fCells270(m)) for (const dn of FROT270){ const [dx, dy] = FD270[dn], k = fk270(x + dx, y + dy); if (seen.has(k)) continue; seen.add(k); const d = F.deb[k]; if (d && d.dirt) cells.push([x + dx, y + dy, k]); }
+  if (!cells.length) return null; const pct = Math.round(Math.min(FDRT270.slowMax || .3, (FDRT270.slowPerCell || .1) * cells.length) * 100), now = Date.now();
+  const ch = [card191(m, `髒 慢 ${pct}%`), ...cells.map(([x, y, k]) => ({ o: null, x, y, nm: '髒污', ico: '', s: FDEBN270[F.deb[k].k] || '髒污' }))], c0 = cells[0], go = { k: 'cell', x: c0[0], y: c0[1], txt: '點一下把髒污清掉' };
+  const base = { ch, go, y: true, d: `旁邊 ${cells.length} 格髒污，每格慢 ${Math.round((FDRT270.slowPerCell || .1) * 100)}%` };
+  const live = F.cln.filter(c => !(c.until && c.until <= now));
+  if (!live.length) return Object.assign(base, { c: '⚠ 沒有清潔機器人', fix: '點一下髒污自己清掉；或買一台廠房清潔機器人（第一座清潔基座免費）', alt: [{ l: '🧹 清潔機器人', fn: () => { closeModal(); openCleaners270(); } }] });
+  if (live.some(c => cells.some(q => q[2] === c.tgt))) return null;   // 已經有一台在清這幾格
+  // 走得到嗎：髒污旁邊要有一格走得到（清潔基座那格也算），而且有一台走得過去
+  const bases = new Set(fCBases270(F).map(b => fk270(b.x, b.y)));
+  const reach = ([tx, ty]) => FROT270.some(dn => { const a = tx + FD270[dn][0], b = ty + FD270[dn][1]; if (!fWalk270(F, a, b, false) && !bases.has(fk270(a, b))) return false;
+    return live.some(c => (c.x === a && c.y === b) || !!fPath270(F, c.x, c.y, a, b, false)); });
+  const far = cells.filter(q => !reach(q));
+  if (far.length === cells.length) return Object.assign(base, { c: '⚠ 清潔機器人走不到這裡', d: `${far.length} 格髒污四周被傳送帶、加工機或牆圍住`, fix: '點一下髒污自己清掉；加工機旁邊留一格空地當走道，之後掉在那邊的清潔機器人才清得到' });
+  const tier = c => fCTier270(c).workHours * 3600, chg = c => c.st === 'charge' || c.st === 'home' || c.batt <= tier(c) * .05;
+  if (live.every(chg)){ if (live.some(c => c.nopow)) return Object.assign(base, { c: '⚠ 清潔機器人沒電可以充', fix: '停電了：回農場打開市電，或讓電池充電；有電了它會自己充好再出來', alt: [{ l: '回農場看電力', fn: () => { closeModal(); exitFac270(); } }] });
+    const left = Math.min(...live.map(c => Math.max(0, (tier(c) - c.batt) / tier(c) * 3600)));
+    return Object.assign(base, { c: '清潔機器人在充電', d: `大約 ${fmtLeft270(left)} 後充好出來`, fix: '等它充好；急的話點一下髒污自己清，或多買一台輪流' }); }
+  const junk = Object.values(F.deb).filter(d => !d.dirt).length;
+  if (junk) return Object.assign(base, { c: '清潔機器人先清擴廠雜物', d: `還有 ${junk} 個擴廠雜物，清完才輪到髒污`, fix: '點一下髒污自己清掉；或多買一台清潔機器人' });
+  const n = Object.values(F.deb).filter(d => d.dirt).length;
+  return Object.assign(base, { c: '清潔機器人在清別的地方', d: `廠房裡共 ${n} 格髒污，排隊中${far.length ? `（其中 ${far.length} 格走不到）` : ''}`, fix: '等它過來；急的話點一下自己清，或多買一台清潔機器人' }); }
+// 撿貨站上的單為什麼沒在動（訂單箱滿了的時候，先看這個；升級多幾個訂單箱只是讓更多單一起卡住）
+function pickWhy191(F, st){ const mine = F.ord.list.filter(o => o.ps === st._id && o.st === 'pick'); if (!mine.length) return null;
+  const pid = Object.keys(F.pods).find(q => F.pods[q].pick === st._id), lit = pid ? fLights270(F, pid, st).some(x => x.g > 0) : false;
+  const manual = !F.bots.length && mine.some(o => o.plan.some(e => e.n > 0));
+  if (!st.arm && (lit || manual)) return { c: '⚠ 貨架到了，等你點綠燈撿', d: '撿貨站沒有機械手臂：要自己點綠框的格子拿起來，再點亮燈的訂單箱放進去',
+      fix: '點撿貨站，照綠框撿（數字＝要撿幾個）；買機械手臂就會自動撿。升級撿貨站只是多幾個訂單箱，沒人撿還是一樣卡',
+      go: { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btns: [['#modal .fot270.lit', '放進亮燈的訂單箱'], ['#modal .fps270.green', '點綠框的格子拿起來（數字＝要撿幾個）']], inTxt: '這一座撿完了，等下一座貨架載過來' },
+      alt: [{ l: '買機械手臂', fn: () => { closeModal(); openPick270(st); } }],
+      opts: [{ l: '自己點綠燈撿', cost: '免費', eff: '這幾張單馬上動起來', star: true, go: { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btns: [['#modal .fot270.lit', '放進亮燈的訂單箱'], ['#modal .fps270.green', '點綠框的格子拿起來（數字＝要撿幾個）']], inTxt: '這一座撿完了，等下一座貨架載過來' } },
+        { l: '買機械手臂', cost: cst191((FARM270.tiers || [4000])[st.arm || 0]), eff: '以後自動撿，不用一直點', go: { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btn: '#modal [data-pa270k="arm"]', btnTxt: '買機械手臂' } },
+        { l: '升級撿貨站（多幾個訂單箱）', cost: '', eff: '只是更多張單一起等', warn: '沒人撿還是一樣卡，不建議', go: { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btn: '#modal [data-pa270k="lv"]', btnTxt: '升級' } }] };
+  return null; }
+function stuck191(F){ fac270c(); const out = [], now = Date.now(), seen = new Set(), add = (key, sev, title, w) => { if (!w) return; out.push(Object.assign({ key, sev, title }, w)); for (const c of w.ch || []) if (c.o) seen.add(c.o); };
+  const os = fObjs270(F), ms = os.filter(o => o.t === 'mach');
+  // 停電
+  const pw = ms.filter(o => o.st === 'power'); if (pw.length) add('power', 'red', '停電', { ch: [...pw.slice(0, 3).map(o => card191(o, '停電')), { o: null, x: null, y: null, nm: '電力', ico: '', s: '沒有電' }],
+    c: '⚠ 停電：沒開市電、電池沒電', fix: '回農場打開市電，或讓電池充電（太陽能、手搖發電）；有電了加工機自己會繼續', go: { k: 'power' }, alt: [{ l: '回農場看電力', fn: () => { closeModal(); exitFac270(); } }] });
+  // 加工機出口塞住
+  for (const m of ms) if (m.st === 'jam') add('m:' + m._id, 'red', `${objNm191(m)}出口塞住`, trace191(F, m));
+  // 上架站滿
+  for (const st of fStages270(F)) if (!seen.has(st) && (st.items || []).length >= FSTG270){ const w = stageWhy191(F, st); if (w) add('s:' + st._id, w.y ? 'yellow' : 'red', '上架站滿了', Object.assign({ ch: [card191(st, `${FSTG270}／${FSTG270} 滿了`)] }, w)); }
+  // 帶子接錯、分流器沒地方收
+  for (const b of os) if ((b.t === 'belt' || b.t === 'merge') && b.blk === 'no' && b.it && !seen.has(b)) add('b:' + b._id, 'red', '傳送帶接錯了', { ch: [card191(b, '接錯了')], c: '⚠ ' + (b.blkMsg || '接錯了'), fix: '把帶子改接到用得到的加工機，或接到上架站', go: { k: 'cell', x: b.x, y: b.y, txt: '點這格帶子轉方向' } });
+  for (const b of os) if (b.t === 'split' && b.blk === 'no' && !seen.has(b)) add('b:' + b._id, 'red', '分流器沒地方收', { ch: [card191(b, '沒有地方收')], c: '⚠ 分流器：每個出口都沒有地方收', fix: '分流器的出口要接到用得到這樣東西的地方', go: { k: 'cell', x: b.x, y: b.y, txt: '點分流器看每個出口接到哪裡' } });
+  // 貨架故障
+  for (const [pid, p] of Object.entries(F.pods)) if (p.fault && !(p.fix > now)){ const [x, y] = fPodPos270(F, p); add('p:' + pid, 'red', '貨架故障', { ch: [{ o: null, x, y, nm: '貨架', ico: 'ui_fac_pod', s: '故障' }], c: '⚠ 層板卡住了，裡面的貨拿不出來', fix: `點這座貨架付 ${(FPOD270.fault || {}).repairCost || 200} 修理，大約 ${(FPOD270.fault || {}).repairSeconds || 60} 秒修好`, go: { k: 'cell', x, y, txt: '點這座貨架修理' } }); }
+  // 加工機：原料不夠、沒接到進料口
+  for (const m of ms){ const j = fJob273(m); if (!j || m.run || m.st === 'power' || m.st === 'jam') continue;
+    if (!reach191(F, m)){ add('f:' + m._id, 'red', `${objNm191(m)}沒接到進料口`, { ch: [{ o: null, x: 0, y: FIPY270, nm: '進料口', ico: 'ui_inport273', s: '送不到' }, card191(m, '等原料')], c: '⚠ 沒有接到進料口', fix: '從左後牆的進料口（綠燈）拉傳送帶，一路接到這台', go: { k: 'feed', m } }); continue; }
+    const Rc = fJobRec273(m, j); if (!Rc) continue; const w = fJobWhy273(F, m, j); if (!/原料不夠/.test(w)) continue;
+    const k = Object.keys(Rc.in).find(q => fHave273(m.inb || {}, q) + fStockKey273(q) < Rc.in[q]) || Object.keys(Rc.in)[0], I = isl191(k), crop = cropOf191(k);
+    add('r:' + m._id, 'yellow', `${objNm191(m)}原料不夠`, { ch: [card191(m, '等原料')], c: `⚠ 缺${fName270(k)}`, d: `主島倉庫 ${fmtN(fStockKey273(k))}${I.n ? `、別的島 ${fmtN(I.n)}` : ''}`,
+      fix: I.n ? `別的島有 ${fmtN(I.n)} 份：用運輸列車運回主島` : crop ? `去種${fName270(crop)}，收成後放進農產倉庫` : FFRESH270.has((CFG.items[k] || {}).category) ? `去收成或養${fName270(k)}，放進農產倉庫` : '建材從伐木、採礦機器人來，進主島建材小屋',
+      go: I.n ? { k: 'train' } : crop ? { k: 'plant', key: k } : null }); }
+  // 加工機旁邊髒了（變慢）
+  for (const m of ms){ const w = dirtWhy191(F, m); if (w) add('d:' + m._id, 'yellow', `${objNm191(m)}旁邊髒了`, w); }
+  // 訂單快過期：還缺東西、只剩不到 3 分鐘
+  for (const o of F.ord.list){ if (o.st !== 'open' && o.st !== 'pick') continue; const left = (o.dl - now) / 1000; if (left > 180) continue;
+    const miss = Object.keys(o.items).filter(id => (o.items[id] || 0) - (o.picked[id] || 0) - (o.short[id] || 0) > 0); if (!miss.length) continue;
+    add('dl:' + o.id, o.st === 'pick' ? 'red' : 'yellow', '訂單快過期', { ch: [{ o: null, x: 0, y: 6, nm: escapeHTML(o.cname), ico: 'ui_fac_tote', s: `剩 ${clk191(left)}` }], c: `⚠ 只剩 ${clk191(left)}，還缺${miss.map(id => fName270(id)).join('、')}`,
+      d: o.st === 'pick' ? '已經撿到的可以先出貨' : '還在等撿貨站的訂單箱，還沒開始撿', fix: o.st === 'pick' ? '來不及補的話：「缺貨出貨」先把撿到的送走、拿到那部分的錢。過期會取消，這張單拿不到錢（沒有其他懲罰）' : '這張多半來不及了：過期會取消，拿不到錢（沒有其他懲罰）；先把力氣放在別張單',
+      go: null, alt: o.st === 'pick' ? [{ l: '📦 缺貨出貨', fn: () => { fShipShort270(F, o); save(); toast(`「${o.cname}」改成缺貨出貨：撿到的會送上列車`); } }, { l: '打開訂單看板', fn: () => openOrders270() }] : [{ l: '打開訂單看板', fn: () => openOrders270() }], y: o.st !== 'pick',
+      opts: o.st === 'pick' ? [{ l: '📦 缺貨出貨', cost: '少拿缺的那部分', eff: '撿到的先送上列車，拿那部分的錢', star: true, fn: () => { fShipShort270(F, o); save(); toast(`「${o.cname}」改成缺貨出貨：撿到的會送上列車`); } },
+          { l: '繼續補貨', cost: '免費', eff: '補得到就拿全部的錢', warn: `只剩 ${clk191(left)}，來不及就整張都拿不到`, go: { k: 'order', oid: o.id, id: miss[0] } }]
+        : [{ l: '先顧別張單', cost: '這張拿不到錢', eff: '把力氣放在來得及的單', star: true, wait: true }, { l: '打開訂單看板看看', cost: '免費', eff: '自己決定要不要棄單', fn: () => openOrders270() }] }); }
+  // 撿貨：紅燈缺貨、沒有撿貨站、訂單箱滿了、播種牆出口
+  const picks = fPicks270(F);
+  for (const o of F.ord.list) if (o.st === 'pick'){ const bad = Object.keys(o.items).filter(id => fNeed270(o, id) > 0); if (!bad.length) continue; const st = F.o[o.ps];
+    const A = how191(F, o, bad[0]), cs = A.cur >= 0 ? A.steps[A.cur] : null, rn = A.steps.find(q => q.st === 'run'), plain = t => String(t || '').replace(/<br>/g, '，').replace(/<[^>]+>/g, '');
+    add('o:' + o.id, cs ? 'red' : 'yellow', cs ? '撿貨紅燈缺貨' : '缺貨，補貨中', { ch: [st ? card191(st, '紅燈缺貨') : { o: null, x: null, y: null, nm: '撿貨站', ico: 'ui_fac_pick', s: '紅燈' }, { o: null, x: null, y: null, nm: escapeHTML(o.cname), ico: 'ui_fac_tote', s: bad.map(id => fName270(id)).join('、') }],
+      c: cs ? `⚠ ${fName270(bad[0])}卡在「${cs.t}」` : `${fName270(bad[0])}補貨中`, d: plain(cs ? cs.txt : rn ? `${rn.t}：${rn.txt}` : ''),
+      fix: cs ? '照「帶我去」一步一步補；或在訂單看板選「缺貨出貨」' : '現在不用做事：做好會自己送去上架，貨架再載到撿貨站就會撿。急的話在訂單看板選「缺貨出貨」',
+      go: { k: 'order', oid: o.id, id: bad[0] }, goL: cs ? '' : '🧭 帶我去看進度', alt: [{ l: '❓ 怎麼完成？', fn: () => openHow191(o.id, bad[0]) }], y: !cs }); }
+  const waiting = F.ord.list.filter(o => o.st === 'open');
+  if (waiting.length && !picks.length) add('pick', 'red', '沒有撿貨站', { ch: [{ o: null, x: 0, y: 6, nm: '訂單看板', ico: 'ui_fac_tote', s: `${waiting.length} 張在等` }], c: '⚠ 還沒有撿貨站', fix: '放一座撿貨站：訂單在撿貨站撿貨、打包，送到右後牆的出口上列車', go: { k: 'tool', tool: 'pick', txt: '點地上空的地方放撿貨站' } });
+  // 等你點綠燈撿（沒有機械手臂）
+  let pkN = 0; for (const st of picks){ const w = pickWhy191(F, st); if (w){ pkN++; add('pk:' + st._id, 'red', '撿貨站等你撿', Object.assign({ ch: [card191(st, '綠燈亮著')] }, w, waiting.length ? { d: w.d + `。另外 ${waiting.length} 張訂單在等空的訂單箱` } : {})); } }
+  // 訂單箱都在用：前面的單真的在動、而且沒有缺貨，才建議升級
+  if (waiting.length && picks.length && !pkN && !out.some(p => p.key.startsWith('o:'))){ const st = picks.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))[0], lv = st.lv || 1;
+    add('tote', 'yellow', '訂單箱滿了', { ch: [card191(st, `${fTotes270(st)} 個訂單箱都在用`)], c: `${waiting.length} 張訂單在等空的訂單箱`, d: '前面的單都在撿，只是同時能撿的單不夠多',
+      fix: lv < 3 ? `撿完前面的單就會輪到；想快一點：撿貨站升到 Lv ${lv + 1}（${fTotes270({ lv: lv + 1 })} 個訂單箱）` : '撿貨站已經最高級：再放一座撿貨站，就能同時撿更多單',
+      go: lv < 3 ? { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btn: '#modal [data-pa270k="lv"]', btnTxt: '按這顆升級（多幾個訂單箱）' } : { k: 'tool', tool: 'pick', txt: '點地上空的地方再放一座撿貨站' }, y: true,
+      opts: [lv < 3 ? { l: `撿貨站升到 Lv ${lv + 1}`, cost: cst191(((FPK270.levels || [])[lv] || {}).cost), eff: `${fTotes270({ lv: lv + 1 })} 個訂單箱，同時撿更多單`, star: true, go: { k: 'cell', x: st.x, y: st.y, txt: '點撿貨站', panel: '撿貨站', btn: '#modal [data-pa270k="lv"]', btnTxt: '按這顆升級（多幾個訂單箱）' } }
+          : { l: '再放一座撿貨站', cost: '', eff: '同時撿更多單', star: true, go: { k: 'tool', tool: 'pick', txt: '點地上空的地方再放一座撿貨站' } },
+        { l: '先等', cost: '免費', eff: '前面的撿完就輪到', wait: true }] }); }
+  for (const st of picks){ const [ox, oy] = fPickOut270(st); const q = fAt270(F, ox, oy); if (!q || !['belt', 'merge', 'split', 'pack'].includes(q.t)) add('po:' + st._id, F.ord.list.some(o => o.ps === st._id) ? 'red' : 'yellow', '撿貨站出口沒接帶子', { ch: [card191(st, '送不出去')], c: '⚠ 播種牆前面沒有接帶子', fix: '撿好的單從播種牆出來：在播種牆前面那格鋪帶子，接到打包機', go: { k: 'belt', x: ox, y: oy, d: st.d } }); }
+  const packs = os.filter(o => o.t === 'pack');
+  if (picks.length && !packs.length) add('pack', 'red', '沒有打包機', { ch: [card191(picks[0], '撿好了')], c: '⚠ 還沒有打包機', fix: '打包機擺在撿貨站到出口那條帶子中間：散貨從後面進、箱子往前送', go: { k: 'tool', tool: 'pack', txt: '點帶子中間空的地方放打包機' } });
+  if ((picks.length || packs.length) && !exitOk191(F)) add('exit', 'red', '出口沒接帶子', { ch: [{ o: null, x: FEXX270, y: 0, nm: '出口', ico: 'ui_fac_tote', s: '沒接' }], c: '⚠ 右後牆的出口前面沒有接帶子', fix: '在出口前面那格鋪帶子，方向往 ↗，箱子才上得了列車', go: { k: 'belt', x: FEXX270, y: 0, d: 'mv' } });
+  // 先後順序：快過期、在撿的單 → 會讓整條線停住的（紅）→ 快過期、還在排隊的單 → 只會變慢的（黃）
+  const rk = p => p.key.startsWith('dl:') ? (p.sev === 'red' ? 0 : 2) : p.sev === 'red' ? 1 : 3; out.sort((a, b) => rk(a) - rk(b)); return out; }
+// 都沒問題時列出正在做什麼
+function busy191(F){ const L = [], now = Date.now();
+  for (const m of Object.values(F.o)){ if (m.t !== 'mach') continue; const j = fJob273(m); if (m.st === 'run' && j) L.push(`${objNm191(m)}：做${fName270(fJobOut273(m, j))}${j.cont ? '（持續生產）' : ` ${fDone273(m, j)}／${j.n}`}`); }
+  const wk = F.bots.filter(b => b.task).length; if (F.bots.length) L.push(`搬運機器人：${wk}／${F.bots.length} 台在工作`);
+  const ac = F.ord.list.filter(o => o.st === 'pick' || o.st === 'out' || o.st === 'load').length; if (ac) L.push(`訂單：${ac} 張在撿、打包或在列車上`);
+  const T = F.train || {}; L.push(T.st === 'dock' ? `出貨列車在站（${(T.load || []).length} 箱）` : `出貨列車還要 ${clk191((T.at - now) / 1000)} 進站（不在站＝正常）`); return L; }
+// 解決方法：問題自己有 opts 就用；沒有就用「帶我去」＋其他解法
+function opts191(p){ if (p.opts && p.opts.length) return p.opts; const L = [];
+  if (p.go) L.push({ l: p.goL ? p.goL.replace(/^🧭 ?/, '') : '照解法做', cost: '', eff: p.fix, star: true, go: p.go });
+  for (const a of (p.alt || [])) L.push({ l: a.l, cost: '', eff: '', fn: a.fn });
+  return L; }
+const see191 = p => (p.ch || []).map(c => `${c.nm}：${c.s || ''}`).join(' → ');
+// ① 期望：這裡正常的時候應該是什麼樣子
+function exp191(p){ const k = p.key, h = (p.ch || [])[0] || {};
+  if (k === 'power') return '一直有電，加工機、機器人、傳送帶都不會停';
+  if (k.startsWith('m:')) return `${h.nm || '加工機'}一直在做，做好的東西順著帶子送到上架站`;
+  if (k.startsWith('s:')) return '上架站有空位，東西一進來就被放上貨架';
+  if (k.startsWith('b:')) return '每一條帶子都送到用得到這樣東西的地方';
+  if (k.startsWith('p:')) return '貨架正常，撿貨、上架都拿得到';
+  if (k.startsWith('f:')) return '進料口把原料一路送到這台加工機';
+  if (k.startsWith('r:')) return '主島倉庫有原料，加工機不用停下來等';
+  if (k.startsWith('d:')) return `${h.nm || '加工機'}旁邊乾淨，全速在做`;
+  if (k.startsWith('o:')) return '貨架上有這張單要的東西，撿貨站一次撿齊';
+  if (k.startsWith('pk:')) return '貨架一到撿貨站就撿，訂單箱一直在動';
+  if (k === 'tote') return '訂單一來就有空的訂單箱可以用';
+  if (k.startsWith('dl:')) return '在時間內出貨，拿到全部的錢';
+  return '撿好的單 → 打包機 → 右後牆出口 → 列車，一路接好'; }
+// ⑥ 心得：這種問題以後怎麼避免
+function les191(p){ const c = p.c || '', k = p.key;
+  const L = [[/做太多了/, '照訂單要的量排生產單；除非訂單一直要，不要排太多或開持續生產'], [/指定的格子滿了/, '訂單常常要的東西，多指定幾格'], [/沒有指定格子/, '開始做一種新東西前，先在貨架上指定格子'],
+    [/都在忙/, '訂單多的時候，搬運機器人至少 2 台'], [/都在充電|沒電可以充/, '多放一座充電座，機器人可以輪流充'], [/等你點綠燈撿/, '沒有機械手臂時要常回來撿；訂單多就買機械手臂'],
+    [/等你點藍燈放/, '沒有上架手臂時要自己放；常常滿就買上架手臂'], [/被載去撿貨站/, '同一種東西分兩座貨架指定格子，撿貨和上架就不會搶'], [/走不到/, '加工機旁邊留一格空地當走道'],
+    [/清潔機器人/, '加工機多的話，多一台清潔機器人'], [/格子滿|訂單箱/, '訂單多的時候升級撿貨站'], [/只剩/, '先排快到期那張單要的東西；排生產單前看一下訂單還剩多久'],
+    [/接錯|接到牆|繞成一圈|沒有接帶子|不收/, '鋪完帶子用「查看」點一下，確認最後接到哪裡'], [/停電/, '電池、太陽能夠用，再開大量生產'], [/缺|原料/, '排生產單前先看原料夠不夠；別的島的先用運輸列車運回來'],
+    [/進料口/, '新放的加工機，要從進料口接帶子過去'], [/層板卡住|故障/, '故障是隨機的，修好就好，不用改什麼']];
+  for (const [re, t] of L) if (re.test(c)) return t;
+  if (k.startsWith('pk:')) return '沒有機械手臂時要常回來撿'; return '同樣的問題再發生時，照這次的方法處理'; }
+function learn191(t){ try { const F = fac270c(), L = F.les191 = F.les191 || []; const i = L.findIndex(q => q.t === t); if (i >= 0) L.splice(i, 1); L.unshift({ t, at: Date.now() }); L.length = Math.min(L.length, 8); save(); } catch(e){} }
+// ⑥ 做完之後再檢查一次
+function verify191(L){ const v = RT.vf191; if (!v || Date.now() - v.t > 90e3) return null; if (Date.now() - v.t < 1200) return { k: 'wait', t: '檢查中…' };
+  const cur = L.find(q => q.key === v.key);
+  if (!cur){ if (v.les && !v.saved){ v.saved = true; learn191(v.les); } return { k: 'ok', t: `解決了 ✓：「${v.title}」沒有了${L.length ? `。還有 ${L.length} 個問題，照順序處理下一個` : '，整條線都在動'}`, les: v.les }; }
+  if (cur.c !== v.c) return { k: 'half', t: `解決一部分：原本「${v.c.replace(/^⚠ ?/, '')}」沒了，現在卡在「${cur.c.replace(/^⚠ ?/, '')}」。回到 ② 找出原因，再選一個方法` };
+  if (v.wait) return { k: 'wait', t: `你選了「${v.opt}」：等一下再回來看` };
+  return { k: 'no', t: `還沒解決（選了「${v.opt}」）：有時要等幾秒；一直沒好就換一個方法` }; }
+function choose191(F, key, i){ const p = stuck191(F).find(q => q.key === key); if (!p) return; const o = opts191(p)[i]; if (!o) return;
+  RT.vf191 = { key, c: p.c, title: p.title, opt: o.l, t: Date.now(), wait: !!o.wait, les: les191(p) };
+  if (o.wait){ toast(`好，先等：${o.eff || ''}`, false, 2600); return 'stay'; }
+  if (o.fn){ try { o.fn(); save(); } catch(e){ console.warn(e); } return 'stay'; }
+  const g = o.go || {}; if (g.k === 'order') return guideStart191({ oid: g.oid, id: g.id }); if (g.k === 'train'){ closeModal(); return openTrList270p(); } if (g.k === 'plant') return plant191(g.key);
+  if (g.k === 'power'){ closeModal(); exitFac270(); return; }
+  guideStart191({ fix: key, title: p.title, go: g, c0: p.c, opt: o.l, les: les191(p) }); }
+function openStuck191(focus){ const F = fac270c(); RT.sk191 = { sel: focus || null, until: 0 };
+  openModal('哪裡卡住了？', null, (k, el) => { sheet191('sk191s'); const draw = () => { const L = stuck191(F), keep = RT.vf191 && RT.vf191.key === RT.sk191.sel && Date.now() - RT.vf191.t < 8000; if (!keep && !L.some(p => p.key === RT.sk191.sel)) RT.sk191.sel = L[0] ? L[0].key : null;
+      const sel = L.find(p => p.key === RT.sk191.sel), vf = verify191(L), vfx = vf && RT.vf191 && (RT.vf191.key === RT.sk191.sel || vf.k === 'ok') ? vf : null, OP = sel ? opts191(sel) : [];
+      const tab = p => `${p.key.startsWith('dl:') ? '⏱' : p.sev === 'red' ? '🔴' : '🟡'} ${escapeHTML(p.title)}`;
+      el.innerHTML = `<div class="sk191">${vfx && vfx.k === 'ok' ? `<p class="skv191 ok">⑥ ${escapeHTML(vfx.t)}</p>` : ''}
+        ${L.length ? `${L.length > 1 ? `<p class="skd191">有 ${L.length} 個問題，照這個順序處理：快過期的訂單 → 會停住整條線的 → 只會變慢的</p><div class="skt191">${L.map((p, i) => `<button data-sk191="${p.key}" class="${p.sev} ${p.key === RT.sk191.sel ? 'on' : ''}"><em>${i + 1}</em>${tab(p)}</button>`).join('')}</div>` : ''}
+        ${sel ? `<section class="skp191 ${sel.sev}"><h4>${escapeHTML(sel.title)}</h4><ol class="sx191">
+          <li><b>① 看到問題<em class="sg191">定義問題</em></b><p><span class="sl191">現狀</span>${escapeHTML(see191(sel))}</p><p><span class="sl191 e">期望</span>${escapeHTML(exp191(sel))}</p><p><span class="sl191 g">落差</span>${escapeHTML(sel.c.replace(/^⚠ ?/, ''))}</p><small>地圖上照號碼框起來了</small></li>
+          <li><b>② 找出原因<em class="sg191">分析根因</em></b><div class="skc191">${(sel.ch || []).map((c, i) => `${i ? '<u>→</u>' : ''}<div class="skk191"><i>${i + 1}</i>${c.ico && IMGSRC[c.ico] ? img191(c.ico) : ''}<b>${c.nm}</b><small>${escapeHTML(c.s || '')}</small></div>`).join('')}<u>→</u><div class="skk191 cz191"><b>${escapeHTML(sel.c)}</b>${sel.d ? `<small>${escapeHTML(sel.d)}</small>` : ''}</div></div></li>
+          <li><b>③ 提出方法<em class="sg191">發想對策</em></b>${OP.length ? `<div class="so191">${OP.map((o, i) => `<div class="sop191 ${o.star ? 'star' : ''}">${o.star ? '<em>⭐ 建議</em>' : ''}<b>${escapeHTML(o.l)}</b>
+              <p>${o.cost ? `<span class="sc191">💰 ${escapeHTML(o.cost)}</span>` : ''}${o.eff ? `<span>${escapeHTML(o.eff)}</span>` : ''}</p>${o.warn ? `<small>⚠ ${escapeHTML(o.warn)}</small>` : ''}
+              <button class="btn ${o.star ? '' : 'ghost'}" data-sc191="${i}">選這個</button></div>`).join('')}</div>` : `<p>${escapeHTML(sel.fix || '')}</p>`}</li>
+          <li><b>④ 選擇方法<em class="sg191">決策評估</em></b><p>${OP.length > 1 ? `點你要的那個「選這個」；不確定就選 ⭐（${escapeHTML((OP.find(o => o.star) || OP[0]).l)}）` : OP.length ? '只有這個方法：按「選這個」' : '照上面說明做'}</p></li>
+          <li><b>⑤ 實作方法<em class="sg191">執行</em></b><p>${RT.og191 && RT.og191.fix === sel.key ? `進行中：照發亮的地方做（${escapeHTML(RT.og191.opt || '')}）` : '按一下就能做好的，會直接幫你做；要你動手的，小幫手會關掉面板、一步一步帶（上面藍色那條）'}</p></li>
+          <li class="${vfx ? vfx.k : ''}"><b>⑥ 檢討復盤<em class="sg191">確認與改善</em></b><p>${vfx && vfx.k !== 'ok' ? escapeHTML(vfx.t) : '做完會自動再檢查一次，看有沒有達到「期望」：解決了、只解決一部分（原因變了，進下一輪），還是沒解決（換一個方法）'}</p>
+            <p class="sle191">📒 心得：${escapeHTML(les191(sel))}<small>（解決後記進「工廠心得」）</small></p></li></ol></section>` : ''}`
+        : `<p class="skok191">目前整條線都在動 ✓</p><ul class="skl191">${busy191(F).map(t => `<li>${escapeHTML(t)}</li>`).join('')}</ul>`}
+        ${vfx && vfx.k === 'ok' && vfx.les ? `<p class="skv191 ok">📒 記下來了：${escapeHTML(vfx.les)}</p>` : ''}
+        ${(F.les191 || []).length ? `<details class="snb191" ${L.length ? '' : 'open'}><summary>📒 工廠心得（${F.les191.length}）</summary><ul>${F.les191.map(q => `<li>${escapeHTML(q.t)}</li>`).join('')}</ul></details>` : ''}</div>`;
+      paintIcons(el);
+      el.querySelectorAll('[data-sk191]').forEach(b => b.onclick = () => { RT.sk191.sel = b.dataset.sk191; draw(); });
+      el.querySelectorAll('[data-sc191]').forEach(b => b.onclick = () => { const r = choose191(F, RT.sk191.sel, +b.dataset.sc191); if (r === 'stay' && !$('modal').hidden && $('modalTitle').textContent === '哪裡卡住了？'){ draw(); setTimeout(() => { if (!$('modal').hidden && $('modalTitle').textContent === '哪裡卡住了？') draw(); }, 1300); } }); };
+    draw(); clearInterval(RT.siv191); RT.siv191 = setInterval(() => { if ($('modal').hidden || $('modalTitle').textContent !== '哪裡卡住了？'){ clearInterval(RT.siv191); RT.sk191.until = Date.now() + 6000; return; } if (!el.querySelector(':focus')) draw(); }, 1000); }); }
+const stuckN191 = () => { try { return stuck191(fac270c()).filter(p => p.sev === 'red').length; } catch(e){ return 0; } };
+
+// 標題列「🔍 哪裡卡住了？」（紅點＋數字）
+{ const _b191 = fBuildUI270; fBuildUI270 = function(...a){ const r = _b191(...a);
+  try { const u = $('fac270'), ip = u && (u.querySelector('.ft270 [data-f270="jobs"]') || u.querySelector('.ft270 [data-f270="inport"]')); if (ip && !u.querySelector('[data-f270="stuck"]')){ const b = document.createElement('button');
+      b.className = ip.className + ' sb191'; b.dataset.f270 = 'stuck'; b.title = '哪裡卡住了？';
+      b.innerHTML = ip.querySelector('svg') ? `<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span><b class="lg191">哪裡卡住了？</b><b class="sm191">卡住了？</b></span><i class="sn191" hidden></i>` : '🔍 哪裡卡住了？<i class="sn191" hidden></i>';
+      b.onclick = e => { e.stopPropagation(); openStuck191(null); }; ip.before(b); stuckBadge191(); } } catch(e){ console.warn(e); }
+  return r; }; }
+function stuckBadge191(){ const i = document.querySelector('#fac270 .sn191'); if (!i) return; let n = 0, dl = false;
+  if (!RT.fprac270) try { const L = stuck191(fac270c()); n = L.filter(p => p.sev === 'red').length; dl = L.some(p => p.key.startsWith('dl:') && p.sev === 'red'); } catch(e){}
+  i.hidden = !n; i.textContent = (dl ? '⏱' : '') + n; i.classList.toggle('dl191', dl); }
+setInterval(() => { if (RT.fac270) stuckBadge191(); }, 900);
+
+// 點紅色（和停電）的狀態泡泡：記下這一格畫面上泡泡的位置
+{ const _bb191 = bubble; bubble = function(x, y, text, icon, bg, ...a){ try { if (RT.fac270 && RT.bb191 && (bg === '#ffd0c8' || bg === '#ffe3a8' || bg === '#fff1c7' || (bg === '#d8f5de' && /^綠燈/.test(text))) && typeof text === 'string'){ const w = text.length * 9 + 8 + (icon ? 13 : 0), m = ctx.getTransform(), d = dpr || 1;
+      const sx = X => (m.a * X + m.e) / d, sy = Y => (m.d * Y + m.f) / d; RT.bb191.push({ l: sx(x - w / 2), r: sx(x + w / 2), t: sy(y - 15), b: sy(y + 4), cx: sx(x), cy: sy(y), text }); } } catch(e){}
+  return _bb191(x, y, text, icon, bg, ...a); }; }
+{ const _ff191 = facFrame270; facFrame270 = function(...a){ RT.bb191 = []; const r = _ff191(...a); RT.bbL191 = RT.bb191; RT.bb191 = null; return r; }; }
+cv.addEventListener('pointerdown', e => { if (RT.fac270) RT.pd191 = { x: e.clientX, y: e.clientY, t: Date.now() }; }, true);
+function bubbleHit191(){ const p = RT.pd191; if (!p || Date.now() - p.t > 1500 || !RT.bbL191) return null; const R = cv.getBoundingClientRect(), x = p.x - R.left, y = p.y - R.top;
+  return RT.bbL191.find(b => x >= b.l - 4 && x <= b.r + 4 && y >= b.t - 4 && y <= b.b + 4) || null; }
+{ const _ft191 = facTap270; facTap270 = function(x, y){ try { const T = RT.ft270 || {}; if (!RT.fprac270 && (T.tool === 'hand' || !T.tool)){ const hb = bubbleHit191(); if (hb){ RT.pd191 = null;
+        const F = fac270c(), L0 = stuck191(F), R = cv.getBoundingClientRect(); let best = null, bd = 1e9;
+        if (/^綠燈/.test(hb.text) && !stuck191(fac270c()).some(p => p.key.startsWith('pk:'))) return _ft191(x, y);
+        const pre = /^髒/.test(hb.text) ? ['d:'] : hb.text === '出口塞住' ? ['m:'] : hb.text === '停電' ? ['power'] : /^\d+\/\d+$/.test(hb.text) ? ['s:', 'm:'] : /接錯|沒有地方收/.test(hb.text) ? ['b:', 'm:'] : /紅燈/.test(hb.text) ? ['o:'] : /綠燈/.test(hb.text) ? ['pk:'] : [];
+        const L1 = L0.filter(p => pre.some(q => p.key.startsWith(q))), L = L1.length ? L1 : L0;
+        for (const p of L) for (const c of (p.ch || [])){ if (c.x == null) continue; const [sx, sy] = fScr271(c.x, c.y), dd = Math.hypot(sx - R.left - hb.cx, sy - R.top - hb.cy); if (dd < bd){ bd = dd; best = p; } }
+        openStuck191(best ? best.key : null); return; } } } catch(e){ console.warn(e); }
+  return _ft191(x, y); }; }
+
+// 地圖上把選的那一串框起來、標號碼
+FHK270.top.push((F, t) => { if (RT.fprac270) return; const sk = RT.sk191, open = !$('modal').hidden && $('modalTitle').textContent === '哪裡卡住了？', g = RT.og191 && RT.og191.fix;
+  if (!(open || (sk && sk.until > Date.now() && !RT.og191) || g)) return; const key = g || (sk && sk.sel); if (!key) return; const p = stuck191(F).find(q => q.key === key); if (!p) return;
+  const a = .55 + .35 * Math.sin(t * 5); let i = 0;
+  for (const c of (p.ch || [])){ i++; if (c.x == null) continue; const cs = c.o ? fCells270(c.o) : [[c.x, c.y]];
+    for (const [x, y] of cs){ const q = center(x, y); diamondPath(q.cx, q.cy, .98); ctx.strokeStyle = p.sev === 'red' ? `rgba(230,60,50,${a})` : `rgba(240,170,30,${a})`; ctx.lineWidth = 2.2; ctx.stroke(); }
+    const q = center(c.x, c.y); ctx.save(); ctx.beginPath(); ctx.arc(q.cx, q.cy - 20, 6.5, 0, Math.PI * 2); ctx.fillStyle = p.sev === 'red' ? '#e5484d' : '#f0a020'; ctx.fill(); ctx.lineWidth = 1.2; ctx.strokeStyle = '#fff'; ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.font = '800 8px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(i), q.cx, q.cy - 19.6); ctx.restore(); } });
+
+/* ---------- 撿貨站面板：箱子裡的單缺貨時，寫為什麼、下一步 ---------- */
+function pickHint191(F, st, el){ const pp = el.querySelector('.fpp270'); if (!pp || el.querySelector('.pw191')) return; const L = [];
+  for (const o of F.ord.list){ if (o.ps !== st._id || o.st !== 'pick') continue; for (const id of Object.keys(o.items)){ if (fNeed270(o, id) <= 0) continue;
+      const A = how191(F, o, id), cs = A.cur >= 0 ? A.steps[A.cur] : null, rn = A.steps.find(q => q.st === 'run'), t = q => String(q || '').replace(/<br>/g, '，').replace(/<[^>]+>/g, '');
+      L.push(`<div class="pw191 ${cs ? 'no' : 'run'}"><span><b>${escapeHTML(o.cname)}</b> 缺「${escapeHTML(fName270(id))}」${fNeed270(o, id)} 份：${cs ? `卡在「${escapeHTML(cs.t)}」——${escapeHTML(t(cs.txt))}` : `補貨中——${escapeHTML(t(rn ? rn.t + '：' + rn.txt : '等一下'))}，現在不用做事`}</span>
+        <button class="btn ${cs ? '' : 'ghost'}" data-hw191="${o.id}|${id}">${cs ? '🧭 帶我去' : '❓ 看進度'}</button></div>`); } }
+  if (L.length) pp.insertAdjacentHTML('beforebegin', L.join('')); }
+{ const _op191 = openPick270; openPick270 = function(st, ...a){ const r = _op191(st, ...a);
+  try { const F = fac270c(), el = $('modalBody'); pickHint191(F, st, el); if (RT.pmo191) RT.pmo191.disconnect();
+    (RT.pmo191 = new MutationObserver(() => { if ($('modalTitle').textContent.trim() === '撿貨站') pickHint191(F, st, el); else { RT.pmo191.disconnect(); RT.pmo191 = null; } })).observe(el, { childList: true }); } catch(e){ console.warn(e); }
+  return r; }; }
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.pw191 [data-hw191]'); if (!b) return; e.stopPropagation(); e.preventDefault();
+  const [oid, id] = b.dataset.hw191.split('|'), F = fac270c(), o = F.ord.list.find(q => q.id === oid); if (!o) return; const A = how191(F, o, id);
+  if (A.cur >= 0) guideStart191({ oid, id }); else openHow191(oid, id); }, true);
+
+/* ---------- 小幫手：一條進度列＋亮按鈕、箭頭、泡泡（訂單一步一步；或卡住的那一條） ---------- */
+function guideStart191(g){ if (RT.fprac270){ toast('訓練廠裡不能用，回到自己的加工廠再試'); return; }
+  RT.og191 = Object.assign({ last: null, t0: Date.now() }, g); RT.gk191 = null; if (RT.sk191) RT.sk191.until = 0; try { closeModal(); } catch(e){}
+  const sp = guideSpec191(); if (sp && sp.k === 'plant'){ plant191(sp.key); }
+  else if (!RT.fac270 && (!sp || sp.fac !== false)) { enterFac270(); }
+  if (RT.fac270){ RT.ft270 = RT.ft270 || { tool: 'hand', d: 'pu' }; }
+  if (!RT.gLoop191){ RT.gLoop191 = true; requestAnimationFrame(guideUI191); }
+  toast('小幫手開始帶你：照著發亮的地方點', false, 2600); }
+function guideStop191(msg){ RT.og191 = null; RT.gk191 = null; for (const id of ['ob191', 'oco191']) $(id)?.remove(); if (msg) toast(msg, false, 3200); }
+// 現在要做的那一步（訂單：第一個 ✗；卡住：那一條的帶我去）
+function guideNow191(){ const G = RT.og191; if (!G || !S || !S.fac270) return null; const F = fac270c();
+  if (G.fix){ const p = stuck191(F).find(q => q.key === G.fix), now = Date.now();
+    if (!p){ G.gone = G.gone || now; if (now - G.gone < 2500) return { title: G.title, wait: true, sub: '做好了，確認中…', n: 0 };
+      RT.vf191 = { key: G.fix, c: G.c0 || '', title: G.title, opt: G.opt, t: now - 2000, les: G.les }; return { done: true, open: G.fix, msg: `✓ 解決了：「${G.title}」` }; }
+    G.gone = 0; if (G.c0 && p.c !== G.c0){ RT.vf191 = { key: G.fix, c: G.c0, title: G.title, opt: G.opt, t: now - 2000, les: G.les }; return { done: true, open: G.fix, msg: '只解決一部分：原因變了，選新的方法' }; }
+    return { title: G.title || p.title, sub: (G.opt ? G.opt + '：' : '') + p.c.replace(/^⚠ /, ''), spec: Object.assign({}, G.go || p.go || {}), n: 0 }; }
+  const o = F.ord.list.find(q => q.id === G.oid); if (!o) return { done: true, msg: '這張訂單交出去或取消了，小幫手先休息' };
+  const A = how191(F, o, G.id); if (A.done) return { done: true, msg: `「${A.nm}」撿好了 ✓` };
+  if (A.cur < 0){ const w = A.steps.find(s => s.st === 'run'), sub = w ? `${w.t}：${w.txt.replace(/<br>/g, '，').replace(/<[^>]+>/g, '')}` : '等一下';
+    const at = w && (w.m ? [w.m.x, w.m.y] : w.k === 'stage' && w.stage ? [w.stage.x, w.stage.y] : w.k === 'ship' ? (() => { const p = fPicks270(F)[0]; return p ? [p.x, p.y] : null; })() : null);
+    return { title: A.nm, wait: true, sub, n: 0, A, spec: { k: 'watch', cell: at, txt: `現在不用做事：${sub}${w && w.k === 'make' ? '。做好會自己送去上架' : ''}` } }; }
+  const s = A.steps[A.cur]; return { title: A.nm, sub: s.t, n: A.cur + 1, A, s, spec: spec191(F, A, s) }; }
+function spec191(F, A, s){ const P = A.P || {};
+  if (s.k === 'raw'){ const L = s.lack || {}; if (L.isl) return { k: 'train', fac: false }; if (L.crop) return { k: 'plant', key: L.k, fac: false }; const bm = (CFG.items[L.k] || {}).category === 'buildMat'; return { k: 'text', txt: bm ? `${fName270(L.k)}不夠：伐木、採礦機器人採的建材會進主島建材小屋` : `${fName270(L.k || A.id)}不夠：去收成或養，放進主島的農產倉庫`, fac: false }; }
+  if (s.k === 'mach') return { k: 'mach', mid: s.mid };
+  if (s.k === 'job') return s.full ? (s.spare ? { k: 'jobcancel', m: s.m, jid: s.spare.id, txt: `取消「${fName270(fJobOut273(s.m, s.spare))}」（訂單用不到）` } : { k: 'cell', x: s.m.x, y: s.m.y, txt: '點這台，取消一張比較不急的生產單', panel: (FMC270[s.m.id] || {}).name }) : { k: 'job', m: s.m, fid: P.fid || null, rec: P.rec || 0, n: Math.max(1, s.n || 1) };
+  if (s.k === 'make'){ const m = s.m; if (!m) return { k: 'text', txt: s.txt.replace(/<[^>]+>/g, '') }; if (m.st === 'power') return { k: 'power' }; if (m.st === 'jam') return { k: 'stuck', key: 'm:' + m._id };
+    if (!reach191(F, m)) return { k: 'feed', m }; return { k: 'text', txt: s.txt.replace(/<[^>]+>/g, '') }; }
+  if (s.k === 'stage'){ if (s.sub === 'stage') return { k: 'tool', tool: 'stage', txt: '點地上空的地方放上架站（四周留一格空地給貨架停）' }; if (s.sub === 'zone') return { k: 'zone' }; if (s.sub === 'pod') return { k: 'pod' };
+    if (s.sub === 'slot') return { k: 'slot', ids: [A.id] }; if (s.sub === 'full') return { k: 'podopen', id: A.id };
+    if (s.sub === 'put' && s.stage) return { k: 'cell', x: s.stage.x, y: s.stage.y, txt: '點上架站，點藍燈的格子放' }; }
+  if (s.k === 'ship'){ if (s.sub === 'pick') return { k: 'tool', tool: 'pick', txt: '點地上空的地方放撿貨站' }; if (s.sub === 'pack') return { k: 'tool', tool: 'pack', txt: '點撿貨站到出口那條帶子中間放打包機' }; if (s.sub === 'exit') return { k: 'belt', x: FEXX270, y: 0, d: 'mv' }; }
+  return { k: 'text', txt: s.txt.replace(/<[^>]+>/g, '') }; }
+const guideSpec191 = () => { try { const N = guideNow191(); return N && N.spec ? N.spec : null; } catch(e){ return null; } };
+// 這一步要亮哪裡、泡泡寫什麼
+function target191(F, sp){ const T = RT.ft270 || {}, mo = !$('modal').hidden, mt = mo ? $('modalTitle').textContent.trim() : '', hand = () => fToolSel275('hand');
+  const needTool = (tool, txt, mid) => { if (T.tool === tool && (tool !== 'mach' || T.mid === mid)) return { txt }; const [sel, t2] = fToolSel275(tool); return { sel, txt: t2 }; };
+  if (sp.fac !== false && !RT.fac270) return { txt: '回到加工廠繼續', bar: 'enter' };
+  switch (sp.k){
+    case 'watch': { if (mo) return { txt: sp.txt }; return sp.cell ? { cell: sp.cell, txt: sp.txt } : { txt: sp.txt }; }
+    case 'plant': { const crop = cropOf191(sp.key); if (RT.fac270) return { txt: '離開加工廠，回農場種', sel: '#fac270 [data-f270="leave"]' };
+      return { txt: S.sel.tool === 'seed' && S.sel.seed === crop ? `點空田種下${fName270(crop)}，收成後放進農產倉庫` : `選「播種」→「${fName270(crop)}」`, bar: 'plant' }; }
+    case 'train': return { txt: '用運輸列車把原料運回主島（建材小屋的「島間運輸」）', bar: 'train' };
+    case 'power': return { txt: '停電：回農場打開市電，或讓電池充電', bar: 'leave' };
+    case 'mach': { const D = FMC270[sp.mid] || {}; if (mo && mt === '加工機') return { sel: `#modal [data-pk270="${sp.mid}"]`, txt: `選「${D.name}」` }; if (mo) return { sel: '#modalClose', txt: '先關掉面板' };
+      if (T.tool === 'mach' && T.mid === sp.mid) return { txt: `點地上空的地方放${D.name}（「方向」決定出口朝哪邊）` }; const [sel, t2] = fToolSel275('mach'); return { sel, txt: t2 }; }
+    case 'jobcancel': { const m = sp.m; if (mo && RT.mo273 && RT.mo273.o === m){ const q = `#modal [data-jx273="${sp.jid}"]`; return document.querySelector(q) ? { sel: q, txt: sp.txt } : { txt: '取消好了' }; }
+      if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; if (T.tool && T.tool !== 'hand') return hand2(); return { cell: [m.x, m.y], txt: '點這台，取消訂單用不到的生產單' }; }
+    case 'job': { const m = sp.m; if (!m) return { txt: '先放加工機' }; const gb = document.querySelector('#modal [data-jb273="go"]');
+      if (mo && RT.mo273 && RT.mo273.o === m && gb && gb.disabled) return { txt: (m.jobs || []).length >= FJQ273 ? `生產單排滿 ${FJQ273} 張了：先取消一張用不到的` : '原料不夠，排不了' };
+      if (mo && RT.mo273 && RT.mo273.o === m && gb) return { sel: '#modal [data-jb273="go"]', txt: '數量填好了：按這顆開始生產' };
+      if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; if (T.tool && T.tool !== 'hand') return hand2(); return { cell: [m.x, m.y], txt: '點這台，排生產單' }; }
+    case 'feed': { const m = sp.m; if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; const r = needTool('belt', `從左後牆的進料口（綠燈）拉傳送帶，一路接到${objNm191(m)}`); if (!r.sel){ r.cell = [0, FIPY270]; r.hi = [[m.x, m.y]]; } return r; }
+    case 'stuck': { if (mo && mt === '哪裡卡住了？') return { sel: '#modal [data-skg191="go"]', txt: '看原因，按「帶我去」' }; if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; return { sel: '#fac270 [data-f270="stuck"]', txt: '點「哪裡卡住了？」看原因' }; }
+    case 'tool': { if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; return needTool(sp.tool, sp.txt); }
+    case 'zone': { if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; return needTool('zone', '點地上空的地方拉一塊貨架區（至少 3×3）'); }
+    case 'pod': { if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; const r = needTool('pod', '點貨架區的白框放貨架'); return r; }
+    case 'bot': { if (mo && mt === '搬運機器人') return { sel: '#modal [data-bb270="0"]', txt: '買一台初級（或從倉庫放出來）' }; if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; const [sel, t2] = fToolSel275('bot'); return { sel, txt: t2 }; }
+    case 'slot': { const ids = sp.ids || [], id = ids.find(q => !fSlotsOf270(F, q)) || ids[0];
+      if (mo && mt === '這一格放什麼') return { sel: `#modal [data-pi270="${id}"]`, txt: `選「${fName270(id)}」` };
+      if (mo && mt === '加工廠貨架'){ const e = document.querySelector('#modal .fps270.empty'); return { sel: e ? '#modal .fps270.empty' : '#modal .fps270', txt: e ? '點一格沒指定的空格' : '格子都指定了：點一格不用的改掉，或升級貨架' }; }
+      if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; if (T.tool && T.tool !== 'hand') return hand2();
+      const ps = Object.values(F.pods).map(p => ({ p, f: p.sl.filter(s => !s.id).length })).sort((a, b) => b.f - a.f); if (!ps.length) return { txt: '先放一座貨架' };
+      const [x, y] = fPodPos270(F, ps[0].p); return { cell: [x, y], txt: `點這座貨架，幫「${fName270(id)}」指定格子` }; }
+    case 'podopen': { if (mo) return mt === '加工廠貨架' ? (document.querySelector('#modal .fps270.empty') ? { sel: '#modal .fps270.empty', txt: `點空格，指定給「${fName270(sp.id)}」` } : document.querySelector('#modal [data-pa270="up"]') ? { sel: '#modal [data-pa270="up"]', txt: '格子都指定了：升級貨架，多幾格空格' } : { txt: '格子都指定了：改指定一格用不到的，或再放一座貨架' }) : mt === '這一格放什麼' ? { sel: `#modal [data-pi270="${sp.id}"]`, txt: `選「${fName270(sp.id)}」` } : { sel: '#modalClose', txt: '先關掉面板' }; if (T.tool && T.tool !== 'hand') return hand2();
+      const p = Object.values(F.pods).find(q => q.sl.some(s => s.id === sp.id)) || Object.values(F.pods)[0]; if (!p) return { txt: '先放一座貨架' }; const [x, y] = fPodPos270(F, p); return { cell: [x, y], txt: '點這座貨架：多指定幾格、或升級' }; }
+    case 'belt': { if (mo) return { sel: '#modalClose', txt: '先關掉面板' }; const r = needTool('belt', `在發亮的格子鋪帶子（方向往 ${FARW270[sp.d] || ''}）`); if (!r.sel) r.cell = [sp.x, sp.y]; if (!r.sel && T.d !== sp.d){ T.d = sp.d; try { fUI270(); } catch(e){} } return r; }
+    case 'cell': { if (mo){ const want = sp.panel || panelOf191(F, sp.x, sp.y); if (want && mt === want){ for (const [q, t] of (sp.btns || [])) if (document.querySelector(q)) return { sel: q, txt: t }; return sp.btn && document.querySelector(sp.btn) ? { sel: sp.btn, txt: sp.btnTxt || sp.txt } : { txt: sp.inTxt || sp.txt || '照面板上的說明做' }; }
+        return { sel: '#modalClose', txt: '先關掉面板' }; }
+      if (T.tool && T.tool !== 'hand') return hand2(); return { cell: [sp.x, sp.y], txt: sp.txt || '點這裡' }; }
+    default: return { txt: sp.txt || '照著說明做' }; }
+  function hand2(){ const [sel] = hand(); return { sel, txt: '先選「查看」' }; } }
+// 點這一格會打開哪個面板（帶路時，打開的是對的面板就不要叫人關掉）
+function panelOf191(F, x, y){ const o = fAt270(F, x, y); if (o) return o.t === 'mach' ? ((FMC270[o.id] || {}).name || '') : ({ stage: '上架站', pick: '撿貨站', pack: '打包機', split: '分流器' })[o.t] || '';
+  const p = fPodHome270(F, x, y) || Object.values(F.pods).find(q => { const [a, b] = fPodPos270(F, q); return a === x && b === y; }); return p ? '加工廠貨架' : ''; }
+function guideUI191(){ if (!RT.og191){ RT.gLoop191 = false; for (const id of ['ob191', 'oco191']) $(id)?.remove(); return; } requestAnimationFrame(guideUI191);
+  let N; try { N = guideNow191(); } catch(e){ console.warn(e); return; } if (!N) return;
+  if (N.done){ guideStop191(N.msg); try { sfx('harvest'); } catch(e){} if (N.open) setTimeout(() => inFac191(() => openStuck191(N.open)), 400); return; }
+  const G = RT.og191, k = (N.s ? N.s.k : N.wait ? 'wait' : 'fix') + ':' + (N.spec ? N.spec.k : '');
+  if (G.last !== k){ if (!G.fix && G.lastN && N.n > G.lastN && G.lastT) toast(`✓ ${G.lastT} 做好了`, false, 2000); G.last = k; if (N.n){ G.lastN = N.n; G.lastT = N.s ? N.s.t : ''; } }
+  const F = fac270c(), tg = N.spec ? target191(F, N.spec) : { txt: N.sub };
+  // 進度列
+  let bn = $('ob191'); if (!bn){ bn = document.createElement('div'); bn.id = 'ob191'; document.body.appendChild(bn);
+    bn.addEventListener('click', e => { const b = e.target.closest('[data-ob191]'); if (!b) return; e.stopPropagation(); const a = b.dataset.ob191, G2 = RT.og191; if (!G2) return;
+      if (a === 'x') return guideStop191('小幫手先休息，訂單看板「❓ 怎麼完成？」隨時可以再找我');
+      if (a.startsWith('dlgo:')){ const oid = a.slice(5); guideStop191(); return inFac191(() => openStuck191('dl:' + oid)); }
+      if (a.startsWith('dlx:')){ (RT.dlx191 = RT.dlx191 || new Set()).add(a.slice(4)); bn.dataset.h = ''; return; }
+      if (a === 'panel') return G2.fix ? inFac191(() => openStuck191(G2.fix)) : openHow191(G2.oid, G2.id);
+      if (a === 'enter'){ if (!RT.fac270) enterFac270(); return; }
+      if (a === 'leave'){ if (RT.fac270) exitFac270(); return; }
+      if (a === 'train') return openTrList270p();
+      if (a === 'plant'){ const sp = guideSpec191(); if (sp && sp.key) plant191(sp.key); } }); }
+  const lay = $('flb275'); bn.classList.toggle('lo191', !!lay);
+  const bar = tg.bar === 'enter' ? '<button class="ob191b" data-ob191="enter">▶ 進加工廠</button>' : tg.bar === 'train' ? '<button class="ob191b" data-ob191="train">🚂 運輸列車</button>' : tg.bar === 'plant' && S.sel.tool !== 'seed' ? '<button class="ob191b" data-ob191="plant">🌱 幫我選好</button>' : tg.bar === 'leave' && RT.fac270 ? '<button class="ob191b" data-ob191="leave">回農場</button>' : '';
+  // 倒數：帶訂單時是那張單；其他時候是最急、還缺東西的單
+  const now2 = Date.now(); if (!RT.dlc191 || now2 - RT.dlc191.t > 1000) RT.dlc191 = { t: now2, L: stuck191(F).filter(p => p.key.startsWith('dl:')) };
+  RT.dlx191 = RT.dlx191 || new Set(); const og = G.oid && F.ord.list.find(q => q.id === G.oid), dlo = RT.dlc191.L.map(p => F.ord.list.find(q => 'dl:' + q.id === p.key)).filter(Boolean);
+  const tmO = og || dlo[0], tmL = tmO ? (tmO.dl - now2) / 1000 : 0, tm = tmO && tmO.st !== 'load' && tmO.st !== 'out' ? `<span class="tm191 ${tmL < 180 ? 'hot' : ''}">⏱ ${og ? '' : escapeHTML(tmO.cname) + ' '}${clk191(tmL)}</span>` : '';
+  const al = dlo.find(q => q !== og && q.st === 'pick' && !RT.dlx191.has(q.id)), alH = al ? `<span class="al191">⏱ ${escapeHTML(al.cname)}只剩 ${clk191((al.dl - now2) / 1000)}</span><button class="ob191b" data-ob191="dlgo:${al.id}">先處理</button><button class="ob191c" data-ob191="dlx:${al.id}">繼續</button>` : '';
+  const h = alH ? `<b class="ot191">🧭 小幫手</b>${alH}<button data-ob191="x" title="結束">✕</button>` : `<b class="ot191">🧭 ${G.fix ? '小幫手' : '訂單小幫手'}</b>${tm}<span class="og191">${escapeHTML(N.title)}</span>${N.n ? `<span class="on191">第 ${N.n} 步</span>` : ''}<span class="oc191">${escapeHTML(N.wait ? '⏳ ' + N.sub : N.sub)}</span>${bar}<button data-ob191="panel" title="打開說明">❓</button><button data-ob191="x" title="結束">✕</button>`;
+  if (bn.dataset.h !== h){ bn.dataset.h = h; bn.innerHTML = h; }
+  // 亮按鈕、箭頭、泡泡
+  let co = $('oco191'); if (!co){ co = document.createElement('div'); co.id = 'oco191'; co.innerHTML = '<div class="cr271"></div><div class="ca271">▼</div><div class="cb271"></div>'; document.body.appendChild(co); }
+  const ring = co.querySelector('.cr271'), arw = co.querySelector('.ca271'), bub = co.querySelector('.cb271'), hide = () => { ring.hidden = arw.hidden = bub.hidden = true; };
+  RT.gt191 = tg;
+  if ((typeof POP53 !== 'undefined' && POP53 && !POP53.hidden) || document.getElementById('ask271') || [...document.querySelectorAll('.ask47')].some(q => q.offsetParent !== null) || $('fcd275') || isLay275()){ hide(); return; }
+  let box = null, pt = null; if (tg.sel){ const el = document.querySelector(tg.sel); if (el && el.offsetParent !== null){ const r = el.getBoundingClientRect(); if (r.width) box = r; } }
+  if (!box && tg.cell && RT.fac270) pt = fScr271(tg.cell[0], tg.cell[1]);
+  ring.hidden = !box; arw.hidden = !pt; bub.hidden = !tg.txt;
+  if (box) Object.assign(ring.style, { left: box.left - 6 + 'px', top: box.top - 6 + 'px', width: box.width + 12 + 'px', height: box.height + 12 + 'px' });
+  if (pt){ arw.style.left = pt[0] - 12 + 'px'; arw.style.top = pt[1] - 34 - 6 * Math.abs(Math.sin(performance.now() / 220)) + 'px'; }
+  if (tg.txt){ if (bub.dataset.k !== tg.txt){ bub.dataset.k = tg.txt; bub.innerHTML = `<span>${escapeHTML(tg.txt)}</span>`; }
+    const bw = bub.offsetWidth, bh = bub.offsetHeight;
+    if (box || pt){ bub.classList.remove('tp273'); const ax = box ? box.left + box.width / 2 : pt[0], ay = box ? box.top : pt[1] - 40; let top = ay - 10 - bh, dn = false; if (top < 110){ top = (box ? box.bottom : pt[1] + 6) + 10; dn = true; }
+      bub.style.left = Math.max(8, Math.min(innerWidth - bw - 8, ax - bw / 2)) + 'px'; bub.style.top = top + 'px'; bub.classList.toggle('dn', dn); bub.style.setProperty('--ax', Math.max(14, Math.min(bw - 14, ax - parseFloat(bub.style.left))) + 'px'); }
+    else { bub.classList.add('tp273'); const r = bn.getBoundingClientRect(); bub.style.top = r.bottom + 8 + 'px'; bub.style.left = Math.max(8, (innerWidth - bw) / 2) + 'px'; } } }
+// 地上：要點的那一格發亮
+FHK270.top.push((F, t) => { const tg = RT.og191 && RT.gt191; if (!tg || RT.fprac270) return; const a = .3 + .22 * Math.sin(t * 5);
+  for (const [x, y] of [...(tg.cell ? [tg.cell] : []), ...(tg.hi || [])]){ const c = center(x, y); diamondPath(c.cx, c.cy, .94); ctx.fillStyle = `rgba(255,205,60,${a})`; ctx.fill(); ctx.strokeStyle = 'rgba(255,170,20,.9)'; ctx.lineWidth = 1.4; ctx.stroke(); } });
+{ const _ex191 = exitFac270; exitFac270 = function(...a){ const r = _ex191(...a); $('oco191') && ($('oco191').querySelectorAll('.cr271,.ca271').forEach(q => q.hidden = true)); return r; }; }
+
+/* ---------- 樣式 ---------- */
+{ const st = document.createElement('style'); st.textContent = `
+#modal .sheet.hw191s,#modal .sheet.sk191s{width:min(760px,100%)}
+#modal .sheet.hw191s header,#modal .sheet.sk191s header{background:none!important}
+.hw191 .htp191{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.hw191 .hbk191{padding:6px 12px;border-radius:12px}
+.hw191 .ht191{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.hw191 .ht191 button{display:inline-flex;align-items:center;gap:6px;border:1px solid #c9d6e4;background:#fff;border-radius:999px;padding:4px 12px 4px 6px;font-weight:700;cursor:pointer;color:#1d3550}
+.hw191 .ht191 button.on{background:#1e5f8f;border-color:#1e5f8f;color:#fff}.hw191 .ht191 button i{font-style:normal;font-weight:900}.hw191 .ht191 button.bad i{color:#d0481e}.hw191 .ht191 button.on.bad i{color:#ffd0a8}.hw191 .ht191 button.ok i{color:#2e9a4f}
+.hw191 .ht191 .fi270,.hw191 .ht191 canvas{width:24px;height:24px}
+.hw191 .hh191{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.6);border:1px solid rgba(120,150,190,.28)}
+.hw191 .hh191 .fi270,.hw191 .hh191 canvas{width:48px;height:48px}.hw191 .hh191>div{flex:1;display:flex;flex-direction:column}.hw191 .hh191 b{font-size:20px}.hw191 .hh191 small{color:#5a6b80}
+.hw191 .hq191{padding:6px 14px;border-radius:999px;background:#fde7e6;color:#a8281e;font-weight:700;white-space:nowrap}.hw191 .hq191 b{font-size:20px}.hw191 .hq191.ok{background:#e3f6e8;color:#1f7a3a}
+.hw191 .hf191{display:flex;align-items:stretch;gap:2px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:thin}
+.hw191 .hf191 u{text-decoration:none;align-self:center;color:#8aa0b8;font-weight:900;padding:0 1px}
+.hw191 .hc191{flex:1 0 74px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:12px;border:2px solid #d5e0ec;background:#fff;cursor:pointer;color:#1d3550;position:relative;min-width:74px}
+.hw191 .hc191 img,.hw191 .hc191 em{width:30px;height:30px;object-fit:contain;font-style:normal;font-size:22px;line-height:30px;text-align:center}
+.hw191 .hc191 span{font-size:12px;font-weight:700;white-space:nowrap}.hw191 .hc191 i{position:absolute;top:-8px;right:-6px;width:20px;height:20px;border-radius:50%;font:900 12px/20px sans-serif;font-style:normal;text-align:center;background:#b9c4d0;color:#fff}
+.hw191 .hc191.ok i{background:#33a457}.hw191 .hc191.no i{background:#d9453b}.hw191 .hc191.run i{background:#3b8ee8}.hw191 .hc191.ok{border-color:#a8dcb7}.hw191 .hc191.run{border-color:#a9cdf3}.hw191 .hc191.off{opacity:.6}
+.hw191 .hc191.cur{border-color:#f39c12;background:#fff4e0;box-shadow:0 0 0 3px rgba(243,156,18,.25)}
+.hw191 .hok191{margin:8px 2px;padding:8px 12px;border-radius:12px;background:#e3f6e8;color:#1f7a3a;font-weight:700}
+.hw191 .hs191{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.hw191 .hr191{display:flex;gap:10px;padding:10px 12px;border-radius:14px;border:1px solid rgba(120,150,190,.25);background:rgba(255,255,255,.5)}
+.hw191 .hr191 .hm191{flex:none;width:26px;height:26px;border-radius:50%;font:900 14px/26px sans-serif;font-style:normal;text-align:center;color:#fff;background:#b9c4d0}
+.hw191 .hr191.ok .hm191{background:#33a457}.hw191 .hr191.no .hm191{background:#d9453b}.hw191 .hr191.run .hm191{background:#3b8ee8}.hw191 .hr191.off{opacity:.65}
+.hw191 .hr191>div{flex:1;min-width:0}.hw191 .hr191 b{font-size:15px}.hw191 .hr191 p{margin:4px 0;line-height:1.55}.hw191 .hr191 small{color:#6a7b90;line-height:1.5;display:block}
+.hw191 .hr191.cur{border:2px solid #f39c12;background:#fff4e0}
+.hw191 .hn191{display:inline-block;margin-left:8px;padding:1px 10px;border-radius:999px;background:#f39c12;color:#fff;font-style:normal;font-size:12px;vertical-align:2px}
+.hw191 .hb191{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.hw191 .hb191 .btn{padding:7px 14px;border-radius:12px}
+.hw191 .hb191 .btn:not(.ghost),.hw191 .hg191 .btn{background:#1e5f8f;border-color:#1e5f8f;color:#fff}
+.hw191 .hg191{display:flex;justify-content:flex-end;margin-top:12px}.hw191 .hg191 .btn{padding:9px 20px;border-radius:14px;font-size:16px}
+#modalBody .oc2722 .ob2722 .hwb191{margin-right:auto;min-width:0}
+#modalBody .foi270>span.lk191{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}#modalBody .foi270>span.lk191::after{content:' ❓';font-size:12px}
+.sk191 .skd191{margin:2px 2px 10px;line-height:1.6}
+.sk191 .skt191{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.sk191 .skt191 button{border:1px solid #c9d6e4;background:#fff;border-radius:999px;padding:5px 12px;font-weight:700;cursor:pointer;color:#1d3550}.sk191 .skt191 button.on{background:#1e5f8f;border-color:#1e5f8f;color:#fff}
+.sk191 .skp191{border-radius:16px;border:2px solid #f2b9b4;background:#fff7f6;padding:12px 14px}.sk191 .skp191.yellow{border-color:#f5d48a;background:#fffbef}
+.sk191 .skp191 h4{margin:0 0 10px;font-size:17px}
+.sk191 .skc191{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.sk191 .skc191 u{text-decoration:none;color:#c0281e;font-weight:900}
+.sk191 .skk191{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:82px;padding:8px 10px;border-radius:12px;background:#fff;border:1px solid #d5e0ec;text-align:center}
+.sk191 .skk191 i{position:absolute;top:-8px;left:-6px;width:20px;height:20px;border-radius:50%;background:#e5484d;color:#fff;font:900 11px/20px sans-serif;font-style:normal}
+.sk191 .skp191.yellow .skk191 i{background:#f0a020}.sk191 .skk191 img{width:30px;height:30px;object-fit:contain}.sk191 .skk191 b{font-size:13px}.sk191 .skk191 small{font-size:12px;color:#6a7b90}
+.sk191 .skk191.cz191{background:#e5484d;border-color:#e5484d;color:#fff;max-width:260px}.sk191 .skk191.cz191 small{color:#ffe1de}.sk191 .skp191.yellow .skk191.cz191{background:#f0a020;border-color:#f0a020}
+.sk191 .skf191{margin:12px 2px 6px;line-height:1.6}
+.sk191 .skb191{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.sk191 .skb191 .btn{padding:8px 16px;border-radius:12px}.sk191 .skb191 .btn:not(.ghost){background:#1e5f8f;border-color:#1e5f8f;color:#fff}
+.sk191 .skok191{font-size:20px;font-weight:800;color:#1f7a3a;margin:6px 2px}.sk191 .skl191{margin:6px 0 0 20px;line-height:1.8}
+#modalBody .pw191{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding:8px 12px;border-radius:12px;border:1px solid #f2b9b4;background:#fff4f2;line-height:1.5}
+#modalBody .pw191.run{border-color:#a9cdf3;background:#eef6ff}#modalBody .pw191>span{flex:1;min-width:0}#modalBody .pw191 .btn{flex:none;padding:6px 12px;border-radius:12px}
+#modalBody .pw191.no .btn{background:#1e5f8f;border-color:#1e5f8f;color:#fff}
+body.night #modalBody .pw191{background:rgba(220,90,80,.12);border-color:rgba(230,120,110,.4)}body.night #modalBody .pw191.run{background:rgba(80,150,230,.12);border-color:rgba(120,170,230,.4)}
+.sk191 .skt191 button em{font-style:normal;display:inline-block;min-width:18px;height:18px;margin-right:4px;border-radius:50%;background:rgba(0,0,0,.08);font-size:11px;line-height:18px;text-align:center}
+.sk191 .skv191{margin:0 0 10px;padding:8px 12px;border-radius:12px;font-weight:700}.sk191 .skv191.ok{background:#e3f6e8;color:#1f7a3a}
+.sk191 .sx191{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.sk191 .sx191>li{padding:8px 10px 8px 12px;border-left:4px solid #c9d6e4;background:rgba(255,255,255,.55);border-radius:0 12px 12px 0}
+.sk191 .sx191>li>b{display:block;margin-bottom:4px;color:#1e5f8f}
+.sk191 .sl191{display:inline-block;min-width:36px;margin-right:8px;padding:0 6px;border-radius:6px;background:#dbe6f2;color:#1e5f8f;font-size:12px;font-weight:800;text-align:center}.sk191 .sl191.e{background:#e3f6e8;color:#1f7a3a}.sk191 .sl191.g{background:#fde7e6;color:#a8281e}
+.sk191 .sle191{margin-top:6px!important;padding:6px 10px;border-radius:10px;background:#fff7e0;color:#6a4a00}.sk191 .sle191 small{margin-left:6px;color:#9a8050}
+.sk191 .snb191{margin-top:12px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid #d5e0ec}.sk191 .snb191 summary{cursor:pointer;font-weight:800}.sk191 .snb191 ul{margin:6px 0 0 18px;line-height:1.8}
+body.night .sk191 .sle191{background:rgba(240,180,40,.12);color:#f3d58a}body.night .sk191 .snb191{background:rgba(255,255,255,.05);border-color:rgba(160,190,230,.3)}.sk191 .sx191 .sg191{font-style:normal;font-weight:600;font-size:12px;color:#7a8aa0;margin-left:8px}.sk191 .sx191>li>p{margin:2px 0;line-height:1.55}.sk191 .sx191>li>small{color:#6a7b90}
+.sk191 .sx191>li.ok{border-color:#33a457;background:#e3f6e8}.sk191 .sx191>li.half{border-color:#f39c12;background:#fff4e0}.sk191 .sx191>li.no{border-color:#d9453b;background:#fde7e6}.sk191 .sx191>li.wait{border-color:#3b8ee8;background:#eef6ff}
+.sk191 .so191{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.sk191 .sop191{position:relative;display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:12px;border:1px solid #d5e0ec;background:#fff}
+.sk191 .sop191.star{border:2px solid #f0a020;background:#fffaf0}.sk191 .sop191>em{position:absolute;top:-10px;right:10px;font-style:normal;font-size:12px;font-weight:800;background:#f0a020;color:#fff;border-radius:999px;padding:1px 8px}
+.sk191 .sop191 p{margin:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;line-height:1.5}.sk191 .sop191 .sc191{font-weight:700;color:#8a5a00}.sk191 .sop191 small{color:#b0402a;line-height:1.4}
+.sk191 .sop191 .btn{align-self:flex-end;margin-top:4px;padding:6px 14px;border-radius:12px}.sk191 .sop191.star .btn{background:#1e5f8f;border-color:#1e5f8f;color:#fff}
+#fac270 .sb191 .sn191.dl191{background:#c0281e;animation:cr271 1s ease-in-out infinite}
+#ob191 .tm191{flex:none;font-weight:800;background:rgba(255,255,255,.18);border-radius:999px;padding:1px 8px}#ob191 .tm191.hot{background:#e5484d;animation:hot191 1s steps(2) infinite}
+@keyframes hot191{50%{opacity:.55}}
+#ob191 .al191{font-weight:800;color:#ffd7d4}#ob191 .ob191c{border-radius:999px;width:auto;padding:0 12px}
+body.night .sk191 .sx191>li,body.night .sk191 .sop191{background:rgba(255,255,255,.06);border-color:rgba(160,190,230,.3)}body.night .sk191 .sop191.star{background:rgba(240,160,32,.12);border-color:#f0a020}
+body.night .sk191 .sx191>li>b{color:#9cc8f0}
+#fac270 .sb191{position:relative}#fac270 .sb191 .sn191{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#e5484d;color:#fff;font:800 11px/18px sans-serif;font-style:normal;text-align:center;box-shadow:0 0 0 2px #fff}
+body.fprac270 #fac270 [data-f270="stuck"]{display:none!important}
+#fac270 .sb191 .sm191,body.m #fac270 .sb191 .lg191{display:none}body.m #fac270 .sb191 .sm191{display:inline}#fac270 .sb191 span b{font-weight:inherit}
+#ob191{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 62px);transform:translateX(-50%);z-index:47;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 20px);background:#1e5f8f;color:#fff;border-radius:999px;box-shadow:0 6px 18px rgba(20,40,70,.35);padding:5px 6px 5px 14px;font-size:14px;white-space:nowrap}
+#ob191.lo191{top:calc(env(safe-area-inset-top,0px) + 104px)}
+#ob191 .ot191{flex:none}#ob191 .og191{overflow:hidden;text-overflow:ellipsis;max-width:22vw;opacity:.9}#ob191 .on191{flex:none;background:#fff;color:#1e5f8f;border-radius:999px;padding:1px 8px;font-weight:800;font-size:12px}
+#ob191 .oc191{font-weight:700;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#ob191 button{flex:none;border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:50%;width:28px;height:28px;font-weight:800;cursor:pointer}
+#ob191 .ob191b{border-radius:999px;width:auto;padding:0 12px;background:#ffb52e;color:#3a2a10}
+#oco191{position:fixed;inset:0;pointer-events:none;z-index:9000}
+#oco191 .cr271{position:fixed;border:3px solid #ffb52e;border-radius:16px;box-shadow:0 0 0 4px rgba(255,181,46,.35),0 0 18px rgba(255,181,46,.8);animation:cr271 1s ease-in-out infinite}
+#oco191 .ca271{position:fixed;width:24px;text-align:center;font-size:22px;color:#ffb52e;text-shadow:0 0 4px #7a4a00,0 2px 0 #7a4a00}
+#oco191 .cb271{position:fixed;display:flex;align-items:center;gap:8px;max-width:min(320px,calc(100vw - 16px));background:#fffaf0;color:#3a2a10;border:2px solid #ffb52e;border-radius:12px;padding:7px 11px;font-size:14px;font-weight:700;line-height:1.45;box-shadow:0 6px 16px rgba(0,0,0,.28);white-space:normal}
+#oco191 .cb271::after{content:'';position:absolute;left:calc(var(--ax,50%) - 7px);bottom:-9px;border:7px solid transparent;border-top-color:#ffb52e;border-bottom:0}
+#oco191 .cb271.dn::after{bottom:auto;top:-9px;border:7px solid transparent;border-bottom-color:#ffb52e;border-top:0}
+#oco191 .cb271.tp273{max-width:min(460px,calc(100vw - 16px));border-radius:999px;padding:6px 14px}#oco191 .cb271.tp273::after{display:none}
+#oco191 [hidden]{display:none!important}
+body.m #ob191{top:calc(env(safe-area-inset-top,0px) + 80px);font-size:13px;gap:6px}body.m #ob191.lo191{top:calc(env(safe-area-inset-top,0px) + 118px)}body.m #ob191 .og191{display:none}
+body.m .hw191 .hh191 b{font-size:17px}body.m .hw191 .hh191 .fi270,body.m .hw191 .hh191 canvas{width:38px;height:38px}body.m .hw191 .hq191{font-size:13px}body.m .hw191 .hq191 b{font-size:16px}
+body.m .hw191 .hc191{flex-basis:62px;min-width:62px}body.m .hw191 .hc191 span{font-size:11px}
+body.m .sk191 .skk191{min-width:68px;padding:6px 8px}
+body.night .hw191 .ht191 button,body.night .sk191 .skt191 button{background:rgba(255,255,255,.08);border-color:rgba(160,190,230,.3);color:#e8f0fc}
+body.night .hw191 .ht191 button.on,body.night .sk191 .skt191 button.on{background:#2f7fc0;border-color:#2f7fc0}
+body.night .hw191 .hh191,body.night .hw191 .hr191{background:rgba(255,255,255,.05);border-color:rgba(160,190,230,.25)}body.night .hw191 .hh191 small,body.night .hw191 .hr191 small,body.night .sk191 .skk191 small{color:#a9bad0}
+body.night .hw191 .hc191,body.night .sk191 .skk191{background:rgba(255,255,255,.07);border-color:rgba(160,190,230,.3);color:#e8f0fc}
+body.night .hw191 .hc191.cur,body.night .hw191 .hr191.cur{background:rgba(243,156,18,.16)}
+body.night .hw191 .hq191{background:rgba(220,90,80,.2);color:#ffb0a8}body.night .hw191 .hq191.ok,body.night .hw191 .hok191{background:rgba(80,200,120,.16);color:#9fe6b4}
+body.night .sk191 .skp191{background:rgba(220,90,80,.1);border-color:rgba(230,120,110,.45)}body.night .sk191 .skp191.yellow{background:rgba(240,170,30,.1);border-color:rgba(240,190,90,.45)}
+body.night .sk191 .skok191{color:#9fe6b4}
+`; document.head.appendChild(st); }
+
+window.__farm2723b = { how: (oid, id) => { const F = fac270c(), o = F.ord.list.find(q => q.id === oid); return o ? how191(F, o, id || pickItem191(F, o)) : null; }, openHow: (oid, id) => openHow191(oid, id),
+  stuck: () => stuck191(fac270c()), openStuck: f => openStuck191(f), guide: g => guideStart191(g), stop: () => guideStop191(), now: () => guideNow191(), get tgt(){ return RT.gt191; },
+  spec: () => guideSpec191(), unstage: (st, ids) => unstage191(fac270c(), st, ids), get cam(){ return cam; }, badge: () => { stuckBadge191(); const i = document.querySelector('#fac270 .sn191'); return i && !i.hidden ? +i.textContent : 0; }, bubbles: () => RT.bbL191 };
 
   })(CFG, ATLAS_JSON);
 })();
