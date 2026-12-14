@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.1",
+  "configVersion": "2.72.5",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2171,6 +2171,7 @@ window.GAME_CONFIG = {
     "beef_cattle",
     "feeder_2",
     "battery_l",
+    "battery_x",
     "rose",
     "coconut",
     "sprinkler_l",
@@ -4904,6 +4905,14 @@ window.GAME_CONFIG = {
    "kind": "owlbox",
    "buildCost": 2500,
    "size": 1
+  },
+  "battery_x": {
+   "name": "儲能櫃",
+   "kind": "battery",
+   "buildCost": 36000,
+   "capacityKwh": 180,
+   "maxRateKwhPerHour": 48,
+   "note2725": "v2.72.5：1 座＝12 顆大型電池（180 度、每小時 48 度、36,000）；只佔 1×1；精靈 device_battery_x_level（5 格電量）、說明圖 ui_pt_battery_battery_x；電池面板可以「合併成儲能櫃」"
   }
  },
  "power": {
@@ -8019,14 +8028,15 @@ window.GAME_CONFIG = {
     {
      "id": "facility",
      "label": "設施",
-     "icon": "ui_lamp",
+     "icon": "ui_tab2_planting",
      "ids": [
       "grow_lamp",
       "grow_lamp_large",
       "greenhouse",
       "gh_lamp"
      ],
-     "via": "build"
+     "via": "build",
+     "icon2725b_old": "ui_lamp"
     },
     {
      "id": "crops",
@@ -8069,7 +8079,7 @@ window.GAME_CONFIG = {
     {
      "id": "trees",
      "label": "樹木",
-     "icon": "ui_tab_deco_trees",
+     "icon": "ui_tab2_trees",
      "ids": [
       "maple",
       "pine",
@@ -8081,12 +8091,13 @@ window.GAME_CONFIG = {
       "ginkgo",
       "oak",
       "banyan"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_deco_trees"
     },
     {
      "id": "fences",
      "label": "柵欄",
-     "icon": "ui_tab_fences",
+     "icon": "ui_tab2_fence",
      "ids": [
       "fence",
       "fence_picket",
@@ -8094,12 +8105,13 @@ window.GAME_CONFIG = {
       "fence_stone",
       "fence_hedge",
       "fence_iron"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_fences"
     },
     {
      "id": "scenery",
      "label": "造景",
-     "icon": "ui_tab_scenery",
+     "icon": "ui_tab2_landscaping",
      "ids": [
       "flowers",
       "hay",
@@ -8109,7 +8121,8 @@ window.GAME_CONFIG = {
       "hot_air_balloon",
       "lighthouse",
       "observatory"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_scenery"
     },
     {
      "id": "boost",
@@ -8129,19 +8142,20 @@ window.GAME_CONFIG = {
     {
      "id": "paths",
      "label": "道路",
-     "icon": "ui_tab_paths",
+     "icon": "ui_tab2_road",
      "ids": [
       "road_gravel",
       "road_dirt",
       "road_stone",
       "road_asphalt",
       "road_boardwalk"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_paths"
     },
     {
      "id": "buildings",
      "label": "建築",
-     "icon": "ui_tab_buildings",
+     "icon": "ui_tab2_building",
      "from": "buildStore",
      "ids": [
       "street_lamp_classic",
@@ -8153,13 +8167,15 @@ window.GAME_CONFIG = {
       "bench_log",
       "bench_stone"
      ],
-     "note": "路燈走「建設」的放置（是會耗電的燈），長椅是一般裝飾；後面接倉庫裡收起來的建築"
+     "note": "路燈走「建設」的放置（是會耗電的燈），長椅是一般裝飾；後面接倉庫裡收起來的建築",
+     "icon2725b_old": "ui_tab_buildings"
     },
     {
      "id": "dolls",
      "label": "娃娃",
-     "icon": "ui_tab_dolls",
-     "from": "dolls"
+     "icon": "ui_tab2_doll",
+     "from": "dolls",
+     "icon2725b_old": "ui_tab_dolls"
     }
    ],
    "animal": [
@@ -8187,7 +8203,7 @@ window.GAME_CONFIG = {
     {
      "id": "poultry",
      "label": "家禽",
-     "icon": "ui_tab_poultry",
+     "icon": "ui_tab2_poultry",
      "ids": [
       "egg_hen",
       "broiler",
@@ -8198,12 +8214,13 @@ window.GAME_CONFIG = {
       "down_goose",
       "mallard",
       "ostrich"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_poultry"
     },
     {
      "id": "livestock",
      "label": "家畜",
-     "icon": "ui_tab_livestock",
+     "icon": "ui_tab2_livestock",
      "ids": [
       "wool_sheep",
       "meat_sheep",
@@ -8214,12 +8231,13 @@ window.GAME_CONFIG = {
       "meat_rabbit",
       "angora_rabbit",
       "alpaca"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_livestock"
     },
     {
      "id": "pet_dog",
      "label": "寵物犬",
-     "icon": "ui_tab_pet_dog",
+     "icon": "ui_tab2_dog",
      "ids": [
       "dog_shiba",
       "dog_chihuahua",
@@ -8250,12 +8268,13 @@ window.GAME_CONFIG = {
       "dog_malamute",
       "dog_stbernard",
       "dog_mastiff"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_pet_dog"
     },
     {
      "id": "pet_cat",
      "label": "寵物貓",
-     "icon": "ui_tab_pet_cat",
+     "icon": "ui_tab2_cat",
      "ids": [
       "cat_orange",
       "cat_tabby",
@@ -8270,12 +8289,13 @@ window.GAME_CONFIG = {
       "cat_scottishfold",
       "cat_silvershade",
       "cat_mainecoon"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_pet_cat"
     },
     {
      "id": "pet_bird",
      "label": "寵物鳥",
-     "icon": "ui_tab_pet_bird",
+     "icon": "ui_tab2_bird",
      "ids": [
       "bird_budgie",
       "bird_java_white",
@@ -8289,12 +8309,13 @@ window.GAME_CONFIG = {
       "bird_quaker",
       "bird_african_grey",
       "bird_white_cockatoo"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_pet_bird"
     },
     {
      "id": "owl",
      "label": "貓頭鷹",
-     "icon": "ui_tab_owl",
+     "icon": "ui_tab2_owl",
      "ids": [
       "owl:pygmy",
       "owl:burrowing",
@@ -8307,12 +8328,13 @@ window.GAME_CONFIG = {
       "owl:great_gray",
       "owl:great_horned",
       "frozen_mouse"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_owl"
     },
     {
      "id": "frog",
      "label": "青蛙",
-     "icon": "ui_tab_frog",
+     "icon": "ui_tab2_frog",
      "ids": [
       "frog:rice_field",
       "frog:narrow_mouth",
@@ -8321,14 +8343,15 @@ window.GAME_CONFIG = {
       "frog:guenther",
       "frog:golden_line",
       "frog:bullfrog"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_frog"
     }
    ],
    "fish": [
     {
      "id": "facility",
      "label": "設施",
-     "icon": "ui_tab_fac_fish",
+     "icon": "ui_tab2_fish_facility",
      "ids": [
       "pool",
       "fish_feed_machine",
@@ -8337,12 +8360,13 @@ window.GAME_CONFIG = {
      "via": {
       "fish_feed_machine": "build",
       "pool_lamp": "build"
-     }
+     },
+     "icon2725b_old": "ui_tab_fac_fish"
     },
     {
      "id": "fish",
      "label": "魚",
-     "icon": "ui_tab_fish",
+     "icon": "ui_tab2_fish",
      "ids": [
       "tilapia",
       "milkfish",
@@ -8356,33 +8380,36 @@ window.GAME_CONFIG = {
       "bamboo_shark",
       "blacktip_shark",
       "hammerhead"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_fish"
     }
    ],
    "insect": [
     {
      "id": "facility",
      "label": "設施",
-     "icon": "ui_tab_fac_insect",
+     "icon": "ui_tab2_insect_facility",
      "ids": [
       "beehive",
       "bumble_hive",
       "bug_box"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_fac_insect"
     },
     {
      "id": "bees",
      "label": "蜜蜂",
-     "icon": "ui_tab_bees",
+     "icon": "ui_tab2_bee",
      "ids": [
       "queen_bee",
       "bumble_colony"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_bees"
     },
     {
      "id": "butterflies",
      "label": "蝴蝶",
-     "icon": "ui_tab_bf",
+     "icon": "ui_tab2_butterfly",
      "ids": [
       "bf:graphium_sarpedon",
       "bf:papilio_demoleus",
@@ -8411,12 +8438,13 @@ window.GAME_CONFIG = {
       "bf:erionota_torus",
       "bf:bamboo_skipper",
       "bf:seseria_formosana"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_bf"
     },
     {
      "id": "beetles",
      "label": "甲蟲",
-     "icon": "ui_tab_beetles",
+     "icon": "ui_tab2_beetle",
      "ids": [
       "bug:tw_round_wing",
       "bug:deer_stag",
@@ -8450,12 +8478,13 @@ window.GAME_CONFIG = {
       "bug:tw_longarm",
       "bug:big_dung",
       "bug:rainbow_dung"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_beetles"
     },
     {
      "id": "dragonfly",
      "label": "蜻蜓",
-     "icon": "ui_tab_dragonfly",
+     "icon": "ui_tab2_dragonfly",
      "ids": [
       "dfly:pantala",
       "dfly:neurothemis",
@@ -8469,37 +8498,40 @@ window.GAME_CONFIG = {
       "dfly:rhyothemis",
       "dfly:stout_waist",
       "dfly:anax_spotted"
-     ]
+     ],
+     "icon2725b_old": "ui_tab_dragonfly"
     }
    ],
    "build": [
     {
      "id": "robots",
      "label": "機器人",
-     "icon": "ui_robot_charger",
+     "icon": "ui_tab2_robot",
      "ids": [
       "drone_pad",
       "robot_charger",
       "sweeper_dock",
       "heavy_charger"
      ],
-     "note241": "伐木／採礦／整地機器人用機器人充電站"
+     "note241": "伐木／採礦／整地機器人用機器人充電站",
+     "icon2725b_old": "ui_robot_charger"
     },
     {
      "id": "process",
      "label": "加工",
-     "icon": "ui_compost_bin",
+     "icon": "ui_tab2_processing",
      "ids": [
       "corn_cake_machine",
       "fish_feed_machine",
       "compost_bin",
       "snow_melter"
-     ]
+     ],
+     "icon2725b_old": "ui_compost_bin"
     },
     {
      "id": "grow",
      "label": "種植",
-     "icon": "ui_lamp",
+     "icon": "ui_tab2_planting",
      "ids": [
       "grow_lamp",
       "grow_lamp_large",
@@ -8512,44 +8544,49 @@ window.GAME_CONFIG = {
       "street_lamp_double",
       "street_lamp_modern",
       "pool_lamp"
-     ]
+     ],
+     "icon2725b_old": "ui_lamp"
     },
     {
      "id": "water",
      "label": "水",
-     "icon": "ui_water_drop",
+     "icon": "ui_tab2_water",
      "ids": [
       "well",
       "water_tower_extra",
       "pump_station"
-     ]
+     ],
+     "icon2725b_old": "ui_water_drop"
     },
     {
      "id": "power",
      "label": "電力",
-     "icon": "ui_electric",
+     "icon": "ui_tab2_power",
      "ids": [
       "solar_panel",
       "battery_s",
       "battery_m",
       "battery_l",
+      "battery_x",
       "hand_crank",
       "biomass_gen"
-     ]
+     ],
+     "icon2725b_old": "ui_electric"
     },
     {
      "id": "env",
      "label": "環境",
-     "icon": "ui_trash_station",
+     "icon": "ui_tab2_environment",
      "ids": [
       "trash_station",
       "truck_pad"
-     ]
+     ],
+     "icon2725b_old": "ui_trash_station"
     },
     {
      "id": "rail",
      "label": "鐵道",
-     "icon": "ui_rail",
+     "icon": "ui_tab2_railway",
      "ids": [
       "material_shed",
       "rail",
@@ -8559,26 +8596,29 @@ window.GAME_CONFIG = {
       "rail_lamp",
       "collect_point",
       "garage"
-     ]
+     ],
+     "icon2725b_old": "ui_rail"
     },
     {
      "id": "bridge",
      "label": "橋",
-     "icon": "ui_bridge_wood",
+     "icon": "ui_tab2_bridge",
      "ids": [
       "bridge_wood",
       "bridge_stone"
-     ]
+     ],
+     "icon2725b_old": "ui_bridge_wood"
     },
     {
      "id": "terrain",
      "label": "地形",
-     "icon": "ui_river_dig",
+     "icon": "ui_tab2_terrain",
      "ids": [
       "river_dig",
       "river_fill",
       "dynamite"
-     ]
+     ],
+     "icon2725b_old": "ui_river_dig"
     }
    ],
    "seedDefault": "crops",
@@ -16768,10 +16808,15 @@ window.GAME_CONFIG = {
    "unloadSeconds": 3,
    "route": {
     "note": "運輸列車沿軌道一格一格走（速度 loco.tilesPerSecond）：非主島 傳送門 → 貨架旁的軌道（裝農產）／建材小屋旁的軌道（裝建材）→ 傳送門；主島 傳送門 → 農產倉庫旁的軌道（卸農產，unloadSeconds 秒）／建材小屋旁的軌道（卸建材）→ 傳送門。站＝那棟旁邊接得到傳送門、離門最近的軌道格。待命時藏在主島的傳送門裡，不佔軌道。一格只停一台車；跟採礦列車塞車照 jam"
+   },
+   "schedule": {
+    "everyMinutes": 30,
+    "rushCost": 200,
+    "note": "v2.72.5 十五：運輸列車照時刻表固定發車（取代 depart 的「湊到 minLoad 份或 maxWaitMinutes 分鐘」）；到點時各島轉運貨架、礦產貨架都沒有貨就這班不開；加急發車 rushCost 金幣馬上出發，時刻表從這班重算；列車在路上、卡在主島卸不完時不能加急"
    }
   },
   "shelf": {
-   "name": "貨架",
+   "name": "轉運貨架",
    "perIsland": 4,
    "maxLevel": 10,
    "capacity": [
@@ -16868,19 +16913,19 @@ window.GAME_CONFIG = {
    "note": "舊存檔上線時每座非主島送一個 Lv1 貨架放在倉庫，跳提示；這座島放好貨架、蓋好傳送門之前不能收成（存檔旗標 v269）"
   },
   "texts": {
-   "shelfFull": "【{island}】貨架滿了：先運回主島，或再放一座貨架、升級貨架",
-   "needSetup": "要在【{island}】放貨架、蓋傳送門，才能收成",
-   "giftShelf": "島間運輸開始了！每座島送你一個 Lv1 貨架（在倉庫）：放好貨架、蓋好傳送門，收成就會用運輸列車運回主島",
+   "shelfFull": "【{island}】轉運貨架滿了：先運回主島，或再放一座轉運貨架、升級轉運貨架",
+   "needSetup": "要在【{island}】放轉運貨架、蓋傳送門，才能收成",
+   "giftShelf": "島間運輸開始了！每座島送你一個 Lv1 轉運貨架（在倉庫）：放好轉運貨架、蓋好傳送門，收成就會用運輸列車運回主島",
    "portalHint": "點一格放傳送門，再把鐵軌接到門的一邊 · 5,000 金幣",
    "noPair": "還沒有配對：另一座島也要蓋一座傳送門",
    "loadBtn": "裝運",
-   "noTrain": "運輸列車不在貨架旁邊",
+   "noTrain": "運輸列車不在轉運貨架旁邊",
    "noPower": "沒電：運輸列車停在原地等",
    "noFuel": "沒有煤或水，也沒有電：運輸列車停著等",
-   "noStop": "貨架／建材小屋旁沒有接到傳送門的軌道",
+   "noStop": "轉運貨架／建材小屋旁沒有接到傳送門的軌道",
    "noUnload": "主島的農產倉庫／建材小屋旁沒有接到傳送門的軌道：列車在門裡等",
-   "shelfMax": "這座島已經有 {n} 座貨架（最多 {n} 座）",
-   "shelfBuy": "再放一座貨架（第 {i} 座）"
+   "shelfMax": "這座島已經有 {n} 座轉運貨架（最多 {n} 座）",
+   "shelfBuy": "再放一座轉運貨架（第 {i} 座）"
   }
  },
  "shop270": {
@@ -18159,6 +18204,15 @@ window.GAME_CONFIG = {
    "bought": "解鎖「{name}」，{pad}換好了",
    "changed": "{pad}換成「{name}」",
    "trash": "打開垃圾站"
+  }
+ },
+ "v2725": {
+  "oreShelf": {
+   "name": "礦產貨架",
+   "note": "十三：主島以外每座島一座；放上去的建材才被運輸列車運回主島（建材小屋裡的不動；不做常備自動補）；容量、升級沿用轉運貨架（transport269.shelf.capacity／upgradeCost）；放在列車停靠的軌道旁邊。專用美術還沒畫，先用轉運貨架的圖加「礦」字牌"
+  },
+  "reserve": {
+   "note": "十三：主島建材小屋「保留空間」S.rsv194：採集機器人放到只剩這麼多空位就先停，運輸列車卸貨照全部容量"
   }
  }
 };
