@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.5",
+  "configVersion": "2.72.6",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -1312,6 +1312,15 @@ window.GAME_CONFIG = {
    "fenceStyle": true,
    "note": "有 fenceStyle 的都是柵欄：放在地圖上一律存成 { t:\"deco\", id:\"fence\", style:<款式> }（木柵欄沒有 style），所以圍欄、龍捲風吹倒、扶起來都和木柵欄一樣，不同款式也會連在一起"
   },
+  "fencegate_wood": {
+   "name": "木柵欄門",
+   "source": "shop",
+   "cost": 25,
+   "sellable": true,
+   "fenceGate": "fence",
+   "gateArt": "wood",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+  },
   "flowers": {
    "name": "花圃",
    "source": "shop",
@@ -1600,6 +1609,15 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceStyle": true
   },
+  "fencegate_picket": {
+   "name": "白色尖頭柵欄門",
+   "source": "shop",
+   "cost": 50,
+   "sellable": true,
+   "fenceGate": "fence_picket",
+   "gateArt": "picket",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+  },
   "fence_bamboo": {
    "name": "竹籬笆",
    "source": "shop",
@@ -1607,6 +1625,15 @@ window.GAME_CONFIG = {
    "autotile": true,
    "sellable": true,
    "fenceStyle": true
+  },
+  "fencegate_bamboo": {
+   "name": "竹籬笆門",
+   "source": "shop",
+   "cost": 60,
+   "sellable": true,
+   "fenceGate": "fence_bamboo",
+   "gateArt": "bamboo",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
   },
   "fence_stone": {
    "name": "石牆",
@@ -1616,6 +1643,15 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceStyle": true
   },
+  "fencegate_stone": {
+   "name": "石牆門",
+   "source": "shop",
+   "cost": 100,
+   "sellable": true,
+   "fenceGate": "fence_stone",
+   "gateArt": "stone",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+  },
   "fence_hedge": {
    "name": "樹籬",
    "source": "shop",
@@ -1624,6 +1660,15 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceStyle": true
   },
+  "fencegate_hedge": {
+   "name": "樹籬門",
+   "source": "shop",
+   "cost": 125,
+   "sellable": true,
+   "fenceGate": "fence_hedge",
+   "gateArt": "hedge",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+  },
   "fence_iron": {
    "name": "鐵欄杆",
    "source": "shop",
@@ -1631,6 +1676,15 @@ window.GAME_CONFIG = {
    "autotile": true,
    "sellable": true,
    "fenceStyle": true
+  },
+  "fencegate_iron": {
+   "name": "鐵欄杆門",
+   "source": "shop",
+   "cost": 175,
+   "sellable": true,
+   "fenceGate": "fence_iron",
+   "gateArt": "iron",
+   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
   },
   "bench_wood": {
    "name": "木頭長椅",
@@ -1933,6 +1987,7 @@ window.GAME_CONFIG = {
     "maple",
     "pine",
     "fence",
+    "fencegate_wood",
     "hand_crank",
     "road_gravel",
     "road_dirt",
@@ -1992,6 +2047,7 @@ window.GAME_CONFIG = {
     "palm",
     "willow",
     "fence_picket",
+    "fencegate_picket",
     "alfalfa",
     "soybean",
     "dynamite",
@@ -2040,6 +2096,7 @@ window.GAME_CONFIG = {
     "recyclebot",
     "truck_pad",
     "fence_bamboo",
+    "fencegate_bamboo",
     "goldfish",
     "barley",
     "spinach",
@@ -2138,6 +2195,7 @@ window.GAME_CONFIG = {
     "recyclebot_2",
     "rent_recyclebot_1",
     "fence_stone",
+    "fencegate_stone",
     "gh_lamp",
     "street_lamp_classic",
     "pool_lamp",
@@ -2222,6 +2280,7 @@ window.GAME_CONFIG = {
     "cat_food",
     "honeybot_2",
     "fence_hedge",
+    "fencegate_hedge",
     "rye",
     "sweet_potato",
     "meat_duck",
@@ -2290,6 +2349,7 @@ window.GAME_CONFIG = {
     "poopbot_3",
     "rent_poop_2",
     "fence_iron",
+    "fencegate_iron",
     "street_lamp_modern",
     "daikon",
     "mint",
@@ -8100,11 +8160,17 @@ window.GAME_CONFIG = {
      "icon": "ui_tab2_fence",
      "ids": [
       "fence",
+      "fencegate_wood",
       "fence_picket",
+      "fencegate_picket",
       "fence_bamboo",
+      "fencegate_bamboo",
       "fence_stone",
+      "fencegate_stone",
       "fence_hedge",
-      "fence_iron"
+      "fencegate_hedge",
+      "fence_iron",
+      "fencegate_iron"
      ],
      "icon2725b_old": "ui_tab_fences"
     },
@@ -18214,5 +18280,21 @@ window.GAME_CONFIG = {
   "reserve": {
    "note": "十三：主島建材小屋「保留空間」S.rsv194：採集機器人放到只剩這麼多空位就先停，運輸列車卸貨照全部容量"
   }
+ },
+ "v2726": {
+  "openSec": 0.35,
+  "closeSec": 0.45,
+  "texts": {
+   "what": "走路的機器人可以通過；家禽、家畜、狗過不去（貓照樣跳得過）",
+   "turn": "轉向",
+   "move": "搬到別格",
+   "store": "收回倉庫",
+   "trayLine": "機器人能過",
+   "occupied": "那裡已經有東西了，門要放在空地或柵欄上",
+   "swapped": "柵欄換成門（柵欄收回倉庫）",
+   "cloudWait": "正在確認雲端存檔…",
+   "trainNext": "這班接著去"
+  },
+  "cloudWaitMs": 15000
  }
 };
