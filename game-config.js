@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.6",
+  "configVersion": "2.72.7",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -1319,7 +1319,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence",
    "gateArt": "wood",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "flowers": {
    "name": "花圃",
@@ -1616,7 +1616,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence_picket",
    "gateArt": "picket",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "fence_bamboo": {
    "name": "竹籬笆",
@@ -1633,7 +1633,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence_bamboo",
    "gateArt": "bamboo",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "fence_stone": {
    "name": "石牆",
@@ -1650,7 +1650,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence_stone",
    "gateArt": "stone",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "fence_hedge": {
    "name": "樹籬",
@@ -1667,7 +1667,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence_hedge",
    "gateArt": "hedge",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "fence_iron": {
    "name": "鐵欄杆",
@@ -1684,7 +1684,7 @@ window.GAME_CONFIG = {
    "sellable": true,
    "fenceGate": "fence_iron",
    "gateArt": "iron",
-   "note": "v2.72.6 機器人門：地圖上存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }（算柵欄：圍得住動物和狗、貓跳得過），走路的機器人能過，不會被震倒"
+   "note": "v2.72.6 機器人門：整格放存成 { t:\"deco\", id:\"fence\", style, gate:<這個 id>, dir }；v2.72.7 起也能放在邊上（M.ef254[邊] = 這個 id），同一份倉庫數量。走路的機器人能過，動物、狗過不去，不會被震倒"
   },
   "bench_wood": {
    "name": "木頭長椅",
@@ -18285,7 +18285,7 @@ window.GAME_CONFIG = {
   "openSec": 0.35,
   "closeSec": 0.45,
   "texts": {
-   "what": "走路的機器人可以通過；家禽、家畜、狗過不去（貓照樣跳得過）",
+   "what": "走路的機器人可以通過；家禽、家畜、狗過不去（貓照樣跳得過）。柵欄放法切到「沿邊」也能放在格子邊上",
    "turn": "轉向",
    "move": "搬到別格",
    "store": "收回倉庫",
@@ -18296,5 +18296,29 @@ window.GAME_CONFIG = {
    "trainNext": "這班接著去"
   },
   "cloudWaitMs": 15000
+ },
+ "v2727": {
+  "markMs": 6000,
+  "texts": {
+   "toGate": "換成門",
+   "toFence": "換回柵欄",
+   "fromStore": "倉庫有 {n}",
+   "gateBack": "門收回倉庫",
+   "fenceBack": "柵欄收回倉庫",
+   "toGateDone": "換成門（柵欄收回倉庫）",
+   "toFenceDone": "換回柵欄（門收回倉庫）",
+   "gateWhat": "走路的機器人從這裡進出；家禽、家畜、寵物過不去",
+   "edgeMode": "沿邊",
+   "edgeHint": "點格子選門放在哪一邊；也可以點一段已經放好的沿邊柵欄，選「換成門」",
+   "title": "沿邊柵欄現在會擋住機器人",
+   "intro": "這一版起，沿邊柵欄也會擋住走路的機器人（掃地、水井、倒垃圾、資源回收、鏟屎官、除雪、伐木、採礦、整地），要從門進出；只有餵食機器人可以站在柵欄外面，用拋的餵裡面的動物。",
+   "intro2": "下面這幾處，沿邊柵欄把機器人要去的地方圍起來了。點一段沿邊柵欄，選「換成門」，或選門、柵欄放法切到「沿邊」再點格子放。",
+   "row": "{n} 段沿邊柵欄圍住：{what}",
+   "animal": "動物",
+   "soil": "田",
+   "other": "其他東西",
+   "go": "帶我去",
+   "goToast": "黃線那幾段沿邊柵欄會擋住機器人：點一段 → 「換成門」"
+  }
  }
 };
