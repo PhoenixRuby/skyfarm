@@ -786,7 +786,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
     el.onload = () => window[name] ? ok(window[name]) : no(new Error(src)); el.onerror = () => no(new Error(src)); document.head.appendChild(el); });
   try {
     if (location.protocol === 'file:') throw new Error('file');
-    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.7-f4e74af37f'), getJSON('sprites/atlas.json?v=2.72.7-f4e74af37f')]);   // v2.33.1: same version as the page
+    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=2.72.8-c7ea7f92e5'), getJSON('sprites/atlas.json?v=2.72.8-c7ea7f92e5')]);   // v2.33.1: same version as the page
   } catch (e) {
     try { [CFG, ATLAS_JSON] = await Promise.all([viaScript('game-config.js', 'GAME_CONFIG'), viaScript('sprites/atlas.js', 'GAME_ATLAS')]); }
     catch (e2) { document.getElementById('loading').textContent = '讀不到遊戲定義檔。\n請確認 game-config.json（或 game-config.js）和 sprites 資料夾跟這個頁面放在一起。'; return; }
@@ -14484,7 +14484,7 @@ body:not(.m) .zoomctl{display:flex}
    四、手機發燙：選項列分頁／作物分類列的定位每秒 4 次（原本每個畫面更新都算）；設定「手機與效能」（解析度、每秒張數、
        沒操作時降速、動態效果）
    五、選項列分頁最後一個捲不到（placeTrayTabs 先設寬再縮，瀏覽器把捲動位置截掉）＋列尾留空白 ===== */
-var BUILD69 = '2.72.7-f4e74af37f';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
+var BUILD69 = '2.72.8-c7ea7f92e5';                       // build2.py 換成這次打包的版本（和 version.json、sw.js 一樣）
 var PS69 = null, PK69 = null;                     // var：resize() 在本檔執行前就會被叫到，不能用 const（TDZ）
 const okBuild69 = () => !/^__/.test(BUILD69);
 const shortVer69 = v => String(v || '').split('-')[0];
@@ -39043,6 +39043,92 @@ FHK270.step.push((F, dt, t) => { try { const now = Date.now(), L = F.dbg2727 = A
   } catch(e){ if (!RT.err2727l){ RT.err2727l = 1; console.warn(e); } } });
 const botLog2727 = () => { const F = fac270(), L = (F && F.dbg2727) || [], t0 = L.length ? L[0][0] : 0; return L.map(e => `${((e[0] - t0) / 1000).toFixed(1).padStart(6)}s  ${e.slice(1).join('  ')}`).join('\n'); };
 window.__farm2727h = { k: n => k2727(n),  botLog: () => { const t = botLog2727(); console.log(t); return t; }, mini: () => drawMini63(true), fitN: () => RT.fitN2727 || 0, fitReset: () => RT.fitReset2727 && RT.fitReset2727(), hpN: () => RT.hpn2727 || 0, noSlot: () => { const F = fac270(); return Object.values(F.o).filter(o => o.t === 'stage').map(o => noSlot2727(F, o)); }, fishOk: v => fishOk2727(v), wheel: () => wheelSVG268(wheel268(1), new Set()), hint: () => { updateHint(); return $('hint').textContent; }, act: (x, y) => act(x, y), ubar: f => { RT.psFake2727 = f || null; renderUBar(); },  data: () => RT.rbd2727, render: f => rbRender2727(f), place: () => hudPlace2727(true), place0: () => hudPlace2727(), toggle: () => rbToggle2727(), short: () => ttShort2727(), open: () => rbOpen2727() };
+
+/* ===== 198. v2.72.8 走路機器人被「正在走路的動物」擋住時原地等，不要在同一步裡一直重找路（玩家 2026-12-17 19:49：電腦版玩著玩著卡住不動，沒有錯誤）=====
+   原因（玩家存檔 tests/skyfarm-stuck.json 重現）：
+     · g195 swBFS 先避開正在走路的動物找路，找不到的再「不避動物」補上（為了只有那條路時照走，走到那格時 swPass 不過 → 重新規劃＝等動物讓開）。
+     · 但重新規劃是在同一步、而且不花時間：worker59（鏟屎官／餵食／除雪）、sweepWorker、worker84 走到動物前面 → swPass 不過 → walkGoHome／job59
+       找到同一條路 → 下一格還是動物 → 再找……一直到迴圈上限 2000 次才停，每次 4 次整島 BFS。
+     · 動物（RT.agents）只在畫面更新時走，這段時間牠一直站在那格 → 每一步（遊戲中每秒、回憶中每分鐘）都卡 1～2 秒。
+       主島 6,9 的鏟屎官回充電站，被 7,9 的乳牛擋住：一步 8,000 次 BFS、1.0～1.6 秒；回憶 5 小時要好幾分鐘，看起來像當掉。
+   改法：走路機器人（worker59／sweepWorker／worker84）每次被呼叫時，記「在同一個位置」找路的次數（swBFS、walkGoHome、job59）。
+     同一個位置找超過 WAITN2728 次＝沒有前進、只是一直重找 → 這一步剩下的時間原地等（WAIT2728），下一步再試（動物走開了就照走）。
+     正常情況一個位置最多找幾次（找工作、算電量回不回得去、回充電站），不會碰到上限，行為跟原本一樣。
+   window.__farm2728 ===== */
+const WAIT2728 = { wait2728: true }, WAITN2728 = 24;
+RT.g2728 = null; RT.w2728 = { n: 0, last: null };
+function bump2728(k){ const C = RT.g2728; if (!C) return; const n = (C.n.get(k) || 0) + 1; C.n.set(k, n); if (n > WAITN2728) throw WAIT2728; }
+function guard2728(key, fn, t){ const was = RT.g2728; RT.g2728 = { key, n: new Map() };
+  try { return fn(); }
+  catch(e){ if (e !== WAIT2728) throw e;
+    try { const W = WS[key]; if (W && t != null) W.simAt = t; } catch(e2){}
+    RT.w2728.n++; RT.w2728.last = { key, at: Date.now() }; }
+  finally { RT.g2728 = was; } }
+{ const _f = swBFS; swBFS = function(M, sx, sy, ...a){ bump2728('b' + sx + ',' + sy); return _f(M, sx, sy, ...a); }; }
+{ const _f = walkGoHome; walkGoHome = function(W, M, home, ...a){ if (W) bump2728('h' + W.x + ',' + W.y); return _f(W, M, home, ...a); }; }
+{ const _f = job59; job59 = function(kind, W, M, key, ...a){ if (W) bump2728('j' + W.x + ',' + W.y); return _f(kind, W, M, key, ...a); }; }
+{ const _f = worker59; worker59 = function(kind, key, u, dt, t, ...a){ return guard2728(key, () => _f(kind, key, u, dt, t, ...a), t); }; }
+{ const _f = sweepWorker; sweepWorker = function(key, u, dt, t, ...a){ return guard2728(key, () => _f(key, u, dt, t, ...a), t); }; }
+{ const _f = worker84; worker84 = function(kind, key, u, dt, t, ...a){ return guard2728(key, () => _f(kind, key, u, dt, t, ...a), t); }; }
+window.__farm2728 = { waits: () => ({ ...RT.w2728 }), limit: WAITN2728 };
+
+/* ---------- 二、視窗變窄（玩家 2026-12-17 20:07：電腦版的視窗本來正常，現在都很窄、字一個一個換行）----------
+   原因：g191 加工廠「怎麼完成？」「哪裡卡住了？」視窗打開時在共用的 #modal .sheet 加 hw191s／sk191s（寬度 min(760px, 100%)），
+         關掉、換開別的視窗都沒拿掉 → 之後開的每個視窗（充電樁、飼育箱、蜂箱…）都只有 760px 寬。
+   改法：每次 openModal 先拿掉這兩個 class；那兩個視窗自己的 render 會再加回去（sheet191）。 */
+{ const _om = openModal; openModal = function(...a){ try { const sh = document.querySelector('#modal .sheet'); if (sh) sh.classList.remove('hw191s', 'sk191s'); } catch(e){} return _om(...a); }; }
+
+/* ---------- 三、魚工具裡的設施放不出來（玩家回報 2026-12-17 20:18：魚飼料機多買一台收回倉庫後拿不出來，放在魚池旁也不行）----------
+   原因：g197 的魚工具檢查（fishOk2727）只認「蓋魚池」、魚、河鮮魚苗；魚工具裡的設施（VIA34.fish：魚飼料機、魚池水底燈）也被擋，
+         點下去只跳「在下面選一種魚苗，或選『蓋魚池』」。（從「建設」工具放一直都可以。）
+   改法：魚工具選的是設施 → 照 g34 原本的做法，當成建設工具放（倉庫有就先用倉庫的）；提示也照建設工具。 */
+{ const _a = act; act = function(x, y, ...a){ if (S && S.sel.tool === 'fish' && VIA34.fish[S.sel.fish]) return withTool('build', { build: S.sel.fish }, () => act(x, y, ...a)); return _a(x, y, ...a); }; }
+{ const tf = TOOLS.find(t => t.id === 'fish'); if (tf){ const _h = tf.hint; tf.hint = () => { try { if (S && VIA34.fish[S.sel.fish]) return buildHintFor(S.sel.fish); } catch(e){} return _h(); }; } }
+
+/* ---------- 四、回憶蓋板的時鐘位置（玩家 2026-12-17 20:39）----------
+   原本：標題「正在回憶您離開的這段時間…」在電腦版斷成兩行，時鐘（右上角 absolute，高約 52px）剛好塞在兩行旁邊；
+         完成時標題換成「歡迎回來！」只剩一行 → 標題變矮、進度條往上，時鐘掉下來黏在進度條上。
+   改法：標題不斷行（卡片加寬到 440px，字太大放不下時照寬度縮小），標題那一列固定高度＝時鐘的高度（54px），
+         標題在時鐘左邊那塊置中（右邊留 78px 給時鐘和日期）；不管標題幾個字，進度條都在時鐘下面。 */
+{ const st = document.createElement('style'); st.textContent = `
+#rc272g .rcc272g{width:min(440px,92vw)}
+#rc272g h3{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:54px;display:flex;align-items:center;justify-content:center;margin:-6px 0 10px;
+  padding:0 78px 0 0;font-size:min(20px,calc((min(440px,92vw) - 136px) / 13.5))}`; document.head.appendChild(st); }
+
+/* ---------- 五、島後面（ne／nw）停車場的岩石蓋到島的側面（玩家 2026-12-17 20:32／21:01 截圖：櫻花島停車場貼右後邊，島邊那條土的位置露出停車場的灰色岩石）----------
+   原因：g187 十三「後面的停車場在整個世界畫完後再畫一次」用的裁切：前面有格子的那幾欄，停車場仍然可以畫在那些格子的下緣「以下」。
+         格子下緣以下就是島的側面（土和島身），停車場圖的土、岩石就蓋到島的側面上。
+   改法：前面有格子的欄一律不再畫第二次（frontCurve2722 回傳的曲線：有格子的欄改成整欄不畫，用直上直下的階梯，不留斜邊）；
+         沒有格子的欄照原本整欄畫（停車場蓋住它後面的魚池、建物，g187 十三原本要修的）。第一次（島身裡）畫的停車場不變。 */
+{ const _f = frontCurve2722; frontCurve2722 = function(M, P, ...a){ const C = _f(M, P, ...a); if (!C || !C.ys) return C;
+  if (RT.fc2728 && RT.fc2728.src === C) return RT.fc2728.c;
+  const BIG = 1e5, ys = []; let prev = null;
+  for (const [sx, yb] of C.ys){ const v = yb == null ? null : BIG; if (ys.length && v !== prev) ys.push([sx, prev == null ? -BIG : prev]); ys.push([sx, v]); prev = v; }
+  const c = { ...C, ys }; RT.fc2728 = { src: C, c }; return c; }; }
+
+/* ---------- 六、停車場不能貼著魚池或河流（玩家 2026-12-17 21:15：停車場貼著魚池會疊在水面上，倒垃圾機器人也走不到停車場旁邊）----------
+   停車場貼著島的那一排格子（padInner）有魚池或河流 → 不能放、不能搬過去；
+   反過來，停車場已經放好時，那一排格子不能蓋魚池、不能挖河道。
+   已經這樣放的舊存檔不強制搬：進到那座島時提醒一次（每次開遊戲每座島一次）。 */
+const padWet2728 = T => !!T && (T.t === 'pool' || T.t === 'pond' || isRv260(T));
+const padWetN2728 = (M, P) => padInner(P).filter(([x, y]) => padWet2728(M.tiles[tkey(x, y)])).length;
+const TXW2728 = () => `${TPAD.name}不能貼著魚池或河流放：會疊在水面上，倒垃圾的機器人也走不到停車場旁邊`;
+const padInnerAt2728 = (mi, k) => { const P = padOf70(mi); return !!P && padInner(P).some(([x, y]) => tkey(x, y) === k); };
+{ const _f = placePad; placePad = function(x, y, ...a){
+  try { const M = curMap(), c = M && nearestRim(M, x, y); if (c && padWetN2728(M, c)){ toast(TXW2728(), false, 3200); return; } } catch(e){ console.warn(e); }
+  return _f(x, y, ...a); }; }
+{ const _a = act; act = function(x, y, ...a){
+  try { if (S && S.sel.tool === 'fish' && S.sel.fish === 'pool'){ const k = tkey(x, y); if (!curMap().tiles[k] && padInnerAt2728(S.cur, k)){ toast(`這一格貼著${TPAD.name}，不能蓋魚池（倒垃圾的機器人要從這裡走到停車場）`, false, 3200); return; } } } catch(e){ console.warn(e); }
+  return _a(x, y, ...a); }; }
+{ const _f = digRiver248; digRiver248 = function(M, x, y, ...a){
+  try { if (M === curMap() && padInnerAt2728(S.cur, tkey(x, y))){ toast(`這一格貼著${TPAD.name}，不能挖河道（倒垃圾的機器人要從這裡走到停車場）`, false, 3200); return; } } catch(e){ console.warn(e); }
+  return _f(M, x, y, ...a); }; }
+RT.padWarn2728 = {};
+setInterval(() => { try { if (!S || RT.rc272g) return; const mi = S.cur, P = padOf70(mi), M = S.maps[mi]; if (!P || !M || RT.padWarn2728[mi]) return;
+  RT.padWarn2728[mi] = 1; if (padWetN2728(M, P)) toast(`這座島的${TPAD.name}貼著魚池或河流，倒垃圾的機器人可能走不到。用「搬移」換個位置吧`, false, 5000); } catch(e){} }, 4000);
+Object.assign(window.__farm2728, { padWet: (mi) => { const P = padOf70(mi ?? S.cur); return P ? padWetN2728(S.maps[P.mi], P) : null; } });
+// 測試用：後面停車場第二次畫的裁切曲線（有格子的欄 yb 應該都是 1e5＝整欄不畫）
+window.__farm2728.fc = (mi) => { const M = S.maps[mi ?? S.cur], P = M && backPad2722(M); return P ? frontCurve2722(M, P) : null; };
 
   })(CFG, ATLAS_JSON);
 })();
