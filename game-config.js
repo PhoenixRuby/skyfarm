@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.9",
+  "configVersion": "2.72.10",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -18319,6 +18319,25 @@ window.GAME_CONFIG = {
    "other": "其他東西",
    "go": "帶我去",
    "goToast": "黃線那幾段沿邊柵欄會擋住機器人：點一段 → 「換成門」"
+  }
+ },
+ "v27210": {
+  "texts": {
+   "coins": "金幣",
+   "storage": "倉庫",
+   "water": "水塔",
+   "units": "台",
+   "sunset": "日落",
+   "sunrise": "日出",
+   "sunsetIn": "距離日落",
+   "sunriseIn": "距離日出",
+   "challenge": "挑戰",
+   "mcAll": "本月挑戰完成",
+   "auto": "自動化",
+   "farmNow": "農場現在",
+   "riseToday": "今天日出",
+   "setToday": "今天日落",
+   "forecast": "天氣預報"
   }
  }
 };
