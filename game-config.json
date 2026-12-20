@@ -624,6 +624,170 @@
    "yield": 1,
    "group": "herb",
    "unlockLevel": 19
+  },
+  "scallion": {
+   "name": "青蔥",
+   "growSeconds": 1200,
+   "seedCost": 6,
+   "sellPrice": 12,
+   "xp": 6,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "spice",
+   "unlockLevel": 8,
+   "since": "2.71"
+  },
+  "garlic": {
+   "name": "大蒜",
+   "growSeconds": 3600,
+   "seedCost": 17,
+   "sellPrice": 32,
+   "xp": 16,
+   "waterUse": 0.75,
+   "yield": 1,
+   "group": "spice",
+   "unlockLevel": 11,
+   "since": "2.71"
+  },
+  "onion": {
+   "name": "洋蔥",
+   "growSeconds": 4500,
+   "seedCost": 20,
+   "sellPrice": 38,
+   "xp": 19,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "root",
+   "unlockLevel": 13,
+   "since": "2.71"
+  },
+  "sesame": {
+   "name": "芝麻",
+   "growSeconds": 5400,
+   "seedCost": 24,
+   "sellPrice": 46,
+   "xp": 23,
+   "waterUse": 0.75,
+   "yield": 1,
+   "group": "cash",
+   "unlockLevel": 15,
+   "since": "2.71"
+  },
+  "ginger": {
+   "name": "薑",
+   "growSeconds": 7200,
+   "seedCost": 32,
+   "sellPrice": 60,
+   "xp": 30,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "spice",
+   "unlockLevel": 17,
+   "since": "2.71"
+  },
+  "blueberry": {
+   "name": "藍莓",
+   "growSeconds": 5400,
+   "seedCost": 26,
+   "sellPrice": 50,
+   "xp": 25,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "berry",
+   "unlockLevel": 16,
+   "since": "2.71"
+  },
+  "raspberry": {
+   "name": "覆盆子",
+   "growSeconds": 7200,
+   "seedCost": 32,
+   "sellPrice": 62,
+   "xp": 31,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "berry",
+   "unlockLevel": 18,
+   "since": "2.71"
+  },
+  "blackberry": {
+   "name": "黑莓",
+   "growSeconds": 9000,
+   "seedCost": 40,
+   "sellPrice": 76,
+   "xp": 38,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "berry",
+   "unlockLevel": 20,
+   "since": "2.71"
+  },
+  "pineapple": {
+   "name": "鳳梨",
+   "growSeconds": 28800,
+   "seedCost": 110,
+   "sellPrice": 210,
+   "xp": 104,
+   "waterUse": 0.75,
+   "yield": 1,
+   "group": "fruitveg",
+   "unlockLevel": 21,
+   "since": "2.71"
+  },
+  "passion_fruit": {
+   "name": "百香果",
+   "growSeconds": 14400,
+   "seedCost": 60,
+   "sellPrice": 115,
+   "xp": 57,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "vine",
+   "unlockLevel": 19,
+   "since": "2.71",
+   "vine": true,
+   "trellis": "arch"
+  },
+  "kiwi": {
+   "name": "奇異果",
+   "growSeconds": 18000,
+   "seedCost": 72,
+   "sellPrice": 138,
+   "xp": 69,
+   "waterUse": 1.0,
+   "yield": 1,
+   "group": "vine",
+   "unlockLevel": 23,
+   "since": "2.71",
+   "vine": true,
+   "trellis": "pergola"
+  },
+  "dragonfruit_white": {
+   "name": "火龍果（白肉）",
+   "growSeconds": 21600,
+   "seedCost": 87,
+   "sellPrice": 166,
+   "xp": 82,
+   "waterUse": 0.5,
+   "yield": 1,
+   "group": "vine",
+   "unlockLevel": 24,
+   "since": "2.71",
+   "vine": true,
+   "trellis": "post"
+  },
+  "dragonfruit_red": {
+   "name": "火龍果（紅肉）",
+   "growSeconds": 25200,
+   "seedCost": 102,
+   "sellPrice": 196,
+   "xp": 97,
+   "waterUse": 0.5,
+   "yield": 1,
+   "group": "vine",
+   "unlockLevel": 26,
+   "since": "2.71",
+   "vine": true,
+   "trellis": "post"
   }
  },
  "trees": {
@@ -765,6 +929,138 @@
    "xp": 82,
    "waterUse": 1.2,
    "look": "trellis"
+  },
+  "pomelo": {
+   "name": "柚子",
+   "saplingCost": 1050,
+   "firstFruitSeconds": 136800,
+   "fruitIntervalSeconds": 46800,
+   "harvestPrice": 135,
+   "xp": 90,
+   "waterUse": 1.0,
+   "unlockLevel": 11,
+   "since": "2.71"
+  },
+  "starfruit": {
+   "name": "楊桃",
+   "saplingCost": 1140,
+   "firstFruitSeconds": 144000,
+   "fruitIntervalSeconds": 46800,
+   "harvestPrice": 146,
+   "xp": 97,
+   "waterUse": 1.0,
+   "unlockLevel": 12,
+   "since": "2.71"
+  },
+  "wax_apple": {
+   "name": "蓮霧",
+   "saplingCost": 1230,
+   "firstFruitSeconds": 144000,
+   "fruitIntervalSeconds": 46800,
+   "harvestPrice": 158,
+   "xp": 105,
+   "waterUse": 1.2,
+   "unlockLevel": 13,
+   "since": "2.71"
+  },
+  "guava_white": {
+   "name": "芭樂（白心）",
+   "saplingCost": 1320,
+   "firstFruitSeconds": 151200,
+   "fruitIntervalSeconds": 50400,
+   "harvestPrice": 169,
+   "xp": 112,
+   "waterUse": 1.0,
+   "unlockLevel": 14,
+   "since": "2.71"
+  },
+  "guava_pink": {
+   "name": "芭樂（紅心）",
+   "saplingCost": 1400,
+   "firstFruitSeconds": 151200,
+   "fruitIntervalSeconds": 50400,
+   "harvestPrice": 180,
+   "xp": 120,
+   "waterUse": 1.0,
+   "unlockLevel": 15,
+   "since": "2.71"
+  },
+  "custard_apple": {
+   "name": "釋迦",
+   "saplingCost": 1500,
+   "firstFruitSeconds": 158400,
+   "fruitIntervalSeconds": 54000,
+   "harvestPrice": 192,
+   "xp": 128,
+   "waterUse": 0.8,
+   "unlockLevel": 16,
+   "since": "2.71"
+  },
+  "fig": {
+   "name": "無花果",
+   "saplingCost": 1600,
+   "firstFruitSeconds": 158400,
+   "fruitIntervalSeconds": 54000,
+   "harvestPrice": 205,
+   "xp": 136,
+   "waterUse": 0.8,
+   "unlockLevel": 17,
+   "since": "2.71"
+  },
+  "olive": {
+   "name": "橄欖",
+   "saplingCost": 1720,
+   "firstFruitSeconds": 172800,
+   "fruitIntervalSeconds": 57600,
+   "harvestPrice": 220,
+   "xp": 146,
+   "waterUse": 0.6,
+   "unlockLevel": 18,
+   "since": "2.71"
+  },
+  "rambutan": {
+   "name": "紅毛丹",
+   "saplingCost": 1850,
+   "firstFruitSeconds": 172800,
+   "fruitIntervalSeconds": 57600,
+   "harvestPrice": 237,
+   "xp": 158,
+   "waterUse": 1.2,
+   "unlockLevel": 19,
+   "since": "2.71"
+  },
+  "jackfruit": {
+   "name": "波羅蜜",
+   "saplingCost": 2000,
+   "firstFruitSeconds": 187200,
+   "fruitIntervalSeconds": 61200,
+   "harvestPrice": 256,
+   "xp": 170,
+   "waterUse": 1.0,
+   "unlockLevel": 20,
+   "since": "2.71"
+  },
+  "mangosteen": {
+   "name": "山竹",
+   "saplingCost": 2200,
+   "firstFruitSeconds": 194400,
+   "fruitIntervalSeconds": 64800,
+   "harvestPrice": 282,
+   "xp": 188,
+   "waterUse": 1.2,
+   "unlockLevel": 22,
+   "since": "2.71"
+  },
+  "cacao": {
+   "name": "可可",
+   "saplingCost": 2400,
+   "firstFruitSeconds": 201600,
+   "fruitIntervalSeconds": 68400,
+   "harvestPrice": 308,
+   "xp": 205,
+   "waterUse": 1.2,
+   "unlockLevel": 24,
+   "since": "2.71"
   }
  },
  "animals": {
@@ -1844,6 +2140,13 @@
    "kind": "road",
    "railway": true,
    "note": "v2.45：1×1，每格 30 金幣＋1 份石材（這座島的建材小屋沒石材就付 40 金幣）；收回倉庫 S.buildStore.rail，拿出來免費。v2.46：機器人、動物不能走上軌道（鋪通行板的格子才能從側面橫越）；新鋪的軌道只接旁邊還沒接滿的末端（每格記自己的接法 T.cm）"
+  },
+  "wisteria": {
+   "name": "紫藤",
+   "source": "shop",
+   "cost": 120,
+   "sellable": true,
+   "since": "2.71"
   }
  },
  "expansion": {
@@ -2289,7 +2592,8 @@
     "alpinia",
     "cinnamomum",
     "bf:zizeeria_maha",
-    "block:5"
+    "block:5",
+    "scallion"
    ],
    "animalCap": 12,
    "fishPoolTileCap": 12,
@@ -2330,7 +2634,8 @@
     "bird_house",
     "bird_food",
     "bf:papilio_polytes",
-    "dog_chihuahua"
+    "dog_chihuahua",
+    "wisteria"
    ],
    "animalCap": 14,
    "fishPoolTileCap": 12,
@@ -2388,7 +2693,9 @@
     "parsonsia",
     "bird_java_black",
     "bf:danaus_chrysippus",
-    "meat_rabbit"
+    "meat_rabbit",
+    "pomelo",
+    "garlic"
    ],
    "animalCap": 17,
    "fishPoolTileCap": 17,
@@ -2421,7 +2728,10 @@
     "bug:six_stripe",
     "bug:black_wing",
     "bug:white_chafer",
-    "dfly:pantala"
+    "dfly:pantala",
+    "starfruit",
+    "mbag_shiitake",
+    "mushroom_room"
    ],
    "animalCap": 18,
    "fishPoolTileCap": 18,
@@ -2443,7 +2753,9 @@
     "bug:red_star",
     "bug:bronze_chafer",
     "bug:big_dung",
-    "dfly:neurothemis"
+    "dfly:neurothemis",
+    "wax_apple",
+    "onion"
    ],
    "animalCap": 19,
    "fishPoolTileCap": 19,
@@ -2469,7 +2781,9 @@
     "dfly:crocothemis",
     "owl:pygmy",
     "owl_box",
-    "frozen_mouse"
+    "frozen_mouse",
+    "guava_white",
+    "mbag_button"
    ],
    "animalCap": 20,
    "fishPoolTileCap": 20,
@@ -2489,7 +2803,9 @@
     "bf:catopsilia_pomona",
     "bug:miyama_flat",
     "bug:white_spot",
-    "owl:burrowing"
+    "owl:burrowing",
+    "guava_pink",
+    "sesame"
    ],
    "animalCap": 21,
    "fishPoolTileCap": 21,
@@ -2510,7 +2826,9 @@
     "mallard",
     "bug:twentyeight",
     "dfly:frost_white",
-    "frog:rice_field"
+    "frog:rice_field",
+    "custard_apple",
+    "blueberry"
    ],
    "animalCap": 22,
    "fishPoolTileCap": 22,
@@ -2532,7 +2850,9 @@
     "dog_papillon",
     "bug:yellow_edge",
     "owl:boreal",
-    "frog:narrow_mouth"
+    "frog:narrow_mouth",
+    "fig",
+    "ginger"
    ],
    "animalCap": 23,
    "fishPoolTileCap": 23,
@@ -2551,7 +2871,9 @@
     "block:10",
     "angora_rabbit",
     "dfly:trithemis",
-    "owl:barn"
+    "owl:barn",
+    "olive",
+    "raspberry"
    ],
    "animalCap": 24,
    "fishPoolTileCap": 24,
@@ -2568,7 +2890,9 @@
     "dog_schnauzer",
     "cat_british",
     "bug:oni_glossy",
-    "frog:toad"
+    "frog:toad",
+    "rambutan",
+    "passion_fruit"
    ],
    "animalCap": 25,
    "fishPoolTileCap": 25,
@@ -2588,7 +2912,9 @@
     "dog_akita",
     "block:11",
     "bug:red_chest",
-    "owl:tawny"
+    "owl:tawny",
+    "jackfruit",
+    "blackberry"
    ],
    "animalCap": 26,
    "fishPoolTileCap": 26,
@@ -2605,7 +2931,8 @@
     "bf:cyrestis_thyodamas",
     "cat_siamese",
     "bug:thai_rhino",
-    "dfly:juniper"
+    "dfly:juniper",
+    "pineapple"
    ],
    "animalCap": 27,
    "fishPoolTileCap": 27,
@@ -2623,7 +2950,8 @@
     "dog_dalmatian",
     "block:12",
     "bug:big_shoulder",
-    "frog:tree_frog"
+    "frog:tree_frog",
+    "mangosteen"
    ],
    "animalCap": 28,
    "fishPoolTileCap": 28,
@@ -2641,7 +2969,8 @@
     "bf:jamides_alecto",
     "dog_bullterrier",
     "bug:tw_horned",
-    "owl:tawny_fish"
+    "owl:tawny_fish",
+    "kiwi"
    ],
    "animalCap": 29,
    "fishPoolTileCap": 29,
@@ -2658,7 +2987,9 @@
     "bf:prosotas_nora",
     "alpaca",
     "bug:metallifer",
-    "dfly:golden_df"
+    "dfly:golden_df",
+    "cacao",
+    "dragonfruit_white"
    ],
    "animalCap": 30,
    "fishPoolTileCap": 30,
@@ -2694,7 +3025,8 @@
     "dog_samoyed",
     "cat_russianblue",
     "bug:kanamori_rhino",
-    "dfly:grey_black"
+    "dfly:grey_black",
+    "dragonfruit_red"
    ],
    "animalCap": 32,
    "fishPoolTileCap": 32,
@@ -4253,6 +4585,308 @@
    "rawValue": 18,
    "procMinutes": 60,
    "since": "2.70"
+  },
+  "pomelo": {
+   "name": "柚子",
+   "category": "fruit",
+   "sellPrice": 135
+  },
+  "org_pomelo": {
+   "name": "有機柚子",
+   "category": "fruit",
+   "sellPrice": 189,
+   "organicOf": "pomelo"
+  },
+  "starfruit": {
+   "name": "楊桃",
+   "category": "fruit",
+   "sellPrice": 146
+  },
+  "org_starfruit": {
+   "name": "有機楊桃",
+   "category": "fruit",
+   "sellPrice": 204,
+   "organicOf": "starfruit"
+  },
+  "wax_apple": {
+   "name": "蓮霧",
+   "category": "fruit",
+   "sellPrice": 158
+  },
+  "org_wax_apple": {
+   "name": "有機蓮霧",
+   "category": "fruit",
+   "sellPrice": 221,
+   "organicOf": "wax_apple"
+  },
+  "guava_white": {
+   "name": "芭樂（白心）",
+   "category": "fruit",
+   "sellPrice": 169
+  },
+  "org_guava_white": {
+   "name": "有機芭樂（白心）",
+   "category": "fruit",
+   "sellPrice": 237,
+   "organicOf": "guava_white"
+  },
+  "guava_pink": {
+   "name": "芭樂（紅心）",
+   "category": "fruit",
+   "sellPrice": 180
+  },
+  "org_guava_pink": {
+   "name": "有機芭樂（紅心）",
+   "category": "fruit",
+   "sellPrice": 252,
+   "organicOf": "guava_pink"
+  },
+  "custard_apple": {
+   "name": "釋迦",
+   "category": "fruit",
+   "sellPrice": 192
+  },
+  "org_custard_apple": {
+   "name": "有機釋迦",
+   "category": "fruit",
+   "sellPrice": 269,
+   "organicOf": "custard_apple"
+  },
+  "fig": {
+   "name": "無花果",
+   "category": "fruit",
+   "sellPrice": 205
+  },
+  "org_fig": {
+   "name": "有機無花果",
+   "category": "fruit",
+   "sellPrice": 287,
+   "organicOf": "fig"
+  },
+  "olive": {
+   "name": "橄欖",
+   "category": "fruit",
+   "sellPrice": 220
+  },
+  "org_olive": {
+   "name": "有機橄欖",
+   "category": "fruit",
+   "sellPrice": 308,
+   "organicOf": "olive"
+  },
+  "rambutan": {
+   "name": "紅毛丹",
+   "category": "fruit",
+   "sellPrice": 237
+  },
+  "org_rambutan": {
+   "name": "有機紅毛丹",
+   "category": "fruit",
+   "sellPrice": 332,
+   "organicOf": "rambutan"
+  },
+  "jackfruit": {
+   "name": "波羅蜜",
+   "category": "fruit",
+   "sellPrice": 256
+  },
+  "org_jackfruit": {
+   "name": "有機波羅蜜",
+   "category": "fruit",
+   "sellPrice": 358,
+   "organicOf": "jackfruit"
+  },
+  "mangosteen": {
+   "name": "山竹",
+   "category": "fruit",
+   "sellPrice": 282
+  },
+  "org_mangosteen": {
+   "name": "有機山竹",
+   "category": "fruit",
+   "sellPrice": 395,
+   "organicOf": "mangosteen"
+  },
+  "cacao": {
+   "name": "可可",
+   "category": "fruit",
+   "sellPrice": 308
+  },
+  "org_cacao": {
+   "name": "有機可可",
+   "category": "fruit",
+   "sellPrice": 431,
+   "organicOf": "cacao"
+  },
+  "scallion": {
+   "name": "青蔥",
+   "category": "crop",
+   "sellPrice": 12
+  },
+  "org_scallion": {
+   "name": "有機青蔥",
+   "category": "crop",
+   "sellPrice": 17,
+   "organicOf": "scallion"
+  },
+  "garlic": {
+   "name": "大蒜",
+   "category": "crop",
+   "sellPrice": 32
+  },
+  "org_garlic": {
+   "name": "有機大蒜",
+   "category": "crop",
+   "sellPrice": 45,
+   "organicOf": "garlic"
+  },
+  "onion": {
+   "name": "洋蔥",
+   "category": "crop",
+   "sellPrice": 38
+  },
+  "org_onion": {
+   "name": "有機洋蔥",
+   "category": "crop",
+   "sellPrice": 53,
+   "organicOf": "onion"
+  },
+  "sesame": {
+   "name": "芝麻",
+   "category": "crop",
+   "sellPrice": 46
+  },
+  "org_sesame": {
+   "name": "有機芝麻",
+   "category": "crop",
+   "sellPrice": 64,
+   "organicOf": "sesame"
+  },
+  "ginger": {
+   "name": "薑",
+   "category": "crop",
+   "sellPrice": 60
+  },
+  "org_ginger": {
+   "name": "有機薑",
+   "category": "crop",
+   "sellPrice": 84,
+   "organicOf": "ginger"
+  },
+  "blueberry": {
+   "name": "藍莓",
+   "category": "crop",
+   "sellPrice": 50
+  },
+  "org_blueberry": {
+   "name": "有機藍莓",
+   "category": "crop",
+   "sellPrice": 70,
+   "organicOf": "blueberry"
+  },
+  "raspberry": {
+   "name": "覆盆子",
+   "category": "crop",
+   "sellPrice": 62
+  },
+  "org_raspberry": {
+   "name": "有機覆盆子",
+   "category": "crop",
+   "sellPrice": 87,
+   "organicOf": "raspberry"
+  },
+  "blackberry": {
+   "name": "黑莓",
+   "category": "crop",
+   "sellPrice": 76
+  },
+  "org_blackberry": {
+   "name": "有機黑莓",
+   "category": "crop",
+   "sellPrice": 106,
+   "organicOf": "blackberry"
+  },
+  "pineapple": {
+   "name": "鳳梨",
+   "category": "crop",
+   "sellPrice": 210
+  },
+  "org_pineapple": {
+   "name": "有機鳳梨",
+   "category": "crop",
+   "sellPrice": 294,
+   "organicOf": "pineapple"
+  },
+  "passion_fruit": {
+   "name": "百香果",
+   "category": "crop",
+   "sellPrice": 115
+  },
+  "org_passion_fruit": {
+   "name": "有機百香果",
+   "category": "crop",
+   "sellPrice": 161,
+   "organicOf": "passion_fruit"
+  },
+  "kiwi": {
+   "name": "奇異果",
+   "category": "crop",
+   "sellPrice": 138
+  },
+  "org_kiwi": {
+   "name": "有機奇異果",
+   "category": "crop",
+   "sellPrice": 193,
+   "organicOf": "kiwi"
+  },
+  "dragonfruit_white": {
+   "name": "火龍果（白肉）",
+   "category": "crop",
+   "sellPrice": 166
+  },
+  "org_dragonfruit_white": {
+   "name": "有機火龍果（白肉）",
+   "category": "crop",
+   "sellPrice": 232,
+   "organicOf": "dragonfruit_white"
+  },
+  "dragonfruit_red": {
+   "name": "火龍果（紅肉）",
+   "category": "crop",
+   "sellPrice": 196
+  },
+  "org_dragonfruit_red": {
+   "name": "有機火龍果（紅肉）",
+   "category": "crop",
+   "sellPrice": 274,
+   "organicOf": "dragonfruit_red"
+  },
+  "shiitake": {
+   "name": "香菇",
+   "category": "crop",
+   "sellPrice": 14
+  },
+  "org_shiitake": {
+   "name": "有機香菇",
+   "category": "crop",
+   "sellPrice": 20,
+   "organicOf": "shiitake"
+  },
+  "button_mushroom": {
+   "name": "洋菇",
+   "category": "crop",
+   "sellPrice": 8
+  },
+  "org_button_mushroom": {
+   "name": "有機洋菇",
+   "category": "crop",
+   "sellPrice": 11,
+   "organicOf": "button_mushroom"
+  },
+  "truffle": {
+   "name": "松露",
+   "category": "crop",
+   "sellPrice": 400
   }
  },
  "feedShop": {
@@ -5379,6 +6013,34 @@
    },
    "kwhPerDrop": 0.0002,
    "note": "放在河格或挖的水井旁（上下左右）；水塔低於補水線（不自動補＝100%）時先抽免費的水，抽水站不夠快或停機才用自來水；用農場電力（farmPump），沒電就停；旁邊是水井時抽井裡存的水；下雨時不抽"
+  },
+  "mushroom_room": {
+   "name": "菇菇室",
+   "size": [
+    1,
+    1
+   ],
+   "limit": 2,
+   "limitScope": "island",
+   "cost": 2500,
+   "unlockLevel": 12,
+   "buyWith": "build",
+   "sellable": true,
+   "sellRate": 0.5,
+   "storable": true,
+   "movable": true,
+   "opens": "mushroom_room",
+   "capacities": [
+    6,
+    9,
+    12
+   ],
+   "expandCosts": [
+    1200,
+    2400
+   ],
+   "art": "building_mushroom_room_<cap>_<empty|bags|growing|ready>",
+   "since": "2.71"
   }
  },
  "weatherDolls": {
@@ -8108,6 +8770,17 @@
      "icon": "ui_tab_trees"
     },
     {
+     "id": "vines",
+     "label": "爬藤",
+     "icon": "ui_tab_vines",
+     "ids": [
+      "passion_fruit",
+      "kiwi",
+      "dragonfruit_white",
+      "dragonfruit_red"
+     ]
+    },
+    {
      "id": "flowers",
      "label": "花苗",
      "icon": "ui_tab_flowers"
@@ -8149,7 +8822,8 @@
       "willow",
       "ginkgo",
       "oak",
-      "banyan"
+      "banyan",
+      "wisteria"
      ],
      "icon2725b_old": "ui_tab_deco_trees"
     },
@@ -8602,6 +9276,7 @@
       "grow_lamp_large",
       "greenhouse",
       "gh_lamp",
+      "mushroom_room",
       "sprinkler_s",
       "sprinkler_l",
       "street_lamp_classic",
@@ -9111,7 +9786,8 @@
       "sweet_potato",
       "daikon",
       "beet",
-      "taro"
+      "taro",
+      "onion"
      ]
     },
     {
@@ -9137,7 +9813,8 @@
       "cucumber",
       "bell_pepper",
       "chili",
-      "okra"
+      "okra",
+      "pineapple"
      ]
     },
     {
@@ -9152,6 +9829,16 @@
      ]
     },
     {
+     "id": "berry",
+     "label": "莓果",
+     "icon": "ui_cg_berry",
+     "ids": [
+      "blueberry",
+      "raspberry",
+      "blackberry"
+     ]
+    },
+    {
      "id": "cash",
      "label": "經濟作物",
      "icon": "ui_cg_cash",
@@ -9160,7 +9847,18 @@
       "cotton",
       "tea",
       "coffee",
-      "sunflower"
+      "sunflower",
+      "sesame"
+     ]
+    },
+    {
+     "id": "spice",
+     "label": "辛香",
+     "icon": "ui_cg_spice",
+     "ids": [
+      "scallion",
+      "garlic",
+      "ginger"
      ]
     },
     {
@@ -9177,7 +9875,8 @@
     }
    ],
    "ungrouped": [],
-   "note": "播種 → 作物分頁裡再分 9 類（照 ids 順序排）；v2.32 向日葵併入經濟作物，沒有「其他」分類"
+   "note": "播種 → 作物分頁裡再分 9 類（照 ids 順序排）；v2.32 向日葵併入經濟作物，沒有「其他」分類",
+   "note271": "v2.71：加 辛香（青蔥、大蒜、薑）、莓果（藍莓、覆盆子、黑莓）；洋蔥 根莖、芝麻 經濟作物、鳳梨 果菜；爬藤 4 種在播種「爬藤」分頁，不在作物分頁"
   },
   "worldClocks": {
    "cities": [
@@ -9610,6 +10309,15 @@
     "terrain": 80,
     "building": 300
    }
+  },
+  "itemIcons271": {
+   "fruitPrefix": "ui_fruit_",
+   "cropPrefix": "ui_crop_",
+   "note": "batch97 ui_fruit_<果樹 id>（27 種）、batch98／99 ui_crop_<作物 id>（62 種＋香菇、洋菇、松露）；有圖就用，沒有照舊用整棵樹／整格田"
+  },
+  "newCrops271": {
+   "announceOnce": true,
+   "note": "玩家 2026-12-19 16:43：等級表照規則文件；存檔等級已經超過某些新品項的解鎖等級時，第一次用新版打開跳一次「新作物上架」公告，列出現在就能種／能蓋的東西（只跳一次）"
   }
  },
  "droneWatering": {
@@ -13792,6 +14500,407 @@
     "noCoins": true,
     "desc": "完成鐵道練習場",
     "since": "2.70"
+   },
+   {
+    "id": "crop_pomelo",
+    "name": "柚子專家",
+    "group": "作物專家",
+    "stat": "crop:pomelo",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成柚子個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_starfruit",
+    "name": "楊桃專家",
+    "group": "作物專家",
+    "stat": "crop:starfruit",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成楊桃個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_wax_apple",
+    "name": "蓮霧專家",
+    "group": "作物專家",
+    "stat": "crop:wax_apple",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成蓮霧個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_guava_white",
+    "name": "芭樂（白心）專家",
+    "group": "作物專家",
+    "stat": "crop:guava_white",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成芭樂（白心）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_guava_pink",
+    "name": "芭樂（紅心）專家",
+    "group": "作物專家",
+    "stat": "crop:guava_pink",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成芭樂（紅心）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_custard_apple",
+    "name": "釋迦專家",
+    "group": "作物專家",
+    "stat": "crop:custard_apple",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成釋迦個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_fig",
+    "name": "無花果專家",
+    "group": "作物專家",
+    "stat": "crop:fig",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成無花果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_olive",
+    "name": "橄欖專家",
+    "group": "作物專家",
+    "stat": "crop:olive",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成橄欖個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_rambutan",
+    "name": "紅毛丹專家",
+    "group": "作物專家",
+    "stat": "crop:rambutan",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成紅毛丹個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_jackfruit",
+    "name": "波羅蜜專家",
+    "group": "作物專家",
+    "stat": "crop:jackfruit",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成波羅蜜個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_mangosteen",
+    "name": "山竹專家",
+    "group": "作物專家",
+    "stat": "crop:mangosteen",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成山竹個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_cacao",
+    "name": "可可專家",
+    "group": "作物專家",
+    "stat": "crop:cacao",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成可可個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_scallion",
+    "name": "青蔥專家",
+    "group": "作物專家",
+    "stat": "crop:scallion",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成青蔥個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_garlic",
+    "name": "大蒜專家",
+    "group": "作物專家",
+    "stat": "crop:garlic",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成大蒜個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_onion",
+    "name": "洋蔥專家",
+    "group": "作物專家",
+    "stat": "crop:onion",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成洋蔥個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_sesame",
+    "name": "芝麻專家",
+    "group": "作物專家",
+    "stat": "crop:sesame",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成芝麻個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_ginger",
+    "name": "薑專家",
+    "group": "作物專家",
+    "stat": "crop:ginger",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成薑個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_blueberry",
+    "name": "藍莓專家",
+    "group": "作物專家",
+    "stat": "crop:blueberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成藍莓個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_raspberry",
+    "name": "覆盆子專家",
+    "group": "作物專家",
+    "stat": "crop:raspberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成覆盆子個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_blackberry",
+    "name": "黑莓專家",
+    "group": "作物專家",
+    "stat": "crop:blackberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成黑莓個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_pineapple",
+    "name": "鳳梨專家",
+    "group": "作物專家",
+    "stat": "crop:pineapple",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成鳳梨個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_passion_fruit",
+    "name": "百香果專家",
+    "group": "作物專家",
+    "stat": "crop:passion_fruit",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成百香果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_kiwi",
+    "name": "奇異果專家",
+    "group": "作物專家",
+    "stat": "crop:kiwi",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成奇異果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_dragonfruit_white",
+    "name": "火龍果（白肉）專家",
+    "group": "作物專家",
+    "stat": "crop:dragonfruit_white",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成火龍果（白肉）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_dragonfruit_red",
+    "name": "火龍果（紅肉）專家",
+    "group": "作物專家",
+    "stat": "crop:dragonfruit_red",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成火龍果（紅肉）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_shiitake",
+    "name": "香菇專家",
+    "group": "作物專家",
+    "stat": "crop:shiitake",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成香菇個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_button_mushroom",
+    "name": "洋菇專家",
+    "group": "作物專家",
+    "stat": "crop:button_mushroom",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成洋菇個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_truffle",
+    "name": "松露專家",
+    "group": "作物專家",
+    "stat": "crop:truffle",
+    "tiers": [
+     5,
+     25,
+     100,
+     250
+    ],
+    "desc": "累計收成松露個數",
+    "since": "2.71"
+   },
+   {
+    "id": "truffle_hunter",
+    "name": "松露獵人",
+    "group": "作物專家",
+    "stat": "truffleFirst",
+    "tiers": null,
+    "desc": "第一次在橡樹下撿到松露",
+    "since": "2.71"
    }
   ],
   "badgeSources227": {
@@ -18338,5 +19447,69 @@
    "setToday": "今天日落",
    "forecast": "天氣預報"
   }
+ },
+ "mushrooms271": {
+  "note": "菇菇包在菇菇室面板買、直接放進去；一包出菇 3 次，每次熟了點菇菇室收；出完變廢菇包自動送堆肥（有堆肥桶算材料，沒有就丟掉）。菇菇室不怕雨雪龍捲風、晚上照長，每包每次出菇從水塔拿 2 滴，沒水就停。",
+  "bags": {
+   "mbag_shiitake": {
+    "name": "香菇包",
+    "unlockLevel": 12,
+    "cost": 30,
+    "flushSeconds": 5400,
+    "perFlush": 2,
+    "flushes": 3,
+    "item": "shiitake",
+    "art": "ui_mbag_shiitake"
+   },
+   "mbag_button": {
+    "name": "洋菇包",
+    "unlockLevel": 14,
+    "cost": 24,
+    "flushSeconds": 3600,
+    "perFlush": 3,
+    "flushes": 3,
+    "item": "button_mushroom",
+    "art": "ui_mbag_button"
+   }
+  },
+  "spentArt": "ui_mbag_spent",
+  "waterPerFlush": 2
+ },
+ "truffle271": {
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "dailyChancePerOak": 0.03,
+  "dogBonus": 0.03,
+  "pigBonus": 0.02,
+  "expireDays": 3,
+  "item": "truffle",
+  "xp": 100,
+  "badge": "truffle_hunter",
+  "art": "item_truffle",
+  "note": "10 月～隔年 2 月，每棵橡樹每天 3% 在樹下冒 1 顆（不說明，地上閃光）；農場有狗 +3%（狗走過去聞）、有豬再 +2%；點一下撿起來；3 天沒撿就不見；第一次撿到跳「松露獵人」，圖鑑記錄撿過幾顆"
+ },
+ "wisteria271": {
+  "bloomMonths": [
+   3,
+   4
+  ],
+  "bareMonths": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "nectarWhenBloom": true,
+  "art": {
+   "bloom": "deco_wisteria_bloom",
+   "leaf": "deco_wisteria_leaf",
+   "bare": "deco_wisteria_bare"
+  },
+  "note": "3～4 月開花（花串會晃，算蜜源）、5～10 月綠葉、11～2 月只剩藤；積雪照樹的做法即時加"
  }
 }
