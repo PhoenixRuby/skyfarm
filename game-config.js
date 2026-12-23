@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.17",
+  "configVersion": "2.72.18",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
