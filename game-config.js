@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.14",
+  "configVersion": "2.72.17",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -11605,7 +11605,8 @@ window.GAME_CONFIG = {
    "harvest": "採收",
    "cancel": "先不要",
    "warn": "按「採收」會同時移除這格還沒羽化成蝴蝶的 {list}，共 {n} 隻。",
-   "note": "用收成點到有卵／幼蟲／蛹的成熟作物，先跳蝴蝶面板（生長狀況）＋採收按鈕＋警告，不直接收成"
+   "note": "用收成點到有卵／幼蟲／蛹的成熟作物，先跳蝴蝶面板（生長狀況）＋採收按鈕＋警告，不直接收成",
+   "skipped": "有 {n} 格有蝴蝶沒收。要收的話，單獨點那一格"
   }
  },
  "coinLog": {
