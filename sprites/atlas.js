@@ -99890,6 +99890,30 @@ window.GAME_ATLAS = {
         0,
         0
       ]
+    },
+    "ui_cust_meatshop": {
+      "file": "ui_cust_meatshop.png",
+      "frames": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_cust_seafood": {
+      "file": "ui_cust_seafood.png",
+      "frames": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
     }
   }
 };
