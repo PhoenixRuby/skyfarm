@@ -878,7 +878,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "tree_lemon_sapling_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -892,7 +892,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_lemon_grown_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -906,7 +906,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_lemon_fruiting_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -920,7 +920,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_lemon_dry_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -934,7 +934,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_lemon_harvest_drop": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -948,7 +948,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_papaya_sapling_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -962,7 +962,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_papaya_grown_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -976,7 +976,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_papaya_fruiting_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -990,7 +990,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_papaya_dry_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1004,7 +1004,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_papaya_harvest_drop": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1018,7 +1018,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_mango_sapling_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1032,7 +1032,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_mango_grown_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1046,7 +1046,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_mango_fruiting_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1060,7 +1060,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_mango_dry_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1074,7 +1074,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_mango_harvest_drop": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1088,7 +1088,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_banana_sapling_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1102,7 +1102,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_banana_grown_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1116,7 +1116,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_banana_fruiting_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1130,7 +1130,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_banana_dry_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1144,7 +1144,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_banana_harvest_drop": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1158,7 +1158,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_apple_sapling_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1172,7 +1172,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_apple_grown_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1186,7 +1186,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_apple_fruiting_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1200,7 +1200,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_apple_dry_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -1214,7 +1214,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_apple_harvest_drop": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -2204,7 +2204,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "water_pond_m00_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2218,7 +2218,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "water_pond_m01_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2232,7 +2232,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "water_pond_m02_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2246,7 +2246,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "water_pond_m03_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2260,7 +2260,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "water_pond_m04_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2274,7 +2274,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "water_pond_m05_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2288,7 +2288,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "water_pond_m06_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2302,7 +2302,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "water_pond_m07_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2316,7 +2316,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "water_pond_m08_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2330,7 +2330,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "water_pond_m09_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2344,7 +2344,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "water_pond_m10_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2358,7 +2358,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "water_pond_m11_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2372,7 +2372,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "water_pond_m12_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2386,7 +2386,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "water_pond_m13_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2400,7 +2400,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "water_pond_m14_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2414,7 +2414,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "water_pond_m15_ripple": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2428,7 +2428,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "water_fishpool_m00_ripple": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2442,7 +2442,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "water_fishpool_m01_ripple": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2456,7 +2456,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "water_fishpool_m02_ripple": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2470,7 +2470,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "water_fishpool_m03_ripple": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2484,7 +2484,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "water_fishpool_m04_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2498,7 +2498,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "water_fishpool_m05_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2512,7 +2512,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "water_fishpool_m06_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2526,7 +2526,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "water_fishpool_m07_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2540,7 +2540,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "water_fishpool_m08_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2554,7 +2554,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "water_fishpool_m09_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2568,7 +2568,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "water_fishpool_m10_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2582,7 +2582,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "water_fishpool_m11_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2596,7 +2596,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "water_fishpool_m12_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2610,7 +2610,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "water_fishpool_m13_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2624,7 +2624,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "water_fishpool_m14_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2638,7 +2638,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "water_fishpool_m15_ripple": {
-      "file": "sheet_591.png",
+      "file": "sheet_592.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2722,7 +2722,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "robot_feeder_move": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2733,10 +2733,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "robot_feeder_work": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -2747,7 +2747,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "weather_rain_fall": {
       "file": "weather_rain_fall.png",
@@ -3810,7 +3810,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "utility_water_meter_off": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -3824,7 +3824,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "utility_water_meter_on": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 4,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -3838,7 +3838,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "utility_pole_off": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -3852,7 +3852,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "utility_pole_on": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -3866,7 +3866,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "weed_a_sway": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -3880,7 +3880,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "weed_b_sway": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -3894,7 +3894,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "weed_c_sway": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -4112,7 +4112,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "utility_water_meter_idle": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -4438,7 +4438,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "robot_feeder_rest": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 96,
@@ -4449,7 +4449,7 @@ window.GAME_ATLAS = {
         72
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "ui_tool_move": {
       "file": "ui_tool_move.png",
@@ -4511,10 +4511,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "rooster_crow": {
-      "file": "sheet_511.png",
+      "file": "sheet_512.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4525,7 +4525,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "sky_starry": {
       "file": "sky_starry.jpg",
@@ -4708,7 +4708,7 @@ window.GAME_ATLAS = {
       ]
     },
     "road_gravel_m00": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4719,10 +4719,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m01": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4733,10 +4733,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m02": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4747,10 +4747,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m03": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4761,10 +4761,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m04": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4775,10 +4775,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m05": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4789,7 +4789,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 896
+      "sy": 512
     },
     "road_gravel_m06": {
       "file": "sheet_506.png",
@@ -4803,7 +4803,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m07": {
       "file": "sheet_506.png",
@@ -4817,7 +4817,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m08": {
       "file": "sheet_506.png",
@@ -4831,7 +4831,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m09": {
       "file": "sheet_506.png",
@@ -4845,7 +4845,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m10": {
       "file": "sheet_506.png",
@@ -4859,7 +4859,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m11": {
       "file": "sheet_506.png",
@@ -4873,7 +4873,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m12": {
       "file": "sheet_506.png",
@@ -4887,7 +4887,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m13": {
       "file": "sheet_506.png",
@@ -4901,7 +4901,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 0
+      "sy": 640
     },
     "road_gravel_m14": {
       "file": "sheet_506.png",
@@ -4915,7 +4915,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "road_gravel_m15": {
       "file": "sheet_506.png",
@@ -4929,10 +4929,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 128
+      "sy": 768
     },
     "road_dirt_m00": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4943,10 +4943,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m01": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4957,10 +4957,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m02": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4971,10 +4971,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m03": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4985,10 +4985,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m04": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -4999,10 +4999,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m05": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5013,10 +5013,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 640
+      "sy": 256
     },
     "road_dirt_m06": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5027,10 +5027,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m07": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5041,10 +5041,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m08": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5055,10 +5055,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m09": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5069,10 +5069,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m10": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5083,10 +5083,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m11": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5097,10 +5097,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m12": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5111,10 +5111,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m13": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5125,10 +5125,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 768
+      "sy": 384
     },
     "road_dirt_m14": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5139,10 +5139,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "road_dirt_m15": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5153,7 +5153,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 896
+      "sy": 512
     },
     "road_stone_m00": {
       "file": "sheet_506.png",
@@ -5167,7 +5167,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m01": {
       "file": "sheet_506.png",
@@ -5181,7 +5181,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m02": {
       "file": "sheet_506.png",
@@ -5195,7 +5195,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m03": {
       "file": "sheet_506.png",
@@ -5209,7 +5209,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m04": {
       "file": "sheet_506.png",
@@ -5223,7 +5223,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m05": {
       "file": "sheet_506.png",
@@ -5237,7 +5237,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 128
+      "sy": 768
     },
     "road_stone_m06": {
       "file": "sheet_506.png",
@@ -5251,7 +5251,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m07": {
       "file": "sheet_506.png",
@@ -5265,7 +5265,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m08": {
       "file": "sheet_506.png",
@@ -5279,7 +5279,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m09": {
       "file": "sheet_506.png",
@@ -5293,7 +5293,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m10": {
       "file": "sheet_506.png",
@@ -5307,7 +5307,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m11": {
       "file": "sheet_506.png",
@@ -5321,7 +5321,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m12": {
       "file": "sheet_506.png",
@@ -5335,7 +5335,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m13": {
       "file": "sheet_506.png",
@@ -5349,10 +5349,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 256
+      "sy": 896
     },
     "road_stone_m14": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5363,10 +5363,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "road_stone_m15": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5377,7 +5377,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "road_asphalt_m00": {
       "file": "sheet_505.png",
@@ -5391,7 +5391,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m01": {
       "file": "sheet_505.png",
@@ -5405,7 +5405,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m02": {
       "file": "sheet_505.png",
@@ -5419,7 +5419,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m03": {
       "file": "sheet_505.png",
@@ -5433,7 +5433,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m04": {
       "file": "sheet_505.png",
@@ -5447,7 +5447,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m05": {
       "file": "sheet_505.png",
@@ -5461,7 +5461,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 128
+      "sy": 768
     },
     "road_asphalt_m06": {
       "file": "sheet_505.png",
@@ -5475,7 +5475,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m07": {
       "file": "sheet_505.png",
@@ -5489,7 +5489,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m08": {
       "file": "sheet_505.png",
@@ -5503,7 +5503,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m09": {
       "file": "sheet_505.png",
@@ -5517,7 +5517,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m10": {
       "file": "sheet_505.png",
@@ -5531,7 +5531,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m11": {
       "file": "sheet_505.png",
@@ -5545,7 +5545,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m12": {
       "file": "sheet_505.png",
@@ -5559,7 +5559,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m13": {
       "file": "sheet_505.png",
@@ -5573,10 +5573,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 256
+      "sy": 896
     },
     "road_asphalt_m14": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5587,10 +5587,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "road_asphalt_m15": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5601,10 +5601,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m00": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5615,10 +5615,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m01": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5629,10 +5629,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m02": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5643,10 +5643,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m03": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5657,10 +5657,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m04": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5671,10 +5671,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m05": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5685,10 +5685,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "road_boardwalk_m06": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5699,10 +5699,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m07": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5713,10 +5713,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m08": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5727,10 +5727,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m09": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5741,10 +5741,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m10": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5755,10 +5755,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m11": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5769,10 +5769,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m12": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5783,10 +5783,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m13": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5797,10 +5797,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 512
+      "sy": 128
     },
     "road_boardwalk_m14": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5811,10 +5811,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "road_boardwalk_m15": {
-      "file": "sheet_505.png",
+      "file": "sheet_506.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -5825,7 +5825,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 640
+      "sy": 256
     },
     "ui_weather_snow": {
       "file": "ui_weather_snow.png",
@@ -6010,7 +6010,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "weed_ball_roll": {
-      "file": "sheet_592.png",
+      "file": "sheet_593.png",
       "frames": 4,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -6133,10 +6133,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 864
     },
     "robot_snow_work": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -6147,10 +6147,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "robot_snow_rest": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 96,
@@ -6161,10 +6161,10 @@ window.GAME_ATLAS = {
         72
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_sweeper_move": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 64,
@@ -6175,10 +6175,10 @@ window.GAME_ATLAS = {
         48
       ],
       "sx": 0,
-      "sy": 608
+      "sy": 224
     },
     "robot_sweeper_rest": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 64,
@@ -6189,7 +6189,7 @@ window.GAME_ATLAS = {
         48
       ],
       "sx": 0,
-      "sy": 672
+      "sy": 288
     },
     "building_sweeper_dock_idle": {
       "file": "sheet_134.png",
@@ -6360,7 +6360,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "poop_a": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -6371,10 +6371,10 @@ window.GAME_ATLAS = {
         48
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "poop_b": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -6385,10 +6385,10 @@ window.GAME_ATLAS = {
         48
       ],
       "sx": 576,
-      "sy": 768
+      "sy": 384
     },
     "poop_c": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -6399,7 +6399,7 @@ window.GAME_ATLAS = {
         48
       ],
       "sx": 640,
-      "sy": 768
+      "sy": 384
     },
     "machine_compost_bin_idle": {
       "file": "sheet_203.png",
@@ -6430,7 +6430,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "robot_poop_move": {
-      "file": "sheet_509.png",
+      "file": "sheet_510.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -6441,10 +6441,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "robot_poop_work": {
-      "file": "sheet_509.png",
+      "file": "sheet_510.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -6455,10 +6455,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_poop_rest": {
-      "file": "sheet_509.png",
+      "file": "sheet_510.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 96,
@@ -6469,7 +6469,7 @@ window.GAME_ATLAS = {
         72
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "greenhouse_m00": {
       "file": "sheet_200.png",
@@ -7316,7 +7316,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "robot_honey_fly": {
-      "file": "sheet_507.png",
+      "file": "sheet_508.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7327,10 +7327,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_honey_work": {
-      "file": "sheet_507.png",
+      "file": "sheet_508.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7341,10 +7341,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "robot_honey_rest": {
-      "file": "sheet_507.png",
+      "file": "sheet_508.png",
       "frames": 6,
       "frameWidth": 96,
       "frameHeight": 96,
@@ -7355,7 +7355,7 @@ window.GAME_ATLAS = {
         72
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_beehive": {
       "file": "ui_beehive.png",
@@ -7558,7 +7558,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "robot_wellbot_move": {
-      "file": "sheet_511.png",
+      "file": "sheet_512.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7569,7 +7569,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_wellbot_carry": {
       "file": "sheet_511.png",
@@ -7583,10 +7583,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 864
     },
     "robot_wellbot_fill": {
-      "file": "sheet_511.png",
+      "file": "sheet_512.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7597,10 +7597,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "robot_wellbot_pour": {
-      "file": "sheet_511.png",
+      "file": "sheet_512.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7611,10 +7611,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "robot_wellbot_rest": {
-      "file": "sheet_511.png",
+      "file": "sheet_512.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -7625,7 +7625,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "device_solar_day": {
       "file": "sheet_168.png",
@@ -8460,7 +8460,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "tree_orange_sapling_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8474,7 +8474,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_orange_grown_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8488,7 +8488,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_orange_fruiting_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8502,7 +8502,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_orange_dry_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8516,7 +8516,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_orange_harvest_drop": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8530,7 +8530,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_peach_sapling_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8544,7 +8544,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_peach_grown_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8558,7 +8558,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_peach_fruiting_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8572,7 +8572,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_peach_dry_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8586,7 +8586,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_peach_harvest_drop": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8600,7 +8600,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_peach_bloom_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8614,7 +8614,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_persimmon_sapling_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8628,7 +8628,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_persimmon_grown_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8642,7 +8642,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_persimmon_fruiting_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8656,7 +8656,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_persimmon_dry_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8670,7 +8670,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_persimmon_harvest_drop": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8684,7 +8684,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_lychee_sapling_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8698,7 +8698,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_lychee_grown_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8712,7 +8712,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_lychee_fruiting_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8726,7 +8726,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_lychee_dry_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8740,7 +8740,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_lychee_harvest_drop": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8754,7 +8754,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_longan_sapling_sway": {
-      "file": "sheet_545.png",
+      "file": "sheet_546.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8768,7 +8768,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_longan_grown_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8782,7 +8782,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_longan_fruiting_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8796,7 +8796,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_longan_dry_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8810,7 +8810,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_longan_harvest_drop": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8824,7 +8824,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_pear_sapling_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8838,7 +8838,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_pear_grown_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8852,7 +8852,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_pear_fruiting_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8866,7 +8866,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_pear_dry_sway": {
-      "file": "sheet_548.png",
+      "file": "sheet_549.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8880,7 +8880,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_pear_harvest_drop": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8894,7 +8894,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_coconut_sapling_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8908,7 +8908,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_coconut_grown_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8922,7 +8922,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_coconut_fruiting_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8936,7 +8936,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_coconut_dry_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8950,7 +8950,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_coconut_harvest_drop": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8964,7 +8964,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_cherry_sapling_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8978,7 +8978,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_cherry_grown_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -8992,7 +8992,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_cherry_fruiting_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9006,7 +9006,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_cherry_dry_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9020,7 +9020,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_cherry_harvest_drop": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9034,7 +9034,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_cherry_bloom_sway": {
-      "file": "sheet_540.png",
+      "file": "sheet_541.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9048,7 +9048,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_avocado_sapling_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9062,7 +9062,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_avocado_grown_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9076,7 +9076,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_avocado_fruiting_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9090,7 +9090,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_avocado_dry_sway": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9104,7 +9104,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_avocado_harvest_drop": {
-      "file": "sheet_538.png",
+      "file": "sheet_539.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9118,7 +9118,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_grape_sapling_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9132,7 +9132,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_grape_grown_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9146,7 +9146,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_grape_fruiting_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9160,7 +9160,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_grape_dry_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9174,7 +9174,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_grape_harvest_drop": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9188,7 +9188,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_persimmon_grown_autumn_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9202,7 +9202,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_persimmon_fruiting_autumn_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -9956,7 +9956,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "truck_garbage_fly": {
-      "file": "sheet_568.png",
+      "file": "sheet_569.png",
       "frames": 4,
       "frameWidth": 192,
       "frameHeight": 192,
@@ -9970,7 +9970,7 @@ window.GAME_ATLAS = {
       "sy": 460
     },
     "robot_collector_garbage": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -9981,10 +9981,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "truck_recycle_fly": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 4,
       "frameWidth": 192,
       "frameHeight": 192,
@@ -9998,7 +9998,7 @@ window.GAME_ATLAS = {
       "sy": 460
     },
     "robot_collector_recycle": {
-      "file": "sheet_506.png",
+      "file": "sheet_507.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -10009,10 +10009,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_trashbot_move": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -10023,10 +10023,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 864
+      "sy": 480
     },
     "robot_trashbot_carry": {
-      "file": "sheet_510.png",
+      "file": "sheet_511.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -10037,7 +10037,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 736
+      "sy": 352
     },
     "robot_trashbot_work": {
       "file": "sheet_511.png",
@@ -10051,7 +10051,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 736
     },
     "robot_trashbot_rest": {
       "file": "sheet_511.png",
@@ -10065,10 +10065,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 608
     },
     "robot_recyclebot_move": {
-      "file": "sheet_509.png",
+      "file": "sheet_510.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -10079,10 +10079,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 864
+      "sy": 480
     },
     "robot_recyclebot_carry": {
-      "file": "sheet_509.png",
+      "file": "sheet_510.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -10093,7 +10093,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 736
+      "sy": 352
     },
     "robot_recyclebot_work": {
       "file": "sheet_510.png",
@@ -10107,7 +10107,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 736
     },
     "robot_recyclebot_rest": {
       "file": "sheet_510.png",
@@ -10121,7 +10121,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 608
     },
     "fx_solar_dust": {
       "file": "sheet_200.png",
@@ -10478,7 +10478,7 @@ window.GAME_ATLAS = {
       ]
     },
     "truckpad_sw": {
-      "file": "sheet_588.png",
+      "file": "sheet_589.png",
       "frames": 1,
       "frameWidth": 1040,
       "frameHeight": 880,
@@ -10493,7 +10493,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truckpad_se": {
-      "file": "sheet_587.png",
+      "file": "sheet_588.png",
       "frames": 1,
       "frameWidth": 1040,
       "frameHeight": 880,
@@ -10508,21 +10508,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truckpad_ne": {
-      "file": "sheet_585.png",
-      "frames": 1,
-      "frameWidth": 1040,
-      "frameHeight": 880,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        520,
-        400
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truckpad_nw": {
       "file": "sheet_586.png",
       "frames": 1,
       "frameWidth": 1040,
@@ -10537,8 +10522,23 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truckpad_nw": {
+      "file": "sheet_587.png",
+      "frames": 1,
+      "frameWidth": 1040,
+      "frameHeight": 880,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        520,
+        400
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_garbage_sw": {
-      "file": "sheet_567.png",
+      "file": "sheet_568.png",
       "frames": 11,
       "frameWidth": 440,
       "frameHeight": 380,
@@ -10553,7 +10553,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_se": {
-      "file": "sheet_566.png",
+      "file": "sheet_567.png",
       "frames": 11,
       "frameWidth": 440,
       "frameHeight": 380,
@@ -10568,21 +10568,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_ne": {
-      "file": "sheet_564.png",
-      "frames": 11,
-      "frameWidth": 440,
-      "frameHeight": 380,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        220,
-        250
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_garbage_nw": {
       "file": "sheet_565.png",
       "frames": 11,
       "frameWidth": 440,
@@ -10597,8 +10582,23 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_garbage_nw": {
+      "file": "sheet_566.png",
+      "frames": 11,
+      "frameWidth": 440,
+      "frameHeight": 380,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        220,
+        250
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_recycle_sw": {
-      "file": "sheet_584.png",
+      "file": "sheet_585.png",
       "frames": 11,
       "frameWidth": 440,
       "frameHeight": 380,
@@ -10613,7 +10613,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_se": {
-      "file": "sheet_583.png",
+      "file": "sheet_584.png",
       "frames": 11,
       "frameWidth": 440,
       "frameHeight": 380,
@@ -10628,21 +10628,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_ne": {
-      "file": "sheet_581.png",
-      "frames": 11,
-      "frameWidth": 440,
-      "frameHeight": 380,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        220,
-        250
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_recycle_nw": {
       "file": "sheet_582.png",
       "frames": 11,
       "frameWidth": 440,
@@ -10657,8 +10642,23 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_recycle_nw": {
+      "file": "sheet_583.png",
+      "frames": 11,
+      "frameWidth": 440,
+      "frameHeight": 380,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        220,
+        250
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "pet_shiba_adult_idle": {
-      "file": "sheet_417.png",
+      "file": "sheet_414.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10670,7 +10670,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_shiba_adult_walk": {
       "file": "sheet_413.png",
@@ -10703,7 +10703,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shiba_adult_sleep": {
-      "file": "sheet_417.png",
+      "file": "sheet_414.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10715,10 +10715,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_shiba_young_idle": {
-      "file": "sheet_417.png",
+      "file": "sheet_420.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10730,10 +10730,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_shiba_young_walk": {
-      "file": "sheet_415.png",
+      "file": "sheet_416.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10748,7 +10748,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shiba_young_play": {
-      "file": "sheet_414.png",
+      "file": "sheet_415.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10763,7 +10763,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shiba_young_sleep": {
-      "file": "sheet_417.png",
+      "file": "sheet_420.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10775,7 +10775,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_shiba": {
       "file": "ui_pet_shiba.png",
@@ -10796,7 +10796,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_maltese_adult_idle": {
-      "file": "sheet_345.png",
+      "file": "sheet_342.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10808,7 +10808,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_maltese_adult_walk": {
       "file": "sheet_341.png",
@@ -10841,7 +10841,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_maltese_adult_sleep": {
-      "file": "sheet_345.png",
+      "file": "sheet_342.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10853,10 +10853,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_maltese_young_idle": {
-      "file": "sheet_345.png",
+      "file": "sheet_348.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10868,10 +10868,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_maltese_young_walk": {
-      "file": "sheet_343.png",
+      "file": "sheet_344.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10886,7 +10886,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_maltese_young_play": {
-      "file": "sheet_342.png",
+      "file": "sheet_343.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10901,7 +10901,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_maltese_young_sleep": {
-      "file": "sheet_345.png",
+      "file": "sheet_348.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10913,7 +10913,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_maltese": {
       "file": "ui_pet_maltese.png",
@@ -10934,7 +10934,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_pomeranian_adult_idle": {
-      "file": "sheet_369.png",
+      "file": "sheet_366.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10946,7 +10946,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_pomeranian_adult_walk": {
       "file": "sheet_365.png",
@@ -10979,7 +10979,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pomeranian_adult_sleep": {
-      "file": "sheet_369.png",
+      "file": "sheet_366.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -10991,10 +10991,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_pomeranian_young_idle": {
-      "file": "sheet_369.png",
+      "file": "sheet_372.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11006,10 +11006,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_pomeranian_young_walk": {
-      "file": "sheet_367.png",
+      "file": "sheet_368.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11024,7 +11024,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pomeranian_young_play": {
-      "file": "sheet_366.png",
+      "file": "sheet_367.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11039,7 +11039,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pomeranian_young_sleep": {
-      "file": "sheet_369.png",
+      "file": "sheet_372.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11051,7 +11051,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_pomeranian": {
       "file": "ui_pet_pomeranian.png",
@@ -11072,7 +11072,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_corgi_adult_idle": {
-      "file": "sheet_297.png",
+      "file": "sheet_300.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11084,7 +11084,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_corgi_adult_walk": {
       "file": "sheet_298.png",
@@ -11102,7 +11102,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_corgi_adult_run": {
-      "file": "sheet_296.png",
+      "file": "sheet_297.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11117,7 +11117,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_corgi_adult_sleep": {
-      "file": "sheet_303.png",
+      "file": "sheet_300.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11129,10 +11129,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_corgi_young_idle": {
-      "file": "sheet_303.png",
+      "file": "sheet_300.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11144,10 +11144,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_corgi_young_walk": {
-      "file": "sheet_300.png",
+      "file": "sheet_301.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11177,7 +11177,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_corgi_young_sleep": {
-      "file": "sheet_303.png",
+      "file": "sheet_306.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11189,7 +11189,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_corgi": {
       "file": "ui_pet_corgi.png",
@@ -11210,7 +11210,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_border_adult_idle": {
-      "file": "sheet_267.png",
+      "file": "sheet_264.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11222,10 +11222,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_border_adult_walk": {
-      "file": "sheet_264.png",
+      "file": "sheet_265.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11255,7 +11255,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_border_adult_sleep": {
-      "file": "sheet_267.png",
+      "file": "sheet_270.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11267,10 +11267,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_border_young_idle": {
-      "file": "sheet_267.png",
+      "file": "sheet_270.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11282,10 +11282,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_border_young_walk": {
-      "file": "sheet_266.png",
+      "file": "sheet_267.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11300,7 +11300,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_border_young_play": {
-      "file": "sheet_265.png",
+      "file": "sheet_266.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11315,7 +11315,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_border_young_sleep": {
-      "file": "sheet_267.png",
+      "file": "sheet_270.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11327,7 +11327,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_border": {
       "file": "ui_pet_border.png",
@@ -11348,7 +11348,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_dachshund_adult_idle": {
-      "file": "sheet_303.png",
+      "file": "sheet_306.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11360,10 +11360,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_dachshund_adult_walk": {
-      "file": "sheet_302.png",
+      "file": "sheet_303.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11378,7 +11378,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dachshund_adult_run": {
-      "file": "sheet_301.png",
+      "file": "sheet_302.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11393,7 +11393,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dachshund_adult_sleep": {
-      "file": "sheet_303.png",
+      "file": "sheet_306.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11405,10 +11405,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_dachshund_young_idle": {
-      "file": "sheet_309.png",
+      "file": "sheet_306.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11420,7 +11420,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_dachshund_young_walk": {
       "file": "sheet_305.png",
@@ -11453,7 +11453,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dachshund_young_sleep": {
-      "file": "sheet_309.png",
+      "file": "sheet_306.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11465,7 +11465,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_dachshund": {
       "file": "ui_pet_dachshund.png",
@@ -11486,7 +11486,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_poodle_adult_idle": {
-      "file": "sheet_369.png",
+      "file": "sheet_372.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11498,7 +11498,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_poodle_adult_walk": {
       "file": "sheet_370.png",
@@ -11516,7 +11516,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_poodle_adult_run": {
-      "file": "sheet_368.png",
+      "file": "sheet_369.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11531,7 +11531,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_poodle_adult_sleep": {
-      "file": "sheet_375.png",
+      "file": "sheet_372.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11543,10 +11543,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_poodle_young_idle": {
-      "file": "sheet_375.png",
+      "file": "sheet_372.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11558,10 +11558,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_poodle_young_walk": {
-      "file": "sheet_372.png",
+      "file": "sheet_373.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11591,7 +11591,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_poodle_young_sleep": {
-      "file": "sheet_375.png",
+      "file": "sheet_378.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11603,7 +11603,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_poodle": {
       "file": "ui_pet_poodle.png",
@@ -11624,7 +11624,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_labrador_adult_idle": {
-      "file": "sheet_327.png",
+      "file": "sheet_330.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11636,10 +11636,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_labrador_adult_walk": {
-      "file": "sheet_326.png",
+      "file": "sheet_327.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11654,7 +11654,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_labrador_adult_run": {
-      "file": "sheet_325.png",
+      "file": "sheet_326.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11669,7 +11669,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_labrador_adult_sleep": {
-      "file": "sheet_327.png",
+      "file": "sheet_330.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11681,10 +11681,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_labrador_young_idle": {
-      "file": "sheet_333.png",
+      "file": "sheet_330.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11696,7 +11696,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_labrador_young_walk": {
       "file": "sheet_329.png",
@@ -11729,7 +11729,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_labrador_young_sleep": {
-      "file": "sheet_333.png",
+      "file": "sheet_330.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11741,7 +11741,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_labrador": {
       "file": "ui_pet_labrador.png",
@@ -11762,7 +11762,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_bulldog_adult_idle": {
-      "file": "sheet_273.png",
+      "file": "sheet_276.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11774,7 +11774,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_bulldog_adult_walk": {
       "file": "sheet_274.png",
@@ -11792,7 +11792,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bulldog_adult_run": {
-      "file": "sheet_272.png",
+      "file": "sheet_273.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11807,7 +11807,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bulldog_adult_sleep": {
-      "file": "sheet_279.png",
+      "file": "sheet_276.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11819,10 +11819,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_bulldog_young_idle": {
-      "file": "sheet_279.png",
+      "file": "sheet_276.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11834,10 +11834,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_bulldog_young_walk": {
-      "file": "sheet_276.png",
+      "file": "sheet_277.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11867,7 +11867,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bulldog_young_sleep": {
-      "file": "sheet_279.png",
+      "file": "sheet_282.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11879,7 +11879,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_bulldog": {
       "file": "ui_pet_bulldog.png",
@@ -11900,7 +11900,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_husky_adult_idle": {
-      "file": "sheet_321.png",
+      "file": "sheet_324.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11912,7 +11912,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_husky_adult_walk": {
       "file": "sheet_322.png",
@@ -11930,7 +11930,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_husky_adult_run": {
-      "file": "sheet_320.png",
+      "file": "sheet_321.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11945,7 +11945,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_husky_adult_sleep": {
-      "file": "sheet_327.png",
+      "file": "sheet_324.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11957,10 +11957,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_husky_young_idle": {
-      "file": "sheet_327.png",
+      "file": "sheet_324.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -11972,10 +11972,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_husky_young_walk": {
-      "file": "sheet_324.png",
+      "file": "sheet_325.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12005,7 +12005,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_husky_young_sleep": {
-      "file": "sheet_327.png",
+      "file": "sheet_330.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12017,7 +12017,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_husky": {
       "file": "ui_pet_husky.png",
@@ -12038,7 +12038,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_golden_adult_idle": {
-      "file": "sheet_321.png",
+      "file": "sheet_318.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12050,7 +12050,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_golden_adult_walk": {
       "file": "sheet_317.png",
@@ -12083,7 +12083,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_golden_adult_sleep": {
-      "file": "sheet_321.png",
+      "file": "sheet_318.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12095,10 +12095,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_golden_young_idle": {
-      "file": "sheet_321.png",
+      "file": "sheet_324.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12110,10 +12110,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_golden_young_walk": {
-      "file": "sheet_319.png",
+      "file": "sheet_320.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12128,7 +12128,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_golden_young_play": {
-      "file": "sheet_318.png",
+      "file": "sheet_319.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12143,7 +12143,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_golden_young_sleep": {
-      "file": "sheet_321.png",
+      "file": "sheet_324.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12155,7 +12155,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_golden": {
       "file": "ui_pet_golden.png",
@@ -12176,7 +12176,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_black_adult_idle": {
-      "file": "sheet_261.png",
+      "file": "sheet_264.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12188,10 +12188,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_black_adult_walk": {
-      "file": "sheet_259.png",
+      "file": "sheet_260.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12206,7 +12206,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_black_adult_run": {
-      "file": "sheet_258.png",
+      "file": "sheet_259.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12221,7 +12221,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_black_adult_sleep": {
-      "file": "sheet_261.png",
+      "file": "sheet_264.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12233,10 +12233,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_black_young_idle": {
-      "file": "sheet_261.png",
+      "file": "sheet_264.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12248,7 +12248,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_black_young_walk": {
       "file": "sheet_262.png",
@@ -12266,7 +12266,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_black_young_play": {
-      "file": "sheet_260.png",
+      "file": "sheet_261.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12281,7 +12281,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_black_young_sleep": {
-      "file": "sheet_267.png",
+      "file": "sheet_264.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12293,7 +12293,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_black": {
       "file": "ui_pet_black.png",
@@ -12314,7 +12314,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_persian_adult_idle": {
-      "file": "sheet_363.png",
+      "file": "sheet_360.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12326,10 +12326,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_persian_adult_walk": {
-      "file": "sheet_360.png",
+      "file": "sheet_361.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12359,7 +12359,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_persian_adult_sleep": {
-      "file": "sheet_363.png",
+      "file": "sheet_366.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12371,10 +12371,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_persian_young_idle": {
-      "file": "sheet_363.png",
+      "file": "sheet_366.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12386,10 +12386,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_persian_young_walk": {
-      "file": "sheet_362.png",
+      "file": "sheet_363.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12404,7 +12404,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_persian_young_play": {
-      "file": "sheet_361.png",
+      "file": "sheet_362.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12419,7 +12419,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_persian_young_sleep": {
-      "file": "sheet_363.png",
+      "file": "sheet_366.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12431,7 +12431,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_persian": {
       "file": "ui_pet_persian.png",
@@ -12452,7 +12452,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_orange_adult_idle": {
-      "file": "sheet_351.png",
+      "file": "sheet_354.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12464,10 +12464,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_orange_adult_walk": {
-      "file": "sheet_350.png",
+      "file": "sheet_351.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12482,7 +12482,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_orange_adult_run": {
-      "file": "sheet_349.png",
+      "file": "sheet_350.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12497,7 +12497,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_orange_adult_sleep": {
-      "file": "sheet_351.png",
+      "file": "sheet_354.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12509,10 +12509,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_orange_young_idle": {
-      "file": "sheet_357.png",
+      "file": "sheet_354.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12524,7 +12524,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_orange_young_walk": {
       "file": "sheet_353.png",
@@ -12557,7 +12557,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_orange_young_sleep": {
-      "file": "sheet_357.png",
+      "file": "sheet_354.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12569,7 +12569,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_orange": {
       "file": "ui_pet_orange.png",
@@ -12590,7 +12590,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_calico_adult_idle": {
-      "file": "sheet_285.png",
+      "file": "sheet_288.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12602,10 +12602,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_calico_adult_walk": {
-      "file": "sheet_283.png",
+      "file": "sheet_284.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12620,7 +12620,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_calico_adult_run": {
-      "file": "sheet_282.png",
+      "file": "sheet_283.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12635,7 +12635,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_calico_adult_sleep": {
-      "file": "sheet_285.png",
+      "file": "sheet_288.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12647,10 +12647,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_calico_young_idle": {
-      "file": "sheet_285.png",
+      "file": "sheet_288.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12662,7 +12662,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_calico_young_walk": {
       "file": "sheet_286.png",
@@ -12680,7 +12680,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_calico_young_play": {
-      "file": "sheet_284.png",
+      "file": "sheet_285.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12695,7 +12695,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_calico_young_sleep": {
-      "file": "sheet_291.png",
+      "file": "sheet_288.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12707,7 +12707,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_calico": {
       "file": "ui_pet_calico.png",
@@ -12728,7 +12728,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_ragdoll_adult_idle": {
-      "file": "sheet_381.png",
+      "file": "sheet_384.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12740,10 +12740,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_ragdoll_adult_walk": {
-      "file": "sheet_379.png",
+      "file": "sheet_380.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12758,7 +12758,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_ragdoll_adult_run": {
-      "file": "sheet_378.png",
+      "file": "sheet_379.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12773,7 +12773,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_ragdoll_adult_sleep": {
-      "file": "sheet_381.png",
+      "file": "sheet_384.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12785,10 +12785,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_ragdoll_young_idle": {
-      "file": "sheet_381.png",
+      "file": "sheet_384.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12800,7 +12800,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_ragdoll_young_walk": {
       "file": "sheet_382.png",
@@ -12818,7 +12818,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_ragdoll_young_play": {
-      "file": "sheet_380.png",
+      "file": "sheet_381.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12833,7 +12833,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_ragdoll_young_sleep": {
-      "file": "sheet_387.png",
+      "file": "sheet_384.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -12845,7 +12845,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_ragdoll": {
       "file": "ui_pet_ragdoll.png",
@@ -13085,7 +13085,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 840
     },
     "pred_weasel_attack": {
       "file": "sheet_503.png",
@@ -13099,7 +13099,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 584
     },
     "pred_weasel_flee": {
       "file": "sheet_503.png",
@@ -13113,7 +13113,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 712
     },
     "ui_pred_weasel": {
       "file": "ui_pred_weasel.png",
@@ -13128,7 +13128,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pred_fox_sneak": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13139,10 +13139,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 856
+      "sy": 456
     },
     "pred_fox_attack": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13153,10 +13153,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 600
+      "sy": 200
     },
     "pred_fox_flee": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13167,7 +13167,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 728
+      "sy": 328
     },
     "ui_pred_fox": {
       "file": "ui_pred_fox.png",
@@ -13182,7 +13182,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pred_wolf_sneak": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13193,10 +13193,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pred_wolf_attack": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13207,10 +13207,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pred_wolf_flee": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -13221,7 +13221,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "ui_pred_wolf": {
       "file": "ui_pred_wolf.png",
@@ -13247,7 +13247,7 @@ window.GAME_ATLAS = {
         50
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "rat_carry": {
       "file": "sheet_505.png",
@@ -13261,7 +13261,7 @@ window.GAME_ATLAS = {
         50
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 640
     },
     "ui_rat": {
       "file": "ui_rat.png",
@@ -17702,7 +17702,7 @@ window.GAME_ATLAS = {
       ]
     },
     "snow_building_farmhouse_idle": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -17716,7 +17716,7 @@ window.GAME_ATLAS = {
       "sy": 176
     },
     "snow_building_farmhouse_night": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -17730,7 +17730,7 @@ window.GAME_ATLAS = {
       "sy": 432
     },
     "snow_building_water_tower_level": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 5,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17744,7 +17744,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "snow_building_water_tower_fill_0": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17758,7 +17758,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_water_tower_fill_1": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17772,7 +17772,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_water_tower_fill_2": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17786,7 +17786,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "snow_building_water_tower_fill_3": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17800,7 +17800,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "snow_building_water_tower_fill_4": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17814,7 +17814,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_building_barn_empty": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -17828,7 +17828,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_barn_half": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -17842,7 +17842,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_barn_full": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -17856,7 +17856,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_shed_idle": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17870,7 +17870,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_building_drone_pad_idle": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17884,7 +17884,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_drone_pad_charge": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17898,7 +17898,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_drone_pad_refill": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17912,7 +17912,7 @@ window.GAME_ATLAS = {
       "sy": 176
     },
     "snow_building_robot_charger_idle": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17926,7 +17926,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_robot_charger_charge": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17940,7 +17940,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_water_tower_brace": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17954,7 +17954,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "snow_building_water_tower2_level": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 5,
       "frameWidth": 128,
       "frameHeight": 224,
@@ -17968,7 +17968,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "snow_building_sweeper_dock_idle": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17982,7 +17982,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "snow_building_sweeper_dock_charge": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -17996,7 +17996,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_building_sweeper_dock_clean": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 8,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18010,7 +18010,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "snow_building_drone_pad_x2": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18024,7 +18024,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_robot_charger_x2": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18038,7 +18038,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_building_sweeper_dock_x2": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18052,7 +18052,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_sweeper_dock_tank": {
-      "file": "sheet_613.png",
+      "file": "sheet_614.png",
       "frames": 11,
       "frameWidth": 128,
       "frameHeight": 144,
@@ -18066,7 +18066,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_sweeper_dock_x2_l0": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18080,7 +18080,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_sweeper_dock_x2_l1": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18094,7 +18094,7 @@ window.GAME_ATLAS = {
       "sy": 432
     },
     "snow_building_sweeper_dock_x2_l2": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18108,7 +18108,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "snow_building_sweeper_dock_x2_l3": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18122,7 +18122,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "snow_building_sweeper_dock_x2_l4": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18136,7 +18136,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_sweeper_dock_x2_l5": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 176,
@@ -18150,7 +18150,7 @@ window.GAME_ATLAS = {
       "sy": 176
     },
     "snow_building_shed_off": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18164,7 +18164,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_building_shed_lit": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18178,7 +18178,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_building_trash_station": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 144,
@@ -18192,7 +18192,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "snow_building_farmhouse_idle_gold": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -18206,7 +18206,7 @@ window.GAME_ATLAS = {
       "sy": 432
     },
     "snow_building_farmhouse_night_gold": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -18220,7 +18220,7 @@ window.GAME_ATLAS = {
       "sy": 432
     },
     "snow_building_dog_house_1": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18234,7 +18234,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_building_dog_house_2": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18248,7 +18248,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_building_dog_house_3": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18262,7 +18262,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_building_dog_house_gold": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18276,7 +18276,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_deco_water_tower_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18290,7 +18290,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_ground_soil22": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18584,7 +18584,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "snow_device_street_lamp_classic_off": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18598,7 +18598,7 @@ window.GAME_ATLAS = {
       "sy": 814
     },
     "snow_device_street_lamp_classic_on": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 2,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18652,7 +18652,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "snow_device_street_lamp_garden_off": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18666,7 +18666,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_device_street_lamp_garden_on": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 2,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18720,7 +18720,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "snow_device_street_lamp_double_off": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18734,7 +18734,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_device_street_lamp_double_on": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 2,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18788,7 +18788,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_device_street_lamp_modern_off": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18802,7 +18802,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_device_street_lamp_modern_on": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 2,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -18842,7 +18842,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_bench_wood_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18870,7 +18870,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_bench_park_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18898,7 +18898,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_bench_log_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18926,7 +18926,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_bench_stone_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18940,7 +18940,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "pool2_bed_m00_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18951,7 +18951,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m00_v0": {
       "file": "sheet_453.png",
@@ -18965,10 +18965,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pool2_bed_m00_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -18979,7 +18979,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m00_v1": {
       "file": "sheet_453.png",
@@ -18993,10 +18993,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 576
     },
     "pool2_bed_m00_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19007,7 +19007,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m00_v2": {
       "file": "sheet_453.png",
@@ -19021,10 +19021,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 704
     },
     "pool2_bed_m01_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19035,7 +19035,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m01_v0": {
       "file": "sheet_453.png",
@@ -19049,10 +19049,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 704
     },
     "pool2_bed_m01_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19063,7 +19063,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m01_v1": {
       "file": "sheet_453.png",
@@ -19077,10 +19077,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 832
     },
     "pool2_bed_m01_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19091,7 +19091,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m01_v2": {
       "file": "sheet_453.png",
@@ -19105,10 +19105,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 832
     },
     "pool2_bed_m02_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19119,10 +19119,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m02_v0": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19133,10 +19133,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m02_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19147,10 +19147,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m02_v1": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19161,10 +19161,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m02_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19175,10 +19175,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m02_v2": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19189,10 +19189,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m03_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19203,10 +19203,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_v0": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19217,10 +19217,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m03_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19231,10 +19231,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_v1": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19245,10 +19245,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m03_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19259,10 +19259,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_v2": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19273,10 +19273,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m04_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19287,10 +19287,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m04_v0": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19301,10 +19301,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m04_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19315,7 +19315,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m04_v1": {
       "file": "sheet_454.png",
@@ -19329,10 +19329,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m04_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19343,7 +19343,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m04_v2": {
       "file": "sheet_454.png",
@@ -19357,10 +19357,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m05_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19371,7 +19371,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m05_v0": {
       "file": "sheet_454.png",
@@ -19385,10 +19385,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m05_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19399,7 +19399,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m05_v1": {
       "file": "sheet_454.png",
@@ -19413,10 +19413,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m05_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19427,7 +19427,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m05_v2": {
       "file": "sheet_454.png",
@@ -19441,10 +19441,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m06_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19455,10 +19455,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m06_v0": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19469,10 +19469,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m06_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19483,10 +19483,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m06_v1": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19497,10 +19497,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m06_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19511,10 +19511,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m06_v2": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19525,10 +19525,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m07_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19539,7 +19539,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_v0": {
       "file": "sheet_455.png",
@@ -19553,10 +19553,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m07_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19567,7 +19567,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_v1": {
       "file": "sheet_455.png",
@@ -19581,10 +19581,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m07_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19595,10 +19595,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_v2": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19609,10 +19609,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m08_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19623,10 +19623,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m08_v0": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19637,7 +19637,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m08_v1": {
       "file": "sheet_451.png",
@@ -19651,10 +19651,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m08_v1": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19665,7 +19665,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m08_v2": {
       "file": "sheet_451.png",
@@ -19679,10 +19679,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m08_v2": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19693,7 +19693,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m09_v0": {
       "file": "sheet_451.png",
@@ -19707,10 +19707,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_v0": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19721,7 +19721,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m09_v1": {
       "file": "sheet_451.png",
@@ -19735,10 +19735,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_v1": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19749,7 +19749,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m09_v2": {
       "file": "sheet_451.png",
@@ -19763,10 +19763,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_v2": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19777,7 +19777,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m10_v0": {
       "file": "sheet_451.png",
@@ -19791,7 +19791,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m10_v0": {
       "file": "sheet_456.png",
@@ -19805,7 +19805,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m10_v1": {
       "file": "sheet_451.png",
@@ -19819,7 +19819,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m10_v1": {
       "file": "sheet_456.png",
@@ -19833,7 +19833,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m10_v2": {
       "file": "sheet_451.png",
@@ -19847,7 +19847,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m10_v2": {
       "file": "sheet_456.png",
@@ -19861,7 +19861,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m11_v0": {
       "file": "sheet_451.png",
@@ -19875,10 +19875,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_v0": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19889,7 +19889,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m11_v1": {
       "file": "sheet_451.png",
@@ -19903,10 +19903,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_v1": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19917,7 +19917,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m11_v2": {
       "file": "sheet_451.png",
@@ -19931,10 +19931,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_v2": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19945,10 +19945,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m12_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19959,7 +19959,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m12_v0": {
       "file": "sheet_457.png",
@@ -19973,10 +19973,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m12_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -19987,7 +19987,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m12_v1": {
       "file": "sheet_457.png",
@@ -20001,10 +20001,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m12_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20015,7 +20015,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m12_v2": {
       "file": "sheet_457.png",
@@ -20029,10 +20029,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m13_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20043,10 +20043,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_v0": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20057,10 +20057,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m13_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20071,10 +20071,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_v1": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20085,10 +20085,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m13_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20099,7 +20099,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m13_v2": {
       "file": "sheet_458.png",
@@ -20113,10 +20113,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m14_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20127,10 +20127,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m14_v0": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20141,10 +20141,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m14_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20155,10 +20155,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m14_v1": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20169,10 +20169,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m14_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20183,10 +20183,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m14_v2": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20197,10 +20197,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m15_v0": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20211,10 +20211,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m15_v0": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20225,10 +20225,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_v1": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20239,10 +20239,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m15_v1": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20253,10 +20253,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_v2": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20267,10 +20267,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m15_v2": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20281,7 +20281,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "fishtop_tilapia": {
       "file": "sheet_183.png",
@@ -20464,7 +20464,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pool2_bed_m03_c02_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20475,10 +20475,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_c02_v0": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20489,10 +20489,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m03_c02_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20503,10 +20503,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_c02_v1": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20517,10 +20517,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m03_c02_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20531,10 +20531,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m03_c02_v2": {
-      "file": "sheet_453.png",
+      "file": "sheet_454.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20545,10 +20545,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m06_c04_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20559,7 +20559,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m06_c04_v0": {
       "file": "sheet_454.png",
@@ -20573,10 +20573,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m06_c04_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20587,10 +20587,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m06_c04_v1": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20601,10 +20601,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m06_c04_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20615,10 +20615,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m06_c04_v2": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20629,10 +20629,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m07_c02_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20643,10 +20643,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m07_c02_v0": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20657,10 +20657,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m07_c02_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20671,10 +20671,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m07_c02_v1": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20685,10 +20685,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m07_c02_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20699,10 +20699,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m07_c02_v2": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20713,10 +20713,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m07_c04_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20727,10 +20727,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m07_c04_v0": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20741,10 +20741,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m07_c04_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20755,10 +20755,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m07_c04_v1": {
-      "file": "sheet_454.png",
+      "file": "sheet_455.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20769,10 +20769,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m07_c04_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20783,7 +20783,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_c04_v2": {
       "file": "sheet_455.png",
@@ -20797,10 +20797,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m07_c06_v0": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20811,7 +20811,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_c06_v0": {
       "file": "sheet_455.png",
@@ -20825,10 +20825,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m07_c06_v1": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20839,7 +20839,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_c06_v1": {
       "file": "sheet_455.png",
@@ -20853,10 +20853,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m07_c06_v2": {
-      "file": "sheet_450.png",
+      "file": "sheet_451.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20867,7 +20867,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m07_c06_v2": {
       "file": "sheet_455.png",
@@ -20881,7 +20881,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m09_c01_v0": {
       "file": "sheet_451.png",
@@ -20895,10 +20895,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_c01_v0": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20909,7 +20909,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m09_c01_v1": {
       "file": "sheet_451.png",
@@ -20923,10 +20923,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_c01_v1": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20937,7 +20937,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m09_c01_v2": {
       "file": "sheet_451.png",
@@ -20951,10 +20951,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m09_c01_v2": {
-      "file": "sheet_455.png",
+      "file": "sheet_456.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -20965,7 +20965,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m11_c01_v0": {
       "file": "sheet_451.png",
@@ -20979,7 +20979,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m11_c01_v0": {
       "file": "sheet_456.png",
@@ -20993,7 +20993,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m11_c01_v1": {
       "file": "sheet_451.png",
@@ -21007,7 +21007,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m11_c01_v1": {
       "file": "sheet_456.png",
@@ -21021,7 +21021,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m11_c01_v2": {
       "file": "sheet_451.png",
@@ -21035,7 +21035,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m11_c01_v2": {
       "file": "sheet_456.png",
@@ -21049,7 +21049,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m11_c02_v0": {
       "file": "sheet_451.png",
@@ -21063,10 +21063,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m11_c02_v0": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21077,7 +21077,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m11_c02_v1": {
       "file": "sheet_451.png",
@@ -21091,10 +21091,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m11_c02_v1": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21105,7 +21105,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m11_c02_v2": {
       "file": "sheet_451.png",
@@ -21119,10 +21119,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_c02_v2": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21133,7 +21133,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m11_c03_v0": {
       "file": "sheet_451.png",
@@ -21147,10 +21147,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_c03_v0": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21161,7 +21161,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m11_c03_v1": {
       "file": "sheet_451.png",
@@ -21175,10 +21175,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_c03_v1": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21189,7 +21189,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m11_c03_v2": {
       "file": "sheet_451.png",
@@ -21203,10 +21203,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m11_c03_v2": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21217,7 +21217,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m12_c08_v0": {
       "file": "sheet_451.png",
@@ -21231,10 +21231,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m12_c08_v0": {
-      "file": "sheet_456.png",
+      "file": "sheet_457.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21245,10 +21245,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m12_c08_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21259,7 +21259,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m12_c08_v1": {
       "file": "sheet_457.png",
@@ -21273,10 +21273,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m12_c08_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21287,7 +21287,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m12_c08_v2": {
       "file": "sheet_457.png",
@@ -21301,10 +21301,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m13_c01_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21315,7 +21315,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m13_c01_v0": {
       "file": "sheet_457.png",
@@ -21329,10 +21329,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m13_c01_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21343,10 +21343,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m13_c01_v1": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21357,10 +21357,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m13_c01_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21371,10 +21371,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m13_c01_v2": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21385,10 +21385,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m13_c08_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21399,10 +21399,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c08_v0": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21413,10 +21413,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m13_c08_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21427,10 +21427,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c08_v1": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21441,10 +21441,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m13_c08_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21455,10 +21455,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c08_v2": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21469,10 +21469,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m13_c09_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21483,10 +21483,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c09_v0": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21497,10 +21497,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m13_c09_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21511,10 +21511,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c09_v1": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21525,10 +21525,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m13_c09_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21539,10 +21539,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m13_c09_v2": {
-      "file": "sheet_457.png",
+      "file": "sheet_458.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21553,10 +21553,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m14_c04_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21567,7 +21567,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c04_v0": {
       "file": "sheet_458.png",
@@ -21581,10 +21581,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m14_c04_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21595,7 +21595,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c04_v1": {
       "file": "sheet_458.png",
@@ -21609,10 +21609,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m14_c04_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21623,7 +21623,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c04_v2": {
       "file": "sheet_458.png",
@@ -21637,10 +21637,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m14_c08_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21651,7 +21651,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c08_v0": {
       "file": "sheet_458.png",
@@ -21665,10 +21665,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m14_c08_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21679,7 +21679,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c08_v1": {
       "file": "sheet_458.png",
@@ -21693,10 +21693,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m14_c08_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21707,10 +21707,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c08_v2": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21721,10 +21721,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m14_c12_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21735,10 +21735,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 640
+      "sy": 256
     },
     "pool2_top_m14_c12_v0": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21749,10 +21749,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m14_c12_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21763,10 +21763,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m14_c12_v1": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21777,10 +21777,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m14_c12_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21791,10 +21791,94 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 768
+      "sy": 384
     },
     "pool2_top_m14_c12_v2": {
-      "file": "sheet_458.png",
+      "file": "sheet_459.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 128
+    },
+    "pool2_bed_m15_c01_v0": {
+      "file": "sheet_452.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 640,
+      "sy": 384
+    },
+    "pool2_top_m15_c01_v0": {
+      "file": "sheet_459.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 384
+    },
+    "pool2_bed_m15_c01_v1": {
+      "file": "sheet_452.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 768,
+      "sy": 384
+    },
+    "pool2_top_m15_c01_v1": {
+      "file": "sheet_459.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 512
+    },
+    "pool2_bed_m15_c01_v2": {
+      "file": "sheet_452.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 896,
+      "sy": 384
+    },
+    "pool2_top_m15_c01_v2": {
+      "file": "sheet_459.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21807,92 +21891,8 @@ window.GAME_ATLAS = {
       "sx": 512,
       "sy": 512
     },
-    "pool2_bed_m15_c01_v0": {
-      "file": "sheet_451.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 640,
-      "sy": 768
-    },
-    "pool2_top_m15_c01_v0": {
-      "file": "sheet_458.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 768
-    },
-    "pool2_bed_m15_c01_v1": {
-      "file": "sheet_451.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 768,
-      "sy": 768
-    },
-    "pool2_top_m15_c01_v1": {
-      "file": "sheet_458.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 896
-    },
-    "pool2_bed_m15_c01_v2": {
-      "file": "sheet_451.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 896,
-      "sy": 768
-    },
-    "pool2_top_m15_c01_v2": {
-      "file": "sheet_458.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 896
-    },
     "pool2_bed_m15_c02_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21903,7 +21903,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c02_v0": {
       "file": "sheet_459.png",
@@ -21917,10 +21917,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m15_c02_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21931,7 +21931,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c02_v1": {
       "file": "sheet_459.png",
@@ -21945,10 +21945,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m15_c02_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21959,7 +21959,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c02_v2": {
       "file": "sheet_459.png",
@@ -21973,10 +21973,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m15_c03_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -21987,7 +21987,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c03_v0": {
       "file": "sheet_459.png",
@@ -22001,10 +22001,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m15_c03_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22015,7 +22015,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c03_v1": {
       "file": "sheet_459.png",
@@ -22029,10 +22029,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m15_c03_v2": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22043,7 +22043,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c03_v2": {
       "file": "sheet_459.png",
@@ -22057,10 +22057,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m15_c04_v0": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22071,10 +22071,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c04_v0": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22085,10 +22085,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c04_v1": {
-      "file": "sheet_451.png",
+      "file": "sheet_452.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22099,10 +22099,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 896
+      "sy": 512
     },
     "pool2_top_m15_c04_v1": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22113,7 +22113,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c04_v2": {
       "file": "sheet_452.png",
@@ -22127,10 +22127,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c04_v2": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22141,7 +22141,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m15_c05_v0": {
       "file": "sheet_452.png",
@@ -22155,10 +22155,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c05_v0": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22169,7 +22169,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m15_c05_v1": {
       "file": "sheet_452.png",
@@ -22183,10 +22183,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c05_v1": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22197,7 +22197,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_c05_v2": {
       "file": "sheet_452.png",
@@ -22211,10 +22211,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c05_v2": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22225,7 +22225,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_c06_v0": {
       "file": "sheet_452.png",
@@ -22239,10 +22239,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c06_v0": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22253,7 +22253,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m15_c06_v1": {
       "file": "sheet_452.png",
@@ -22267,10 +22267,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c06_v1": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22281,7 +22281,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m15_c06_v2": {
       "file": "sheet_452.png",
@@ -22295,10 +22295,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c06_v2": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22309,7 +22309,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m15_c07_v0": {
       "file": "sheet_452.png",
@@ -22323,10 +22323,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 0
+      "sy": 640
     },
     "pool2_top_m15_c07_v0": {
-      "file": "sheet_459.png",
+      "file": "sheet_460.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22337,7 +22337,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m15_c07_v1": {
       "file": "sheet_452.png",
@@ -22351,7 +22351,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c07_v1": {
       "file": "sheet_460.png",
@@ -22365,7 +22365,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m15_c07_v2": {
       "file": "sheet_452.png",
@@ -22379,7 +22379,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c07_v2": {
       "file": "sheet_460.png",
@@ -22393,7 +22393,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "pool2_bed_m15_c08_v0": {
       "file": "sheet_452.png",
@@ -22407,7 +22407,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c08_v0": {
       "file": "sheet_460.png",
@@ -22421,7 +22421,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m15_c08_v1": {
       "file": "sheet_452.png",
@@ -22435,7 +22435,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c08_v1": {
       "file": "sheet_460.png",
@@ -22449,7 +22449,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_bed_m15_c08_v2": {
       "file": "sheet_452.png",
@@ -22463,7 +22463,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c08_v2": {
       "file": "sheet_460.png",
@@ -22477,7 +22477,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m15_c09_v0": {
       "file": "sheet_452.png",
@@ -22491,7 +22491,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c09_v0": {
       "file": "sheet_460.png",
@@ -22505,7 +22505,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_bed_m15_c09_v1": {
       "file": "sheet_452.png",
@@ -22519,10 +22519,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c09_v1": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22533,7 +22533,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c09_v2": {
       "file": "sheet_452.png",
@@ -22547,10 +22547,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 128
+      "sy": 768
     },
     "pool2_top_m15_c09_v2": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22561,7 +22561,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c10_v0": {
       "file": "sheet_452.png",
@@ -22575,10 +22575,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c10_v0": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22589,7 +22589,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m15_c10_v1": {
       "file": "sheet_452.png",
@@ -22603,10 +22603,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c10_v1": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22617,7 +22617,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m15_c10_v2": {
       "file": "sheet_452.png",
@@ -22631,10 +22631,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c10_v2": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22645,7 +22645,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_c11_v0": {
       "file": "sheet_452.png",
@@ -22659,10 +22659,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c11_v0": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22673,7 +22673,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "pool2_bed_m15_c11_v1": {
       "file": "sheet_452.png",
@@ -22687,10 +22687,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c11_v1": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22701,7 +22701,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m15_c11_v2": {
       "file": "sheet_452.png",
@@ -22715,10 +22715,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c11_v2": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22729,7 +22729,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 768
+      "sy": 384
     },
     "pool2_bed_m15_c12_v0": {
       "file": "sheet_452.png",
@@ -22743,10 +22743,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c12_v0": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22757,7 +22757,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "pool2_bed_m15_c12_v1": {
       "file": "sheet_452.png",
@@ -22771,10 +22771,178 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 256
+      "sy": 896
     },
     "pool2_top_m15_c12_v1": {
-      "file": "sheet_460.png",
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 512
+    },
+    "pool2_bed_m15_c12_v2": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "pool2_top_m15_c12_v2": {
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 640
+    },
+    "pool2_bed_m15_c13_v0": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 128,
+      "sy": 0
+    },
+    "pool2_top_m15_c13_v0": {
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 640
+    },
+    "pool2_bed_m15_c13_v1": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 256,
+      "sy": 0
+    },
+    "pool2_top_m15_c13_v1": {
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 768
+    },
+    "pool2_bed_m15_c13_v2": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 384,
+      "sy": 0
+    },
+    "pool2_top_m15_c13_v2": {
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 768
+    },
+    "pool2_bed_m15_c14_v0": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 0
+    },
+    "pool2_top_m15_c14_v0": {
+      "file": "sheet_461.png",
+      "frames": 4,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 896
+    },
+    "pool2_bed_m15_c14_v1": {
+      "file": "sheet_453.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 640,
+      "sy": 0
+    },
+    "pool2_top_m15_c14_v1": {
+      "file": "sheet_461.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22787,176 +22955,8 @@ window.GAME_ATLAS = {
       "sx": 512,
       "sy": 896
     },
-    "pool2_bed_m15_c12_v2": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 384
-    },
-    "pool2_top_m15_c12_v2": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 0
-    },
-    "pool2_bed_m15_c13_v0": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 128,
-      "sy": 384
-    },
-    "pool2_top_m15_c13_v0": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 0
-    },
-    "pool2_bed_m15_c13_v1": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 256,
-      "sy": 384
-    },
-    "pool2_top_m15_c13_v1": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 128
-    },
-    "pool2_bed_m15_c13_v2": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 384,
-      "sy": 384
-    },
-    "pool2_top_m15_c13_v2": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 128
-    },
-    "pool2_bed_m15_c14_v0": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 384
-    },
-    "pool2_top_m15_c14_v0": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 256
-    },
-    "pool2_bed_m15_c14_v1": {
-      "file": "sheet_452.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 640,
-      "sy": 384
-    },
-    "pool2_top_m15_c14_v1": {
-      "file": "sheet_464.png",
-      "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 256
-    },
     "pool2_bed_m15_c14_v2": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22967,10 +22967,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m15_c14_v2": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22981,10 +22981,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c15_v0": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -22995,10 +22995,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "pool2_top_m15_c15_v0": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -23009,10 +23009,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "pool2_bed_m15_c15_v1": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -23023,10 +23023,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m15_c15_v1": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -23037,10 +23037,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "pool2_bed_m15_c15_v2": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -23051,10 +23051,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 512
+      "sy": 128
     },
     "pool2_top_m15_c15_v2": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -23065,7 +23065,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 128
     },
     "device_pool_lamp_off": {
       "file": "sheet_166.png",
@@ -23108,7 +23108,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pool2_side_sw_v0": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -23119,10 +23119,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 800
+      "sy": 416
     },
     "pool2_side_sw_v1": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -23133,10 +23133,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 800
+      "sy": 416
     },
     "pool2_side_se_v0": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -23147,10 +23147,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "pool2_side_se_v1": {
-      "file": "sheet_452.png",
+      "file": "sheet_453.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -23161,7 +23161,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "ui_fish_tilapia": {
       "file": "ui_fish_tilapia.png",
@@ -23362,7 +23362,7 @@ window.GAME_ATLAS = {
       "sy": 762
     },
     "snow_fx_feed_cans": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 3,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -23376,7 +23376,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_fx_fert_sacks": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 3,
       "frameWidth": 64,
       "frameHeight": 64,
@@ -23390,7 +23390,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_fx_pet_bottle": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 2,
       "frameWidth": 48,
       "frameHeight": 48,
@@ -28454,7 +28454,7 @@ window.GAME_ATLAS = {
       ]
     },
     "snow_crop_alfalfa_mature_sway": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28468,7 +28468,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_alfalfa_seed_sway": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28482,7 +28482,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_alfalfa_sprout_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28496,7 +28496,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_alfalfa_withered_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28510,7 +28510,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_alfalfa_young_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28524,7 +28524,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_barley_mature_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28538,7 +28538,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_barley_seed_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28552,7 +28552,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_barley_sprout_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28566,7 +28566,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_barley_withered_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28580,7 +28580,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_barley_young_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28594,7 +28594,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_basil_mature_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28608,7 +28608,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_basil_seed_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28622,7 +28622,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_basil_sprout_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28636,7 +28636,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_basil_withered_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28650,7 +28650,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_basil_young_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28664,7 +28664,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_beet_mature_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28678,7 +28678,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_beet_seed_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28692,7 +28692,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_beet_sprout_sway": {
-      "file": "sheet_616.png",
+      "file": "sheet_617.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28706,7 +28706,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_beet_withered_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28720,7 +28720,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_beet_young_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28734,7 +28734,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_bell_pepper_mature_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28748,7 +28748,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_bell_pepper_seed_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28762,7 +28762,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_bell_pepper_sprout_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28776,7 +28776,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_bell_pepper_withered_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28790,7 +28790,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_bell_pepper_young_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28804,7 +28804,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_bok_choy_mature_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28818,7 +28818,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_bok_choy_seed_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28832,7 +28832,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_bok_choy_sprout_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28846,7 +28846,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_bok_choy_withered_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28860,7 +28860,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_bok_choy_young_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28874,7 +28874,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_carrot_mature_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28888,7 +28888,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_carrot_seed_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28902,7 +28902,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_carrot_sprout_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28916,7 +28916,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_carrot_withered_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28930,7 +28930,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_carrot_young_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28944,7 +28944,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_chili_mature_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28958,7 +28958,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_chili_seed_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28972,7 +28972,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_chili_sprout_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -28986,7 +28986,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_chili_withered_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29000,7 +29000,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_chili_young_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29014,7 +29014,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_coffee_mature_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29028,7 +29028,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_coffee_seed_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29042,7 +29042,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_coffee_sprout_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29056,7 +29056,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_coffee_withered_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29070,7 +29070,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_coffee_young_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29084,7 +29084,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_cotton_mature_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29098,7 +29098,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_cotton_seed_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29112,7 +29112,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_cotton_sprout_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29126,7 +29126,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_cotton_withered_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29140,7 +29140,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_cotton_young_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29154,7 +29154,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_cucumber_mature_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29168,7 +29168,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_cucumber_seed_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29182,7 +29182,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_cucumber_sprout_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29196,7 +29196,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_cucumber_withered_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29210,7 +29210,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_cucumber_young_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29224,7 +29224,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_daikon_mature_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29238,7 +29238,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_daikon_seed_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29252,7 +29252,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_daikon_sprout_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29266,7 +29266,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_daikon_withered_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29280,7 +29280,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_daikon_young_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29294,7 +29294,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_eggplant_mature_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29308,7 +29308,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_eggplant_seed_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29322,7 +29322,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_eggplant_sprout_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29336,7 +29336,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_eggplant_withered_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29350,7 +29350,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_eggplant_young_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29364,7 +29364,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_green_bean_mature_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29378,7 +29378,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_green_bean_seed_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29392,7 +29392,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_green_bean_sprout_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29406,7 +29406,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_green_bean_withered_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29420,7 +29420,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_green_bean_young_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29434,7 +29434,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_honeydew_mature_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29448,7 +29448,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_honeydew_seed_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29462,7 +29462,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_honeydew_sprout_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29476,7 +29476,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_honeydew_withered_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29490,7 +29490,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_honeydew_young_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29504,7 +29504,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_lettuce_mature_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29518,7 +29518,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_lettuce_seed_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29532,7 +29532,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_lettuce_sprout_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29546,7 +29546,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_lettuce_withered_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29560,7 +29560,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_lettuce_young_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29574,7 +29574,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_millet_mature_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29588,7 +29588,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_millet_seed_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29602,7 +29602,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_millet_sprout_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29616,7 +29616,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_millet_withered_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29630,7 +29630,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_millet_young_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29644,7 +29644,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_mint_mature_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29658,7 +29658,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_mint_seed_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29672,7 +29672,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_mint_sprout_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29686,7 +29686,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_mint_withered_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29700,7 +29700,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_mint_young_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29714,7 +29714,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_mung_bean_mature_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29728,7 +29728,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_mung_bean_seed_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29742,7 +29742,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_mung_bean_sprout_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29756,7 +29756,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_mung_bean_withered_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29770,7 +29770,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_mung_bean_young_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29784,7 +29784,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_muskmelon_mature_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29798,7 +29798,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_muskmelon_seed_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29812,7 +29812,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_muskmelon_sprout_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29826,7 +29826,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_muskmelon_withered_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29840,7 +29840,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_muskmelon_young_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29854,7 +29854,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_napa_cabbage_mature_sway": {
-      "file": "sheet_624.png",
+      "file": "sheet_625.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29868,7 +29868,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_napa_cabbage_seed_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29882,7 +29882,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_napa_cabbage_sprout_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29896,7 +29896,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_napa_cabbage_withered_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29910,7 +29910,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_napa_cabbage_young_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29924,7 +29924,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_oats_mature_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29938,7 +29938,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_oats_seed_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29952,7 +29952,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_oats_sprout_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29966,7 +29966,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_oats_withered_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29980,7 +29980,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_oats_young_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -29994,7 +29994,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_okra_mature_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30008,7 +30008,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_okra_seed_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30022,7 +30022,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_okra_sprout_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30036,7 +30036,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_okra_withered_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30050,7 +30050,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_okra_young_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30064,7 +30064,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_pea_mature_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30078,7 +30078,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_pea_seed_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30092,7 +30092,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_pea_sprout_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30106,7 +30106,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_pea_withered_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30120,7 +30120,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_pea_young_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30134,7 +30134,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_red_bean_mature_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30148,7 +30148,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_red_bean_seed_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30162,7 +30162,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_red_bean_sprout_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30176,7 +30176,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_red_bean_withered_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30190,7 +30190,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_red_bean_young_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30204,7 +30204,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_rosemary_mature_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30218,7 +30218,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_rosemary_seed_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30232,7 +30232,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_rosemary_sprout_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30246,7 +30246,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_rosemary_withered_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30260,7 +30260,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_rosemary_young_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30274,7 +30274,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_rye_mature_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30288,7 +30288,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_rye_seed_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30302,7 +30302,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_rye_sprout_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30316,7 +30316,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_rye_withered_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30330,7 +30330,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_rye_young_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30344,7 +30344,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sage_mature_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30358,7 +30358,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sage_seed_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30372,7 +30372,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_sage_sprout_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30386,7 +30386,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_sage_withered_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30400,7 +30400,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_sage_young_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30414,7 +30414,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_sorghum_mature_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30428,7 +30428,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sorghum_seed_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30442,7 +30442,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sorghum_sprout_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30456,7 +30456,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_sorghum_withered_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30470,7 +30470,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_sorghum_young_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30484,7 +30484,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_soybean_mature_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30498,7 +30498,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_soybean_seed_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30512,7 +30512,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_soybean_sprout_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30526,7 +30526,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_soybean_withered_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30540,7 +30540,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_soybean_young_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30554,7 +30554,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_spinach_mature_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30568,7 +30568,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_spinach_seed_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30582,7 +30582,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_spinach_sprout_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30596,7 +30596,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_spinach_withered_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30610,7 +30610,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_spinach_young_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30624,7 +30624,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_sugarcane_mature_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30638,7 +30638,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_sugarcane_seed_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30652,7 +30652,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_sugarcane_sprout_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30666,7 +30666,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_sugarcane_withered_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30680,7 +30680,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_sugarcane_young_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30694,7 +30694,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_sweet_potato_mature_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30708,7 +30708,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_sweet_potato_seed_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30722,7 +30722,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_sweet_potato_sprout_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30736,7 +30736,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sweet_potato_withered_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30750,7 +30750,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_sweet_potato_young_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30764,7 +30764,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_taro_mature_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30778,7 +30778,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_taro_seed_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30792,7 +30792,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_taro_sprout_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30806,7 +30806,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_taro_withered_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30820,7 +30820,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_taro_young_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30834,7 +30834,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_tea_mature_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30848,7 +30848,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_tea_seed_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30862,7 +30862,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_tea_sprout_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30876,7 +30876,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_tea_withered_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30890,7 +30890,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_tea_young_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30904,7 +30904,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_thyme_mature_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30918,7 +30918,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_thyme_seed_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30932,7 +30932,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_thyme_sprout_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30946,7 +30946,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_thyme_withered_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30960,7 +30960,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_thyme_young_sway": {
-      "file": "sheet_633.png",
+      "file": "sheet_634.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30974,7 +30974,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_timothy_mature_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -30988,7 +30988,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_timothy_seed_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31002,7 +31002,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_timothy_sprout_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31016,7 +31016,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_timothy_withered_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31030,7 +31030,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_timothy_young_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31044,7 +31044,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_cabbage_mature_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31058,7 +31058,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_cabbage_seed_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31072,7 +31072,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_cabbage_sprout_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31086,7 +31086,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_cabbage_withered_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31100,7 +31100,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_cabbage_young_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31114,7 +31114,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_corn_mature_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31128,7 +31128,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_corn_seed_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31142,7 +31142,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_corn_sprout_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31156,7 +31156,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_corn_withered_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31170,7 +31170,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_corn_young_sway": {
-      "file": "sheet_619.png",
+      "file": "sheet_620.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31184,7 +31184,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_pasture_mature_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31198,7 +31198,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_pasture_seed_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31212,7 +31212,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_pasture_sprout_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31226,7 +31226,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_pasture_withered_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31240,7 +31240,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_pasture_young_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31254,7 +31254,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_peanut_mature_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31268,7 +31268,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_peanut_seed_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31282,7 +31282,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_peanut_sprout_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31296,7 +31296,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_peanut_withered_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31310,7 +31310,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_peanut_young_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31324,7 +31324,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_potato_mature_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31338,7 +31338,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_potato_seed_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31352,7 +31352,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_potato_sprout_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31366,7 +31366,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_potato_withered_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31380,7 +31380,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_potato_young_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31394,7 +31394,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_pumpkin_mature_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31408,7 +31408,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_pumpkin_seed_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31422,7 +31422,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_pumpkin_sprout_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31436,7 +31436,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_pumpkin_withered_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31450,7 +31450,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_pumpkin_young_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31464,7 +31464,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_rice_mature_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31478,7 +31478,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_rice_seed_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31492,7 +31492,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_rice_sprout_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31506,7 +31506,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_rice_withered_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31520,7 +31520,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_rice_young_sway": {
-      "file": "sheet_629.png",
+      "file": "sheet_630.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31534,7 +31534,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_strawberry_mature_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31548,7 +31548,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_strawberry_seed_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31562,7 +31562,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_strawberry_sprout_sway": {
-      "file": "sheet_631.png",
+      "file": "sheet_632.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31576,7 +31576,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_strawberry_withered_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31590,7 +31590,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_strawberry_young_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31604,7 +31604,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_sunflower_mature_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31618,7 +31618,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_sunflower_seed_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31632,7 +31632,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_sunflower_sprout_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31646,7 +31646,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_sunflower_withered_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31660,7 +31660,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_sunflower_young_sway": {
-      "file": "sheet_632.png",
+      "file": "sheet_633.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31674,7 +31674,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_tomato_mature_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31688,7 +31688,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_tomato_seed_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31702,7 +31702,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_tomato_sprout_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31716,7 +31716,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_tomato_withered_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31730,7 +31730,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_tomato_young_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31744,7 +31744,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_watermelon_mature_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31758,7 +31758,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_watermelon_seed_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31772,7 +31772,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_watermelon_sprout_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31786,7 +31786,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_watermelon_withered_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31800,7 +31800,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_watermelon_young_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31814,7 +31814,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_wheat_mature_sway": {
-      "file": "sheet_634.png",
+      "file": "sheet_635.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31828,7 +31828,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_wheat_seed_sway": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31842,7 +31842,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_wheat_sprout_sway": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31856,7 +31856,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_wheat_withered_sway": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31870,7 +31870,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_wheat_young_sway": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31884,7 +31884,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_machine_fish_feed_machine_idle": {
-      "file": "sheet_644.png",
+      "file": "sheet_645.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31898,7 +31898,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_machine_fish_feed_machine_work": {
-      "file": "sheet_644.png",
+      "file": "sheet_645.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31912,7 +31912,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_machine_corn_cake_machine_idle": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31926,7 +31926,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_machine_corn_cake_machine_work": {
-      "file": "sheet_644.png",
+      "file": "sheet_645.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31940,7 +31940,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_machine_compost_bin_idle": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31954,7 +31954,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_machine_compost_bin_work": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31968,7 +31968,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_device_biomass_gen_idle": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31982,7 +31982,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_device_biomass_gen_work": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -31996,7 +31996,7 @@ window.GAME_ATLAS = {
       "sy": 686
     },
     "snow_device_snow_melter_idle": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -32010,7 +32010,7 @@ window.GAME_ATLAS = {
       "sy": 686
     },
     "snow_device_snow_melter_work": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -32024,7 +32024,7 @@ window.GAME_ATLAS = {
       "sy": 814
     },
     "truck_garbage_fly_sw": {
-      "file": "sheet_558.png",
+      "file": "sheet_559.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -32039,7 +32039,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_fly_se": {
-      "file": "sheet_557.png",
+      "file": "sheet_558.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -32054,21 +32054,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_fly_ne": {
-      "file": "sheet_555.png",
-      "frames": 11,
-      "frameWidth": 600,
-      "frameHeight": 500,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        300,
-        290
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_garbage_fly_nw": {
       "file": "sheet_556.png",
       "frames": 11,
       "frameWidth": 600,
@@ -32083,8 +32068,23 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_garbage_fly_nw": {
+      "file": "sheet_557.png",
+      "frames": 11,
+      "frameWidth": 600,
+      "frameHeight": 500,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        300,
+        290
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_recycle_fly_sw": {
-      "file": "sheet_575.png",
+      "file": "sheet_576.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -32099,7 +32099,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_fly_se": {
-      "file": "sheet_574.png",
+      "file": "sheet_575.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -32114,7 +32114,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_fly_ne": {
-      "file": "sheet_572.png",
+      "file": "sheet_573.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -32129,7 +32129,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_fly_nw": {
-      "file": "sheet_573.png",
+      "file": "sheet_574.png",
       "frames": 11,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -35100,7 +35100,7 @@ window.GAME_ATLAS = {
       ]
     },
     "snow_flower_anemone_bloom": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35114,7 +35114,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_flower_anemone_bud": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35128,7 +35128,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_flower_anemone_rest": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35142,7 +35142,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_flower_anemone_seed": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35156,7 +35156,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_flower_anemone_spent": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35170,7 +35170,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_flower_bellflower_bloom": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35184,7 +35184,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_flower_bellflower_bud": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35198,7 +35198,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_flower_bellflower_rest": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35212,7 +35212,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_flower_bellflower_seed": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35226,7 +35226,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_flower_bellflower_spent": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35240,7 +35240,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_flower_blue_eyed_daisy_bloom": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35254,7 +35254,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_flower_blue_eyed_daisy_bud": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35268,7 +35268,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_flower_blue_eyed_daisy_rest": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35282,7 +35282,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_flower_blue_eyed_daisy_seed": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35296,7 +35296,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_flower_blue_eyed_daisy_spent": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35310,7 +35310,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_flower_calla_lily_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35324,7 +35324,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_calla_lily_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35338,7 +35338,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_calla_lily_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35352,7 +35352,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_calla_lily_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35366,7 +35366,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_calla_lily_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35380,7 +35380,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_camellia_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35394,7 +35394,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_camellia_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35408,7 +35408,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_camellia_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35422,7 +35422,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_camellia_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35436,7 +35436,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_camellia_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35450,7 +35450,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_canna_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35464,7 +35464,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_canna_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35478,7 +35478,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_canna_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35492,7 +35492,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_canna_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35506,7 +35506,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_canna_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35520,7 +35520,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_carnation_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35534,7 +35534,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_carnation_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35548,7 +35548,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_carnation_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35562,7 +35562,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_carnation_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35576,7 +35576,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_carnation_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35590,7 +35590,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_cherry_blossom_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35604,7 +35604,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_cherry_blossom_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35618,7 +35618,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_cherry_blossom_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35632,7 +35632,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_cherry_blossom_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35646,7 +35646,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_cherry_blossom_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35660,7 +35660,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_chrysanthemum_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35674,7 +35674,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_chrysanthemum_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35688,7 +35688,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_chrysanthemum_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35702,7 +35702,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_chrysanthemum_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35716,7 +35716,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_chrysanthemum_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35730,7 +35730,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_clematis_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35744,7 +35744,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_clematis_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35758,7 +35758,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_clematis_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35772,7 +35772,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_clematis_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35786,7 +35786,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_clematis_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35800,7 +35800,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_cosmos_bloom": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35814,7 +35814,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_cosmos_bud": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35828,7 +35828,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_cosmos_rest": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35842,7 +35842,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_cosmos_seed": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35856,7 +35856,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_cosmos_spent": {
-      "file": "sheet_638.png",
+      "file": "sheet_639.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35870,7 +35870,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_cyclamen_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35884,7 +35884,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_cyclamen_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35898,7 +35898,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_cyclamen_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35912,7 +35912,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_cyclamen_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35926,7 +35926,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_cyclamen_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35940,7 +35940,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_dahlia_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35954,7 +35954,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_dahlia_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35968,7 +35968,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_dahlia_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35982,7 +35982,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_dahlia_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -35996,7 +35996,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_dahlia_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36010,7 +36010,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_dianthus_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36024,7 +36024,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_dianthus_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36038,7 +36038,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_dianthus_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36052,7 +36052,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_dianthus_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36066,7 +36066,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_dianthus_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36080,7 +36080,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_flower_blue_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36094,7 +36094,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_flower_blue_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36108,7 +36108,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_flower_blue_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36122,7 +36122,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_flower_blue_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36136,7 +36136,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_flower_blue_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36150,7 +36150,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_flower_red_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36164,7 +36164,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_flower_red_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36178,7 +36178,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_flower_red_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36192,7 +36192,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_flower_red_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36206,7 +36206,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_flower_red_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36220,7 +36220,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_flower_white_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36234,7 +36234,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_flower_white_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36248,7 +36248,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_flower_white_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36262,7 +36262,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_flower_white_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36276,7 +36276,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_flower_white_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36290,7 +36290,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_flower_yellow_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36304,7 +36304,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_flower_yellow_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36318,7 +36318,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_flower_yellow_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36332,7 +36332,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_flower_yellow_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36346,7 +36346,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_flower_yellow_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36360,7 +36360,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_forget_me_not_bloom": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36374,7 +36374,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_forget_me_not_bud": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36388,7 +36388,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_forget_me_not_rest": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36402,7 +36402,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_forget_me_not_seed": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36416,7 +36416,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_forget_me_not_spent": {
-      "file": "sheet_639.png",
+      "file": "sheet_640.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36430,7 +36430,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_freesia_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36444,7 +36444,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_freesia_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36458,7 +36458,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_freesia_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36472,7 +36472,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_freesia_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36486,7 +36486,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_freesia_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36500,7 +36500,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_gentian_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36514,7 +36514,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_gentian_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36528,7 +36528,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_gentian_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36542,7 +36542,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_gentian_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36556,7 +36556,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_gentian_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36570,7 +36570,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_hellebore_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36584,7 +36584,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_hellebore_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36598,7 +36598,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_hellebore_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36612,7 +36612,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_hellebore_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36626,7 +36626,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_hellebore_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36640,7 +36640,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_hibiscus_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36654,7 +36654,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_hibiscus_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36668,7 +36668,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_hibiscus_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36682,7 +36682,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_hibiscus_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36696,7 +36696,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_hibiscus_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36710,7 +36710,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_hyacinth_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36724,7 +36724,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_hyacinth_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36738,7 +36738,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_hyacinth_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36752,7 +36752,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_hyacinth_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36766,7 +36766,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_hyacinth_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36780,7 +36780,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_hydrangea_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36794,7 +36794,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_hydrangea_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36808,7 +36808,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_hydrangea_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36822,7 +36822,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_hydrangea_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36836,7 +36836,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_hydrangea_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36850,7 +36850,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_lily_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36864,7 +36864,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_lily_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36878,7 +36878,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_lily_of_valley_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36892,7 +36892,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_lily_of_valley_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36906,7 +36906,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_lily_of_valley_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36920,7 +36920,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_lily_of_valley_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36934,7 +36934,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_lily_of_valley_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36948,7 +36948,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_lily_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36962,7 +36962,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_lily_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36976,7 +36976,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_lily_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -36990,7 +36990,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_marigold_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37004,7 +37004,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_marigold_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37018,7 +37018,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_marigold_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37032,7 +37032,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_marigold_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37046,7 +37046,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_marigold_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37060,7 +37060,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_moth_orchid_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37074,7 +37074,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_moth_orchid_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37088,7 +37088,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_moth_orchid_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37102,7 +37102,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_moth_orchid_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37116,7 +37116,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_moth_orchid_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37130,7 +37130,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_narcissus_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37144,7 +37144,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_narcissus_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37158,7 +37158,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_narcissus_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37172,7 +37172,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_narcissus_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37186,7 +37186,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_narcissus_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37200,7 +37200,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_night_cereus_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37214,7 +37214,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_night_cereus_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37228,7 +37228,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_night_cereus_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37242,7 +37242,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_night_cereus_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37256,7 +37256,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_night_cereus_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37270,7 +37270,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_parrot_tulip_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37284,7 +37284,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_parrot_tulip_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37298,7 +37298,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_parrot_tulip_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37312,7 +37312,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_parrot_tulip_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37326,7 +37326,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_parrot_tulip_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37340,7 +37340,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_plum_blossom_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37354,7 +37354,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_plum_blossom_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37368,7 +37368,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_plum_blossom_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37382,7 +37382,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_plum_blossom_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37396,7 +37396,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_plum_blossom_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37410,7 +37410,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_plumeria_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37424,7 +37424,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_plumeria_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37438,7 +37438,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_plumeria_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37452,7 +37452,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_plumeria_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37466,7 +37466,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_plumeria_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37480,7 +37480,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_poinsettia_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37494,7 +37494,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_poinsettia_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37508,7 +37508,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_poinsettia_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37522,7 +37522,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_poinsettia_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37536,7 +37536,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_poinsettia_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37550,7 +37550,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_schisandra_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37564,7 +37564,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_schisandra_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37578,7 +37578,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_schisandra_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37592,7 +37592,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_schisandra_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37606,7 +37606,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_schisandra_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37620,7 +37620,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_snowdrop_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37634,7 +37634,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_snowdrop_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37648,7 +37648,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_flower_snowdrop_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37662,7 +37662,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_snowdrop_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37676,7 +37676,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_snowdrop_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37690,7 +37690,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_sweet_pea_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37704,7 +37704,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_sweet_pea_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37718,7 +37718,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_sweet_pea_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37732,7 +37732,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_sweet_pea_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37746,7 +37746,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_sweet_pea_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37760,7 +37760,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_thistle_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37774,7 +37774,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_thistle_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37788,7 +37788,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_flower_thistle_rest": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37802,7 +37802,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_thistle_seed": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37816,7 +37816,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_thistle_spent": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37830,7 +37830,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_tulip_bloom": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37844,7 +37844,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_tulip_bud": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37858,7 +37858,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_flower_tulip_rest": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37872,7 +37872,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_tulip_seed": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37886,7 +37886,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_tulip_spent": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37900,7 +37900,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_buckwheat_bloom": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37914,7 +37914,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_flower_buckwheat_bud": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37928,7 +37928,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_flower_buckwheat_rest": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37942,7 +37942,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_flower_buckwheat_seed": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37956,7 +37956,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_flower_buckwheat_spent": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37970,7 +37970,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_flower_lavender_bloom": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37984,7 +37984,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_lavender_bud": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -37998,7 +37998,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_lavender_rest": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38012,7 +38012,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_lavender_seed": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38026,7 +38026,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_lavender_spent": {
-      "file": "sheet_640.png",
+      "file": "sheet_641.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38040,7 +38040,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_flower_milk_vetch_bloom": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38054,7 +38054,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_milk_vetch_bud": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38068,7 +38068,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_milk_vetch_rest": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38082,7 +38082,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_milk_vetch_seed": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38096,7 +38096,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_milk_vetch_spent": {
-      "file": "sheet_641.png",
+      "file": "sheet_642.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38110,7 +38110,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rapeseed_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38124,7 +38124,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_rapeseed_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38138,7 +38138,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_rapeseed_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38152,7 +38152,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rapeseed_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38166,7 +38166,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rapeseed_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38180,7 +38180,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rose_bloom": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38194,7 +38194,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rose_bud": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38208,7 +38208,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_flower_rose_rest": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38222,7 +38222,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_rose_seed": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38236,7 +38236,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_rose_spent": {
-      "file": "sheet_642.png",
+      "file": "sheet_643.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38250,7 +38250,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_flower_wildflower_bloom": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38264,7 +38264,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_wildflower_bud": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38278,7 +38278,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_flower_wildflower_rest": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38292,7 +38292,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_wildflower_seed": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38306,7 +38306,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_flower_wildflower_spent": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -38320,7 +38320,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "truck_garbage_open_sw": {
-      "file": "sheet_563.png",
+      "file": "sheet_564.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38335,7 +38335,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_open_se": {
-      "file": "sheet_554.png",
+      "file": "sheet_555.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38350,21 +38350,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_open_ne": {
-      "file": "sheet_552.png",
-      "frames": 1,
-      "frameWidth": 600,
-      "frameHeight": 520,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        300,
-        340
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_garbage_open_nw": {
       "file": "sheet_553.png",
       "frames": 1,
       "frameWidth": 600,
@@ -38379,8 +38364,23 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_garbage_open_nw": {
+      "file": "sheet_554.png",
+      "frames": 1,
+      "frameWidth": 600,
+      "frameHeight": 520,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        300,
+        340
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_recycle_open_sw": {
-      "file": "sheet_580.png",
+      "file": "sheet_581.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38395,7 +38395,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_open_se": {
-      "file": "sheet_571.png",
+      "file": "sheet_572.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38410,7 +38410,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_open_ne": {
-      "file": "sheet_569.png",
+      "file": "sheet_570.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38425,7 +38425,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_open_nw": {
-      "file": "sheet_570.png",
+      "file": "sheet_571.png",
       "frames": 1,
       "frameWidth": 600,
       "frameHeight": 520,
@@ -38478,7 +38478,7 @@ window.GAME_ATLAS = {
       "sy": 848
     },
     "snow_doll_thunder_s_sway": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -38506,7 +38506,7 @@ window.GAME_ATLAS = {
       "sy": 848
     },
     "snow_doll_thunder_m_sway": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -38534,7 +38534,7 @@ window.GAME_ATLAS = {
       "sy": 720
     },
     "snow_doll_thunder_l_sway": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 4,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -38562,7 +38562,7 @@ window.GAME_ATLAS = {
       "sy": 848
     },
     "snow_doll_thunder_spent": {
-      "file": "sheet_637.png",
+      "file": "sheet_638.png",
       "frames": 1,
       "frameWidth": 96,
       "frameHeight": 128,
@@ -38630,7 +38630,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_building_bird_house_1": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -38658,7 +38658,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "snow_building_bird_house_2": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -38686,7 +38686,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_bird_house_3": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -42388,7 +42388,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "snow_deco_oxalis_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42428,7 +42428,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_rumex_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42468,7 +42468,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_deco_senna_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42508,7 +42508,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_asclepias_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42548,7 +42548,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_alpinia_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42588,7 +42588,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_cinnamomum_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42628,7 +42628,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_acacia_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42668,7 +42668,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_aristolochia_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42708,7 +42708,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_heterostemma_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42748,7 +42748,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_deco_crateva_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42788,7 +42788,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "snow_deco_parsonsia_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42828,7 +42828,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_deco_mallotus_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42868,7 +42868,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_deco_strobilanthes_idle": {
-      "file": "sheet_635.png",
+      "file": "sheet_636.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -43194,7 +43194,7 @@ window.GAME_ATLAS = {
       ]
     },
     "terrain_tree_oak_spring_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43208,7 +43208,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_spring_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43222,7 +43222,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_spring_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43236,7 +43236,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_summer_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43250,7 +43250,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_summer_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43264,7 +43264,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_summer_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43278,7 +43278,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_tree_oak_autumn_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43292,7 +43292,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_autumn_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43306,7 +43306,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_autumn_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43320,7 +43320,7 @@ window.GAME_ATLAS = {
       "sy": 784
     },
     "terrain_tree_oak_winter_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43334,7 +43334,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_tree_oak_winter_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43348,7 +43348,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_oak_winter_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43362,7 +43362,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_tree_oak_winter_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43376,7 +43376,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_oak_winter_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43390,7 +43390,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_tree_oak_winter_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43404,7 +43404,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_pine_spring_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43418,7 +43418,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_tree_pine_spring_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43432,7 +43432,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "terrain_tree_pine_spring_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43446,7 +43446,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "terrain_tree_pine_summer_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43460,7 +43460,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "terrain_tree_pine_summer_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43474,7 +43474,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "terrain_tree_pine_summer_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43488,7 +43488,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "terrain_tree_pine_autumn_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43502,7 +43502,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_tree_pine_autumn_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43516,7 +43516,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_tree_pine_autumn_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43530,7 +43530,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_tree_pine_winter_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43544,7 +43544,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_terrain_tree_pine_winter_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43558,7 +43558,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_pine_winter_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43572,7 +43572,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_terrain_tree_pine_winter_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43586,7 +43586,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_pine_winter_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43600,7 +43600,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_terrain_tree_pine_winter_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43614,7 +43614,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_camphor_spring_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43628,7 +43628,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_camphor_spring_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43642,7 +43642,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_tree_camphor_spring_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43656,7 +43656,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_tree_camphor_summer_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43670,7 +43670,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_tree_camphor_summer_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43684,7 +43684,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_tree_camphor_summer_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43698,7 +43698,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_tree_camphor_autumn_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43712,7 +43712,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_camphor_autumn_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43726,7 +43726,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_camphor_autumn_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43740,7 +43740,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_camphor_winter_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43754,7 +43754,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "snow_terrain_tree_camphor_winter_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43768,7 +43768,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_camphor_winter_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43782,7 +43782,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "snow_terrain_tree_camphor_winter_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43796,7 +43796,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_camphor_winter_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43810,7 +43810,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "snow_terrain_tree_camphor_winter_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43824,7 +43824,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_spring_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43838,7 +43838,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_spring_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43852,7 +43852,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_spring_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43866,7 +43866,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_summer_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43880,7 +43880,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_summer_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43894,7 +43894,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_summer_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43908,7 +43908,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_tree_birch_autumn_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43922,7 +43922,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_autumn_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43936,7 +43936,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_autumn_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43950,7 +43950,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_winter_0": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43964,7 +43964,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "snow_terrain_tree_birch_winter_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43978,7 +43978,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_winter_1": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -43992,7 +43992,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "snow_terrain_tree_birch_winter_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -44006,7 +44006,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_tree_birch_winter_2": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -44020,7 +44020,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "snow_terrain_tree_birch_winter_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -44034,7 +44034,7 @@ window.GAME_ATLAS = {
       "sy": 304
     },
     "terrain_logs_3": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44048,7 +44048,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_logs_3": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44062,7 +44062,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_logs_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44076,7 +44076,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_logs_2": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44090,7 +44090,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_logs_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44104,7 +44104,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_logs_1": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44118,7 +44118,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_rock_granite_iron_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44132,7 +44132,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_iron_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44146,7 +44146,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_granite_iron_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44160,7 +44160,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_iron_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44174,7 +44174,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_granite_iron_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44188,7 +44188,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_granite_iron_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44202,7 +44202,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_granite_copper_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44216,7 +44216,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_copper_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44230,7 +44230,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_rock_granite_copper_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44244,7 +44244,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_copper_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44258,7 +44258,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_rock_granite_copper_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44272,7 +44272,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_copper_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44286,7 +44286,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_rock_granite_crystal_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44300,7 +44300,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_crystal_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44314,7 +44314,7 @@ window.GAME_ATLAS = {
       "sy": 464
     },
     "terrain_rock_granite_crystal_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44328,7 +44328,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_crystal_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44342,7 +44342,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_granite_crystal_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44356,7 +44356,7 @@ window.GAME_ATLAS = {
       "sy": 320
     },
     "snow_terrain_rock_granite_crystal_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44370,7 +44370,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_slate_iron_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44384,7 +44384,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_rock_slate_iron_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44398,7 +44398,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_iron_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44412,7 +44412,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_rock_slate_iron_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44426,7 +44426,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_iron_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44440,7 +44440,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_rock_slate_iron_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44454,7 +44454,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_copper_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44468,7 +44468,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_copper_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44482,7 +44482,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_slate_copper_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44496,7 +44496,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_copper_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44510,7 +44510,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_slate_copper_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44524,7 +44524,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_copper_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44538,7 +44538,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_crystal_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44552,7 +44552,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_crystal_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44566,7 +44566,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_crystal_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44580,7 +44580,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_crystal_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44594,7 +44594,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_slate_crystal_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44608,7 +44608,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_slate_crystal_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44622,7 +44622,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_rock_sandstone_iron_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44636,7 +44636,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_iron_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44650,7 +44650,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_sandstone_iron_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44664,7 +44664,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_sandstone_iron_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44678,7 +44678,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_sandstone_iron_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44692,7 +44692,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_terrain_rock_sandstone_iron_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44706,7 +44706,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_sandstone_copper_ore_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44720,7 +44720,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_copper_ore_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44734,7 +44734,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_sandstone_copper_ore_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44748,7 +44748,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_copper_ore_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44762,7 +44762,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_sandstone_copper_ore_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44776,7 +44776,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_copper_ore_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44790,7 +44790,7 @@ window.GAME_ATLAS = {
       "sy": 624
     },
     "terrain_rock_sandstone_crystal_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44804,7 +44804,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_crystal_0": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44818,7 +44818,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_sandstone_crystal_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44832,7 +44832,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_crystal_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44846,7 +44846,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rock_sandstone_crystal_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44860,7 +44860,7 @@ window.GAME_ATLAS = {
       "sy": 448
     },
     "snow_terrain_rock_sandstone_crystal_2": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -44874,7 +44874,7 @@ window.GAME_ATLAS = {
       "sy": 752
     },
     "terrain_rubble_3": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44888,7 +44888,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_rubble_3": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44902,7 +44902,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_dirt_3": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44916,7 +44916,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_dirt_3": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44930,7 +44930,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_rubble_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44944,7 +44944,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_rubble_2": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44958,7 +44958,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_dirt_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44972,7 +44972,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_dirt_2": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -44986,7 +44986,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_rubble_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -45000,7 +45000,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_rubble_1": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -45014,7 +45014,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_dirt_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -45028,7 +45028,7 @@ window.GAME_ATLAS = {
       "sy": 704
     },
     "snow_terrain_dirt_1": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 96,
@@ -45042,7 +45042,7 @@ window.GAME_ATLAS = {
       "sy": 880
     },
     "terrain_shore_stone_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45056,7 +45056,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_shore_stone_0": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45070,7 +45070,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "terrain_tuft_0": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45084,7 +45084,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_tuft_0": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45098,7 +45098,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "terrain_shore_stone_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45112,7 +45112,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_shore_stone_1": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45126,7 +45126,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "terrain_tuft_1": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45140,7 +45140,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_tuft_1": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45154,7 +45154,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "terrain_shore_stone_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45168,7 +45168,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_shore_stone_2": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45182,7 +45182,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "terrain_tuft_2": {
-      "file": "sheet_536.png",
+      "file": "sheet_537.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45196,7 +45196,7 @@ window.GAME_ATLAS = {
       "sy": 832
     },
     "snow_terrain_tuft_2": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 32,
       "frameHeight": 32,
@@ -45224,7 +45224,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_wood_x_one": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45252,7 +45252,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_wood_x_a": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45280,7 +45280,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_wood_x_b": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45308,7 +45308,7 @@ window.GAME_ATLAS = {
       "sy": 698
     },
     "snow_bridge_wood_y_one": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45336,7 +45336,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_wood_y_a": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45364,7 +45364,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_wood_y_b": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45392,7 +45392,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_stone_x_one": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45420,7 +45420,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_stone_x_a": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45448,7 +45448,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_stone_x_b": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45476,7 +45476,7 @@ window.GAME_ATLAS = {
       "sy": 586
     },
     "snow_bridge_stone_y_one": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45504,7 +45504,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_stone_y_a": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45532,7 +45532,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_stone_y_b": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 112,
@@ -45641,7 +45641,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_material_shed_empty": {
-      "file": "sheet_608.png",
+      "file": "sheet_609.png",
       "frames": 1,
       "frameWidth": 680,
       "frameHeight": 600,
@@ -45723,7 +45723,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_material_shed_half": {
-      "file": "sheet_610.png",
+      "file": "sheet_611.png",
       "frames": 1,
       "frameWidth": 680,
       "frameHeight": 600,
@@ -45805,7 +45805,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_material_shed_full": {
-      "file": "sheet_609.png",
+      "file": "sheet_610.png",
       "frames": 1,
       "frameWidth": 680,
       "frameHeight": 600,
@@ -45835,7 +45835,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "robot_lumber_move": {
-      "file": "sheet_508.png",
+      "file": "sheet_509.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -45846,10 +45846,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "robot_lumber_work": {
-      "file": "sheet_508.png",
+      "file": "sheet_509.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -45860,10 +45860,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "robot_lumber_rest": {
-      "file": "sheet_508.png",
+      "file": "sheet_509.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -45874,7 +45874,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "robot_mine_move": {
       "file": "sheet_509.png",
@@ -45888,7 +45888,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "robot_mine_work": {
       "file": "sheet_509.png",
@@ -45902,7 +45902,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 896
     },
     "robot_mine_rest": {
       "file": "sheet_509.png",
@@ -45916,7 +45916,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 768
     },
     "robot_grade_move": {
       "file": "sheet_507.png",
@@ -45930,10 +45930,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 736
     },
     "robot_grade_work": {
-      "file": "sheet_507.png",
+      "file": "sheet_508.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -45944,7 +45944,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "robot_grade_rest": {
       "file": "sheet_507.png",
@@ -45958,7 +45958,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 864
     },
     "ui_mat_wood": {
       "file": "ui_mat_wood.png",
@@ -47569,7 +47569,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "terrain_mine_coal": {
-      "file": "sheet_531.png",
+      "file": "sheet_532.png",
       "frames": 1,
       "frameWidth": 562,
       "frameHeight": 532,
@@ -47585,7 +47585,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_coal": {
-      "file": "sheet_658.png",
+      "file": "sheet_659.png",
       "frames": 1,
       "frameWidth": 562,
       "frameHeight": 532,
@@ -47601,7 +47601,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_iron_ore": {
-      "file": "sheet_530.png",
+      "file": "sheet_531.png",
       "frames": 1,
       "frameWidth": 578,
       "frameHeight": 542,
@@ -47617,7 +47617,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_iron_ore": {
-      "file": "sheet_657.png",
+      "file": "sheet_658.png",
       "frames": 1,
       "frameWidth": 578,
       "frameHeight": 542,
@@ -47633,7 +47633,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_copper_ore": {
-      "file": "sheet_532.png",
+      "file": "sheet_533.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 497,
@@ -47649,7 +47649,7 @@ window.GAME_ATLAS = {
       "sy": 507
     },
     "snow_terrain_mine_copper_ore": {
-      "file": "sheet_659.png",
+      "file": "sheet_660.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 497,
@@ -47665,7 +47665,7 @@ window.GAME_ATLAS = {
       "sy": 507
     },
     "terrain_mine_amethyst": {
-      "file": "sheet_528.png",
+      "file": "sheet_529.png",
       "frames": 1,
       "frameWidth": 518,
       "frameHeight": 581,
@@ -47681,7 +47681,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_amethyst": {
-      "file": "sheet_655.png",
+      "file": "sheet_656.png",
       "frames": 1,
       "frameWidth": 518,
       "frameHeight": 581,
@@ -47697,7 +47697,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_rose_quartz": {
-      "file": "sheet_524.png",
+      "file": "sheet_525.png",
       "frames": 1,
       "frameWidth": 524,
       "frameHeight": 670,
@@ -47713,7 +47713,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_rose_quartz": {
-      "file": "sheet_651.png",
+      "file": "sheet_652.png",
       "frames": 1,
       "frameWidth": 524,
       "frameHeight": 670,
@@ -47729,7 +47729,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_citrine": {
-      "file": "sheet_515.png",
+      "file": "sheet_516.png",
       "frames": 1,
       "frameWidth": 535,
       "frameHeight": 680,
@@ -47745,7 +47745,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_citrine": {
-      "file": "sheet_650.png",
+      "file": "sheet_651.png",
       "frames": 1,
       "frameWidth": 535,
       "frameHeight": 680,
@@ -47761,7 +47761,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_crystal_mix": {
-      "file": "sheet_533.png",
+      "file": "sheet_534.png",
       "frames": 1,
       "frameWidth": 529,
       "frameHeight": 492,
@@ -47777,7 +47777,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_crystal_mix": {
-      "file": "sheet_660.png",
+      "file": "sheet_661.png",
       "frames": 1,
       "frameWidth": 529,
       "frameHeight": 492,
@@ -47793,7 +47793,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_iron_ore_wild": {
-      "file": "sheet_533.png",
+      "file": "sheet_534.png",
       "frames": 1,
       "frameWidth": 540,
       "frameHeight": 484,
@@ -47809,7 +47809,7 @@ window.GAME_ATLAS = {
       "sy": 492
     },
     "snow_terrain_mine_iron_ore_wild": {
-      "file": "sheet_660.png",
+      "file": "sheet_661.png",
       "frames": 1,
       "frameWidth": 540,
       "frameHeight": 484,
@@ -47825,7 +47825,7 @@ window.GAME_ATLAS = {
       "sy": 492
     },
     "terrain_mine_copper_ore_wild": {
-      "file": "sheet_534.png",
+      "file": "sheet_535.png",
       "frames": 1,
       "frameWidth": 542,
       "frameHeight": 475,
@@ -47841,7 +47841,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_copper_ore_wild": {
-      "file": "sheet_661.png",
+      "file": "sheet_662.png",
       "frames": 1,
       "frameWidth": 542,
       "frameHeight": 475,
@@ -47857,7 +47857,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_coal_wild": {
-      "file": "sheet_532.png",
+      "file": "sheet_533.png",
       "frames": 1,
       "frameWidth": 541,
       "frameHeight": 507,
@@ -47873,7 +47873,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_coal_wild": {
-      "file": "sheet_659.png",
+      "file": "sheet_660.png",
       "frames": 1,
       "frameWidth": 541,
       "frameHeight": 507,
@@ -47889,7 +47889,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_amethyst_wild": {
-      "file": "sheet_527.png",
+      "file": "sheet_528.png",
       "frames": 1,
       "frameWidth": 534,
       "frameHeight": 605,
@@ -47905,7 +47905,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_amethyst_wild": {
-      "file": "sheet_654.png",
+      "file": "sheet_655.png",
       "frames": 1,
       "frameWidth": 534,
       "frameHeight": 605,
@@ -47921,7 +47921,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_rose_quartz_wild": {
-      "file": "sheet_526.png",
+      "file": "sheet_527.png",
       "frames": 1,
       "frameWidth": 535,
       "frameHeight": 640,
@@ -47937,7 +47937,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_rose_quartz_wild": {
-      "file": "sheet_653.png",
+      "file": "sheet_654.png",
       "frames": 1,
       "frameWidth": 535,
       "frameHeight": 640,
@@ -47953,7 +47953,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_citrine_wild": {
-      "file": "sheet_525.png",
+      "file": "sheet_526.png",
       "frames": 1,
       "frameWidth": 541,
       "frameHeight": 661,
@@ -47969,7 +47969,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_citrine_wild": {
-      "file": "sheet_652.png",
+      "file": "sheet_653.png",
       "frames": 1,
       "frameWidth": 541,
       "frameHeight": 661,
@@ -47985,7 +47985,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_crystal_mix_wild": {
-      "file": "sheet_529.png",
+      "file": "sheet_530.png",
       "frames": 1,
       "frameWidth": 567,
       "frameHeight": 553,
@@ -48001,7 +48001,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_crystal_mix_wild": {
-      "file": "sheet_656.png",
+      "file": "sheet_657.png",
       "frames": 1,
       "frameWidth": 567,
       "frameHeight": 553,
@@ -48017,7 +48017,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall": {
-      "file": "sheet_528.png",
+      "file": "sheet_529.png",
       "frames": 1,
       "frameWidth": 279,
       "frameHeight": 573,
@@ -48033,7 +48033,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall_loop": {
-      "file": "sheet_522.png",
+      "file": "sheet_523.png",
       "frames": 7,
       "frameWidth": 445,
       "frameHeight": 668,
@@ -48049,7 +48049,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall_start": {
-      "file": "sheet_523.png",
+      "file": "sheet_524.png",
       "frames": 3,
       "frameWidth": 445,
       "frameHeight": 668,
@@ -48113,7 +48113,7 @@ window.GAME_ATLAS = {
       ]
     },
     "terrain_mine_smoky_quartz_wild": {
-      "file": "sheet_514.png",
+      "file": "sheet_515.png",
       "frames": 1,
       "frameWidth": 533,
       "frameHeight": 683,
@@ -48129,7 +48129,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_smoky_quartz_wild": {
-      "file": "sheet_649.png",
+      "file": "sheet_650.png",
       "frames": 1,
       "frameWidth": 533,
       "frameHeight": 683,
@@ -48145,7 +48145,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_mine_smoky_quartz": {
-      "file": "sheet_513.png",
+      "file": "sheet_514.png",
       "frames": 1,
       "frameWidth": 538,
       "frameHeight": 715,
@@ -48161,7 +48161,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_mine_smoky_quartz": {
-      "file": "sheet_648.png",
+      "file": "sheet_649.png",
       "frames": 1,
       "frameWidth": 538,
       "frameHeight": 715,
@@ -48174,10 +48174,10 @@ window.GAME_ATLAS = {
       "scale": 4,
       "cells": 2,
       "sx": 0,
-      "sy": 0
+      "sy": 192
     },
     "terrain_waterfall3_a": {
-      "file": "sheet_516.png",
+      "file": "sheet_517.png",
       "frames": 5,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48195,7 +48195,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall3w_a": {
-      "file": "sheet_519.png",
+      "file": "sheet_520.png",
       "frames": 5,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48213,7 +48213,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall3_b": {
-      "file": "sheet_518.png",
+      "file": "sheet_519.png",
       "frames": 5,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48231,7 +48231,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall3w_b": {
-      "file": "sheet_521.png",
+      "file": "sheet_522.png",
       "frames": 5,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48249,7 +48249,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall3_ab": {
-      "file": "sheet_517.png",
+      "file": "sheet_518.png",
       "frames": 10,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48267,7 +48267,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_waterfall3w_ab": {
-      "file": "sheet_520.png",
+      "file": "sheet_521.png",
       "frames": 10,
       "frameWidth": 534,
       "frameHeight": 668,
@@ -48406,7 +48406,7 @@ window.GAME_ATLAS = {
       ]
     },
     "rail_m00": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48417,10 +48417,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m00": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48430,11 +48430,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 0,
-      "sy": 384
+      "sx": 256,
+      "sy": 544
     },
     "rail_m01": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48445,10 +48445,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m01": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48458,11 +48458,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 128,
-      "sy": 384
+      "sx": 384,
+      "sy": 544
     },
     "rail_m02": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48473,10 +48473,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m02": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48486,11 +48486,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 256,
-      "sy": 384
+      "sx": 512,
+      "sy": 544
     },
     "rail_m03": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48501,10 +48501,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m03": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48514,11 +48514,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 384,
-      "sy": 384
+      "sx": 640,
+      "sy": 544
     },
     "rail_m04": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48529,10 +48529,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m04": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48542,11 +48542,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 512,
-      "sy": 384
+      "sx": 768,
+      "sy": 544
     },
     "rail_m05": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48557,10 +48557,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_m05": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48570,11 +48570,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 640,
-      "sy": 384
+      "sx": 896,
+      "sy": 544
     },
     "rail_m06": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48585,10 +48585,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "snow_rail_m06": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48598,11 +48598,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 384
+      "sx": 0,
+      "sy": 672
     },
     "rail_m07": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48613,10 +48613,164 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 768
+      "sy": 384
     },
     "snow_rail_m07": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 128,
+      "sy": 672
+    },
+    "rail_m08": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 256,
+      "sy": 384
+    },
+    "snow_rail_m08": {
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 256,
+      "sy": 672
+    },
+    "rail_m09": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 384,
+      "sy": 384
+    },
+    "snow_rail_m09": {
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 384,
+      "sy": 672
+    },
+    "rail_m10": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 384
+    },
+    "snow_rail_m10": {
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 672
+    },
+    "rail_m11": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 640,
+      "sy": 384
+    },
+    "snow_rail_m11": {
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 640,
+      "sy": 672
+    },
+    "rail_m12": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 768,
+      "sy": 384
+    },
+    "snow_rail_m12": {
+      "file": "sheet_648.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 768,
+      "sy": 672
+    },
+    "rail_m13": {
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48629,148 +48783,8 @@ window.GAME_ATLAS = {
       "sx": 896,
       "sy": 384
     },
-    "rail_m08": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 256,
-      "sy": 768
-    },
-    "snow_rail_m08": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 512
-    },
-    "rail_m09": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 384,
-      "sy": 768
-    },
-    "snow_rail_m09": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 128,
-      "sy": 512
-    },
-    "rail_m10": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 768
-    },
-    "snow_rail_m10": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 256,
-      "sy": 512
-    },
-    "rail_m11": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 640,
-      "sy": 768
-    },
-    "snow_rail_m11": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 384,
-      "sy": 512
-    },
-    "rail_m12": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 768,
-      "sy": 768
-    },
-    "snow_rail_m12": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 512
-    },
-    "rail_m13": {
-      "file": "sheet_504.png",
+    "snow_rail_m13": {
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48781,24 +48795,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 768
-    },
-    "snow_rail_m13": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 640,
-      "sy": 512
+      "sy": 672
     },
     "rail_m14": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48809,10 +48809,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "snow_rail_m14": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48822,11 +48822,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 512
+      "sx": 0,
+      "sy": 800
     },
     "rail_m15": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48837,10 +48837,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 896
+      "sy": 512
     },
     "snow_rail_m15": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48850,11 +48850,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 896,
-      "sy": 512
+      "sx": 128,
+      "sy": 800
     },
     "rail_exit": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48865,7 +48865,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 512
+      "sy": 128
     },
     "rail_cart_empty": {
       "file": "sheet_504.png",
@@ -48879,10 +48879,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48892,8 +48892,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 840,
-      "sy": 600
+      "sx": 128,
+      "sy": 0
     },
     "rail_cart_half": {
       "file": "sheet_504.png",
@@ -48907,10 +48907,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48920,8 +48920,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 128,
-      "sy": 128
+      "sx": 384,
+      "sy": 288
     },
     "rail_cart_full": {
       "file": "sheet_504.png",
@@ -48935,10 +48935,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48948,8 +48948,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 0,
-      "sy": 0
+      "sx": 256,
+      "sy": 160
     },
     "building_heavy_charger_idle": {
       "file": "sheet_124.png",
@@ -48994,7 +48994,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_heavy_charger_idle": {
-      "file": "sheet_608.png",
+      "file": "sheet_609.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -49008,7 +49008,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_heavy_charger_charge": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -49022,7 +49022,7 @@ window.GAME_ATLAS = {
       "sy": 688
     },
     "robot_lumber_charge": {
-      "file": "sheet_508.png",
+      "file": "sheet_509.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -49033,10 +49033,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "robot_mine_charge": {
-      "file": "sheet_508.png",
+      "file": "sheet_509.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -49047,7 +49047,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 512
     },
     "robot_grade_charge": {
       "file": "sheet_507.png",
@@ -49061,7 +49061,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 608
     },
     "ui_rail": {
       "file": "ui_rail.png",
@@ -49135,10 +49135,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_e": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49148,8 +49148,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 0,
-      "sy": 800
+      "sx": 256,
+      "sy": 0
     },
     "rail_cart_empty_w": {
       "file": "sheet_504.png",
@@ -49163,10 +49163,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_w": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49176,8 +49176,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 640,
-      "sy": 800
+      "sx": 896,
+      "sy": 0
     },
     "rail_cart_empty_s": {
       "file": "sheet_504.png",
@@ -49191,10 +49191,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_s": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49204,8 +49204,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 512,
-      "sy": 800
+      "sx": 768,
+      "sy": 0
     },
     "rail_cart_empty_n": {
       "file": "sheet_504.png",
@@ -49219,10 +49219,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_n": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49232,8 +49232,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 384,
-      "sy": 800
+      "sx": 640,
+      "sy": 0
     },
     "rail_cart_half_e": {
       "file": "sheet_504.png",
@@ -49247,10 +49247,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half_e": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49260,11 +49260,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 256,
-      "sy": 128
+      "sx": 512,
+      "sy": 288
     },
     "rail_cart_half_w": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49275,10 +49275,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "snow_rail_cart_half_w": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49288,8 +49288,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 896,
-      "sy": 128
+      "sx": 128,
+      "sy": 416
     },
     "rail_cart_half_s": {
       "file": "sheet_504.png",
@@ -49303,10 +49303,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half_s": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49316,8 +49316,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 128
+      "sx": 0,
+      "sy": 416
     },
     "rail_cart_half_n": {
       "file": "sheet_504.png",
@@ -49331,10 +49331,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half_n": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49344,8 +49344,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 640,
-      "sy": 128
+      "sx": 896,
+      "sy": 288
     },
     "rail_cart_full_e": {
       "file": "sheet_504.png",
@@ -49359,10 +49359,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_e": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49372,8 +49372,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 128,
-      "sy": 0
+      "sx": 384,
+      "sy": 160
     },
     "rail_cart_full_w": {
       "file": "sheet_504.png",
@@ -49387,10 +49387,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_w": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49400,8 +49400,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 0
+      "sx": 0,
+      "sy": 288
     },
     "rail_cart_full_s": {
       "file": "sheet_504.png",
@@ -49415,10 +49415,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_s": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49428,8 +49428,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 640,
-      "sy": 0
+      "sx": 896,
+      "sy": 160
     },
     "rail_cart_full_n": {
       "file": "sheet_504.png",
@@ -49443,10 +49443,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_n": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49456,8 +49456,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 512,
-      "sy": 0
+      "sx": 768,
+      "sy": 160
     },
     "loco_lumber_e": {
       "file": "sheet_202.png",
@@ -49474,7 +49474,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_loco_lumber_e": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49502,7 +49502,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_loco_lumber_w": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49530,7 +49530,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_loco_lumber_s": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49558,7 +49558,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_loco_lumber_n": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49586,7 +49586,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_loco_mine_e": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49614,7 +49614,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_loco_mine_w": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49642,7 +49642,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_loco_mine_s": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49670,7 +49670,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_loco_mine_n": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49698,7 +49698,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_loco_grade_e": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49726,7 +49726,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_loco_grade_w": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49754,7 +49754,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_loco_grade_s": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49782,7 +49782,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_loco_grade_n": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49796,7 +49796,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "rail_fence_e1": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49807,10 +49807,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 512
+      "sy": 128
     },
     "snow_rail_fence_e1": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49820,11 +49820,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 512,
-      "sy": 256
+      "sx": 768,
+      "sy": 416
     },
     "rail_fence_e2": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49835,10 +49835,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 512
+      "sy": 128
     },
     "snow_rail_fence_e2": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49848,11 +49848,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 640,
-      "sy": 256
+      "sx": 896,
+      "sy": 416
     },
     "rail_fence_e4": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49863,10 +49863,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_fence_e4": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49876,11 +49876,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 256
+      "sx": 0,
+      "sy": 544
     },
     "rail_fence_e8": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49891,80 +49891,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_fence_e8": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 896,
-      "sy": 256
-    },
-    "rail_cross_x": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 384,
-      "sy": 384
-    },
-    "snow_rail_cross_x": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 256,
-      "sy": 256
-    },
-    "rail_cross_y": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 512,
-      "sy": 384
-    },
-    "snow_rail_cross_y": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 384,
-      "sy": 256
-    },
-    "rail_end_yellow_m01": {
-      "file": "sheet_504.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49975,24 +49905,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 512
+      "sy": 544
     },
-    "rail_end_yellow_m02": {
-      "file": "sheet_504.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 256,
-      "sy": 512
-    },
-    "rail_end_yellow_m04": {
-      "file": "sheet_504.png",
+    "rail_cross_x": {
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50003,10 +49919,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 512
+      "sy": 0
     },
-    "rail_end_yellow_m08": {
-      "file": "sheet_504.png",
+    "snow_rail_cross_x": {
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50017,10 +49933,24 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 512
+      "sy": 416
     },
-    "rail_end_hump_m01": {
-      "file": "sheet_504.png",
+    "rail_cross_y": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 0
+    },
+    "snow_rail_cross_y": {
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50031,10 +49961,80 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 384
+      "sy": 416
+    },
+    "rail_end_yellow_m01": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 128,
+      "sy": 128
+    },
+    "rail_end_yellow_m02": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 256,
+      "sy": 128
+    },
+    "rail_end_yellow_m04": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 384,
+      "sy": 128
+    },
+    "rail_end_yellow_m08": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 512,
+      "sy": 128
+    },
+    "rail_end_hump_m01": {
+      "file": "sheet_505.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 640,
+      "sy": 0
     },
     "rail_end_hump_m02": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50045,10 +50045,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "rail_end_hump_m04": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50059,10 +50059,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "rail_end_hump_m08": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50073,10 +50073,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
     "rail_station": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50087,10 +50087,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 768,
-      "sy": 800
+      "sy": 416
     },
     "rail_station_light": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50101,10 +50101,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 896,
-      "sy": 800
+      "sy": 416
     },
     "snow_rail_station": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50114,8 +50114,8 @@ window.GAME_ATLAS = {
         64,
         128
       ],
-      "sx": 712,
-      "sy": 600
+      "sx": 0,
+      "sy": 0
     },
     "ui_rail_fence": {
       "file": "ui_rail_fence.png",
@@ -50180,7 +50180,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "snow_collect_point": {
-      "file": "sheet_615.png",
+      "file": "sheet_616.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50244,7 +50244,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_garage_x": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -50308,7 +50308,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_garage_y": {
-      "file": "sheet_607.png",
+      "file": "sheet_608.png",
       "frames": 1,
       "frameWidth": 256,
       "frameHeight": 256,
@@ -50350,7 +50350,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "rail_lamp_e1": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50361,10 +50361,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 768,
-      "sy": 640
+      "sy": 256
     },
     "rail_lamp_e1_light": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50375,10 +50375,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 896,
-      "sy": 640
+      "sy": 256
     },
     "snow_rail_lamp_e1": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50388,11 +50388,11 @@ window.GAME_ATLAS = {
         64,
         128
       ],
-      "sx": 200,
-      "sy": 600
+      "sx": 400,
+      "sy": 792
     },
     "rail_lamp_e2": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50403,10 +50403,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 0,
-      "sy": 800
+      "sy": 416
     },
     "rail_lamp_e2_light": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50417,10 +50417,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 128,
-      "sy": 800
+      "sy": 416
     },
     "snow_rail_lamp_e2": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50430,11 +50430,11 @@ window.GAME_ATLAS = {
         64,
         128
       ],
-      "sx": 328,
-      "sy": 600
+      "sx": 528,
+      "sy": 792
     },
     "rail_lamp_e4": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50445,10 +50445,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 256,
-      "sy": 800
+      "sy": 416
     },
     "rail_lamp_e4_light": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50459,10 +50459,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 384,
-      "sy": 800
+      "sy": 416
     },
     "snow_rail_lamp_e4": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50472,11 +50472,11 @@ window.GAME_ATLAS = {
         64,
         128
       ],
-      "sx": 456,
-      "sy": 600
+      "sx": 656,
+      "sy": 792
     },
     "rail_lamp_e8": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50487,10 +50487,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 512,
-      "sy": 800
+      "sy": 416
     },
     "rail_lamp_e8_light": {
-      "file": "sheet_503.png",
+      "file": "sheet_504.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50501,10 +50501,10 @@ window.GAME_ATLAS = {
         128
       ],
       "sx": 640,
-      "sy": 800
+      "sy": 416
     },
     "snow_rail_lamp_e8": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50514,8 +50514,8 @@ window.GAME_ATLAS = {
         64,
         128
       ],
-      "sx": 584,
-      "sy": 600
+      "sx": 784,
+      "sy": 792
     },
     "ui_collect_point": {
       "file": "ui_collect_point.png",
@@ -50592,7 +50592,7 @@ window.GAME_ATLAS = {
       "sy": 846
     },
     "snow_bridge_steel_x_one": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50620,7 +50620,7 @@ window.GAME_ATLAS = {
       "sy": 846
     },
     "snow_bridge_steel_x_a": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50648,7 +50648,7 @@ window.GAME_ATLAS = {
       "sy": 846
     },
     "snow_bridge_steel_x_b": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50676,7 +50676,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_steel_y_one": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50704,7 +50704,7 @@ window.GAME_ATLAS = {
       "sy": 846
     },
     "snow_bridge_steel_y_a": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50732,7 +50732,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_steel_y_b": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 192,
       "frameHeight": 160,
@@ -50862,10 +50862,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_es": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50875,8 +50875,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 256,
-      "sy": 800
+      "sx": 512,
+      "sy": 0
     },
     "rail_cart_empty_en": {
       "file": "sheet_504.png",
@@ -50890,10 +50890,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_en": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50903,8 +50903,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 128,
-      "sy": 800
+      "sx": 384,
+      "sy": 0
     },
     "rail_cart_empty_ws": {
       "file": "sheet_504.png",
@@ -50918,10 +50918,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_empty_ws": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50931,8 +50931,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 896,
-      "sy": 800
+      "sx": 128,
+      "sy": 160
     },
     "rail_cart_empty_wn": {
       "file": "sheet_504.png",
@@ -50946,10 +50946,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 0
+      "sy": 576
     },
     "snow_rail_cart_empty_wn": {
-      "file": "sheet_646.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50959,8 +50959,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 768,
-      "sy": 800
+      "sx": 0,
+      "sy": 160
     },
     "rail_cart_half_es": {
       "file": "sheet_504.png",
@@ -50974,10 +50974,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half_es": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50987,8 +50987,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 512,
-      "sy": 128
+      "sx": 768,
+      "sy": 288
     },
     "rail_cart_half_en": {
       "file": "sheet_504.png",
@@ -51002,10 +51002,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_half_en": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51015,11 +51015,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 384,
-      "sy": 128
+      "sx": 640,
+      "sy": 288
     },
     "rail_cart_half_ws": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51030,10 +51030,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "snow_rail_cart_half_ws": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51043,11 +51043,11 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 128,
-      "sy": 256
+      "sx": 384,
+      "sy": 416
     },
     "rail_cart_half_wn": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51058,10 +51058,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "snow_rail_cart_half_wn": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51071,8 +51071,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 0,
-      "sy": 256
+      "sx": 256,
+      "sy": 416
     },
     "rail_cart_full_es": {
       "file": "sheet_504.png",
@@ -51086,10 +51086,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_es": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51099,8 +51099,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 384,
-      "sy": 0
+      "sx": 640,
+      "sy": 160
     },
     "rail_cart_full_en": {
       "file": "sheet_504.png",
@@ -51114,10 +51114,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 128
+      "sy": 704
     },
     "snow_rail_cart_full_en": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51127,8 +51127,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 256,
-      "sy": 0
+      "sx": 512,
+      "sy": 160
     },
     "rail_cart_full_ws": {
       "file": "sheet_504.png",
@@ -51142,10 +51142,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_full_ws": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51155,8 +51155,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 0,
-      "sy": 128
+      "sx": 256,
+      "sy": 288
     },
     "rail_cart_full_wn": {
       "file": "sheet_504.png",
@@ -51170,10 +51170,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 832
     },
     "snow_rail_cart_full_wn": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51183,8 +51183,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 896,
-      "sy": 0
+      "sx": 128,
+      "sy": 288
     },
     "loco_lumber_es": {
       "file": "sheet_202.png",
@@ -51201,7 +51201,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_loco_lumber_es": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51229,7 +51229,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_loco_lumber_en": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51257,7 +51257,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_loco_lumber_ws": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51285,7 +51285,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_loco_lumber_wn": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51313,7 +51313,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_loco_mine_es": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51341,7 +51341,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_loco_mine_en": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51369,7 +51369,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_loco_mine_ws": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51397,7 +51397,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_loco_mine_wn": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51425,7 +51425,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_loco_grade_es": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51453,7 +51453,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_loco_grade_en": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51481,7 +51481,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_loco_grade_ws": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51509,7 +51509,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_loco_grade_wn": {
-      "file": "sheet_643.png",
+      "file": "sheet_644.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51523,7 +51523,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "rail_stop_red_m01": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51534,10 +51534,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 768,
-      "sy": 896
+      "sy": 512
     },
     "rail_stop_red_m02": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51548,7 +51548,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 896,
-      "sy": 896
+      "sy": 512
     },
     "rail_stop_red_m04": {
       "file": "sheet_505.png",
@@ -51562,7 +51562,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_red_m08": {
       "file": "sheet_505.png",
@@ -51576,7 +51576,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 128,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_yellow_m01": {
       "file": "sheet_505.png",
@@ -51590,7 +51590,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_yellow_m02": {
       "file": "sheet_505.png",
@@ -51604,7 +51604,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_yellow_m04": {
       "file": "sheet_505.png",
@@ -51618,7 +51618,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_yellow_m08": {
       "file": "sheet_505.png",
@@ -51632,10 +51632,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 0
+      "sy": 640
     },
     "rail_stop_hump_m01": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51646,10 +51646,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 256,
-      "sy": 896
+      "sy": 512
     },
     "rail_stop_hump_m02": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51660,10 +51660,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 384,
-      "sy": 896
+      "sy": 512
     },
     "rail_stop_hump_m04": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51674,10 +51674,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 512,
-      "sy": 896
+      "sy": 512
     },
     "rail_stop_hump_m08": {
-      "file": "sheet_504.png",
+      "file": "sheet_505.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -51688,7 +51688,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 640,
-      "sy": 896
+      "sy": 512
     },
     "ui_pt_battery_battery_l": {
       "file": "ui_pt_battery_battery_l.png",
@@ -51991,7 +51991,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_chihuahua_adult_idle": {
-      "file": "sheet_291.png",
+      "file": "sheet_288.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52003,10 +52003,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_chihuahua_adult_walk": {
-      "file": "sheet_288.png",
+      "file": "sheet_289.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52036,7 +52036,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chihuahua_adult_sleep": {
-      "file": "sheet_291.png",
+      "file": "sheet_294.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52048,10 +52048,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_chihuahua_young_idle": {
-      "file": "sheet_291.png",
+      "file": "sheet_294.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52063,10 +52063,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_chihuahua_young_walk": {
-      "file": "sheet_290.png",
+      "file": "sheet_291.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52081,7 +52081,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chihuahua_young_play": {
-      "file": "sheet_289.png",
+      "file": "sheet_290.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52096,7 +52096,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chihuahua_young_sleep": {
-      "file": "sheet_291.png",
+      "file": "sheet_294.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52108,7 +52108,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_chihuahua": {
       "file": "ui_pet_chihuahua.png",
@@ -52129,7 +52129,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_beagle_adult_idle": {
-      "file": "sheet_255.png",
+      "file": "sheet_258.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52141,10 +52141,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_beagle_adult_walk": {
-      "file": "sheet_254.png",
+      "file": "sheet_255.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52159,7 +52159,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_beagle_adult_run": {
-      "file": "sheet_253.png",
+      "file": "sheet_254.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52174,7 +52174,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_beagle_adult_sleep": {
-      "file": "sheet_255.png",
+      "file": "sheet_258.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52186,10 +52186,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_beagle_young_idle": {
-      "file": "sheet_261.png",
+      "file": "sheet_258.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52201,7 +52201,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_beagle_young_walk": {
       "file": "sheet_257.png",
@@ -52234,7 +52234,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_beagle_young_sleep": {
-      "file": "sheet_261.png",
+      "file": "sheet_258.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52246,7 +52246,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_beagle": {
       "file": "ui_pet_beagle.png",
@@ -52267,7 +52267,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_shihtzu_adult_idle": {
-      "file": "sheet_417.png",
+      "file": "sheet_420.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52279,7 +52279,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_shihtzu_adult_walk": {
       "file": "sheet_418.png",
@@ -52297,7 +52297,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shihtzu_adult_run": {
-      "file": "sheet_416.png",
+      "file": "sheet_417.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52312,7 +52312,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shihtzu_adult_sleep": {
-      "file": "sheet_423.png",
+      "file": "sheet_420.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52324,10 +52324,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_shihtzu_young_idle": {
-      "file": "sheet_423.png",
+      "file": "sheet_420.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52339,10 +52339,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_shihtzu_young_walk": {
-      "file": "sheet_420.png",
+      "file": "sheet_421.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52372,7 +52372,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shihtzu_young_sleep": {
-      "file": "sheet_423.png",
+      "file": "sheet_426.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52384,7 +52384,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_shihtzu": {
       "file": "ui_pet_shihtzu.png",
@@ -52405,7 +52405,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_yorkie_adult_idle": {
-      "file": "sheet_447.png",
+      "file": "sheet_450.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52417,10 +52417,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_yorkie_adult_walk": {
-      "file": "sheet_446.png",
+      "file": "sheet_447.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52435,7 +52435,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_yorkie_adult_run": {
-      "file": "sheet_445.png",
+      "file": "sheet_446.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52450,7 +52450,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_yorkie_adult_sleep": {
-      "file": "sheet_447.png",
+      "file": "sheet_450.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52462,7 +52462,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_yorkie_young_idle": {
       "file": "sheet_450.png",
@@ -52477,7 +52477,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_yorkie_young_walk": {
       "file": "sheet_449.png",
@@ -52522,7 +52522,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_yorkie": {
       "file": "ui_pet_yorkie.png",
@@ -52543,7 +52543,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_pug_adult_idle": {
-      "file": "sheet_375.png",
+      "file": "sheet_378.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52555,10 +52555,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_pug_adult_walk": {
-      "file": "sheet_374.png",
+      "file": "sheet_375.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52573,7 +52573,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pug_adult_run": {
-      "file": "sheet_373.png",
+      "file": "sheet_374.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52588,7 +52588,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pug_adult_sleep": {
-      "file": "sheet_375.png",
+      "file": "sheet_378.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52600,10 +52600,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_pug_young_idle": {
-      "file": "sheet_381.png",
+      "file": "sheet_378.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52615,7 +52615,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_pug_young_walk": {
       "file": "sheet_377.png",
@@ -52648,7 +52648,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_pug_young_sleep": {
-      "file": "sheet_381.png",
+      "file": "sheet_378.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52660,7 +52660,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_pug": {
       "file": "ui_pet_pug.png",
@@ -52681,7 +52681,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_papillon_adult_idle": {
-      "file": "sheet_357.png",
+      "file": "sheet_360.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52693,10 +52693,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_papillon_adult_walk": {
-      "file": "sheet_355.png",
+      "file": "sheet_356.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52711,7 +52711,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_papillon_adult_run": {
-      "file": "sheet_354.png",
+      "file": "sheet_355.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52726,7 +52726,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_papillon_adult_sleep": {
-      "file": "sheet_357.png",
+      "file": "sheet_360.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52738,10 +52738,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_papillon_young_idle": {
-      "file": "sheet_357.png",
+      "file": "sheet_360.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52753,7 +52753,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_papillon_young_walk": {
       "file": "sheet_358.png",
@@ -52771,7 +52771,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_papillon_young_play": {
-      "file": "sheet_356.png",
+      "file": "sheet_357.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52786,7 +52786,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_papillon_young_sleep": {
-      "file": "sheet_363.png",
+      "file": "sheet_360.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52798,7 +52798,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_papillon": {
       "file": "ui_pet_papillon.png",
@@ -52819,7 +52819,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_schnauzer_adult_idle": {
-      "file": "sheet_399.png",
+      "file": "sheet_402.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52831,10 +52831,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_schnauzer_adult_walk": {
-      "file": "sheet_398.png",
+      "file": "sheet_399.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52849,7 +52849,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_schnauzer_adult_run": {
-      "file": "sheet_397.png",
+      "file": "sheet_398.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52864,7 +52864,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_schnauzer_adult_sleep": {
-      "file": "sheet_399.png",
+      "file": "sheet_402.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52876,10 +52876,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_schnauzer_young_idle": {
-      "file": "sheet_405.png",
+      "file": "sheet_402.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52891,7 +52891,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_schnauzer_young_walk": {
       "file": "sheet_401.png",
@@ -52924,7 +52924,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_schnauzer_young_sleep": {
-      "file": "sheet_405.png",
+      "file": "sheet_402.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52936,7 +52936,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_schnauzer": {
       "file": "ui_pet_schnauzer.png",
@@ -52957,7 +52957,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_akita_adult_idle": {
-      "file": "sheet_249.png",
+      "file": "sheet_252.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -52969,7 +52969,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 672
+      "sy": 448
     },
     "pet_akita_adult_walk": {
       "file": "sheet_250.png",
@@ -52987,7 +52987,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_akita_adult_run": {
-      "file": "sheet_248.png",
+      "file": "sheet_249.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53002,7 +53002,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_akita_adult_sleep": {
-      "file": "sheet_255.png",
+      "file": "sheet_252.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53014,10 +53014,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 640
     },
     "pet_akita_young_idle": {
-      "file": "sheet_255.png",
+      "file": "sheet_252.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53029,10 +53029,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 832
     },
     "pet_akita_young_walk": {
-      "file": "sheet_252.png",
+      "file": "sheet_253.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53062,7 +53062,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_akita_young_sleep": {
-      "file": "sheet_255.png",
+      "file": "sheet_258.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53074,7 +53074,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_akita": {
       "file": "ui_pet_akita.png",
@@ -53095,7 +53095,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_dalmatian_adult_idle": {
-      "file": "sheet_309.png",
+      "file": "sheet_312.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53107,10 +53107,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_dalmatian_adult_walk": {
-      "file": "sheet_307.png",
+      "file": "sheet_308.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53125,7 +53125,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dalmatian_adult_run": {
-      "file": "sheet_306.png",
+      "file": "sheet_307.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53140,7 +53140,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dalmatian_adult_sleep": {
-      "file": "sheet_309.png",
+      "file": "sheet_312.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53152,10 +53152,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_dalmatian_young_idle": {
-      "file": "sheet_309.png",
+      "file": "sheet_312.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53167,7 +53167,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_dalmatian_young_walk": {
       "file": "sheet_310.png",
@@ -53185,7 +53185,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dalmatian_young_play": {
-      "file": "sheet_308.png",
+      "file": "sheet_309.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53200,7 +53200,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_dalmatian_young_sleep": {
-      "file": "sheet_315.png",
+      "file": "sheet_312.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53212,7 +53212,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_dalmatian": {
       "file": "ui_pet_dalmatian.png",
@@ -53233,7 +53233,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_bullterrier_adult_idle": {
-      "file": "sheet_279.png",
+      "file": "sheet_282.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53245,10 +53245,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_bullterrier_adult_walk": {
-      "file": "sheet_278.png",
+      "file": "sheet_279.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53263,7 +53263,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bullterrier_adult_run": {
-      "file": "sheet_277.png",
+      "file": "sheet_278.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53278,7 +53278,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bullterrier_adult_sleep": {
-      "file": "sheet_279.png",
+      "file": "sheet_282.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53290,10 +53290,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_bullterrier_young_idle": {
-      "file": "sheet_285.png",
+      "file": "sheet_282.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53305,7 +53305,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_bullterrier_young_walk": {
       "file": "sheet_281.png",
@@ -53338,7 +53338,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_bullterrier_young_sleep": {
-      "file": "sheet_285.png",
+      "file": "sheet_282.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53350,7 +53350,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_bullterrier": {
       "file": "ui_pet_bullterrier.png",
@@ -53371,7 +53371,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_chowchow_adult_idle": {
-      "file": "sheet_297.png",
+      "file": "sheet_294.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53383,7 +53383,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_chowchow_adult_walk": {
       "file": "sheet_293.png",
@@ -53416,7 +53416,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chowchow_adult_sleep": {
-      "file": "sheet_297.png",
+      "file": "sheet_294.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53428,10 +53428,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_chowchow_young_idle": {
-      "file": "sheet_297.png",
+      "file": "sheet_300.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53443,10 +53443,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_chowchow_young_walk": {
-      "file": "sheet_295.png",
+      "file": "sheet_296.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53461,7 +53461,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chowchow_young_play": {
-      "file": "sheet_294.png",
+      "file": "sheet_295.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53476,7 +53476,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_chowchow_young_sleep": {
-      "file": "sheet_297.png",
+      "file": "sheet_300.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53488,7 +53488,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_chowchow": {
       "file": "ui_pet_chowchow.png",
@@ -53509,7 +53509,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_samoyed_adult_idle": {
-      "file": "sheet_393.png",
+      "file": "sheet_396.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53521,7 +53521,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_samoyed_adult_walk": {
       "file": "sheet_394.png",
@@ -53539,7 +53539,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_samoyed_adult_run": {
-      "file": "sheet_392.png",
+      "file": "sheet_393.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53554,7 +53554,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_samoyed_adult_sleep": {
-      "file": "sheet_399.png",
+      "file": "sheet_396.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53566,10 +53566,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_samoyed_young_idle": {
-      "file": "sheet_399.png",
+      "file": "sheet_396.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53581,10 +53581,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_samoyed_young_walk": {
-      "file": "sheet_396.png",
+      "file": "sheet_397.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53614,7 +53614,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_samoyed_young_sleep": {
-      "file": "sheet_399.png",
+      "file": "sheet_402.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53626,7 +53626,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_samoyed": {
       "file": "ui_pet_samoyed.png",
@@ -53647,7 +53647,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_shepherd_adult_idle": {
-      "file": "sheet_411.png",
+      "file": "sheet_408.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53659,10 +53659,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_shepherd_adult_walk": {
-      "file": "sheet_408.png",
+      "file": "sheet_409.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53692,7 +53692,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shepherd_adult_sleep": {
-      "file": "sheet_411.png",
+      "file": "sheet_414.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53704,10 +53704,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_shepherd_young_idle": {
-      "file": "sheet_411.png",
+      "file": "sheet_414.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53719,10 +53719,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_shepherd_young_walk": {
-      "file": "sheet_410.png",
+      "file": "sheet_411.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53737,7 +53737,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shepherd_young_play": {
-      "file": "sheet_409.png",
+      "file": "sheet_410.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53752,7 +53752,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_shepherd_young_sleep": {
-      "file": "sheet_411.png",
+      "file": "sheet_414.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53764,7 +53764,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_shepherd": {
       "file": "ui_pet_shepherd.png",
@@ -53785,7 +53785,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_doberman_adult_idle": {
-      "file": "sheet_315.png",
+      "file": "sheet_312.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53797,10 +53797,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_doberman_adult_walk": {
-      "file": "sheet_312.png",
+      "file": "sheet_313.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53830,7 +53830,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_doberman_adult_sleep": {
-      "file": "sheet_315.png",
+      "file": "sheet_318.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53842,10 +53842,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_doberman_young_idle": {
-      "file": "sheet_315.png",
+      "file": "sheet_318.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53857,10 +53857,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_doberman_young_walk": {
-      "file": "sheet_314.png",
+      "file": "sheet_315.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53875,7 +53875,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_doberman_young_play": {
-      "file": "sheet_313.png",
+      "file": "sheet_314.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53890,7 +53890,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_doberman_young_sleep": {
-      "file": "sheet_315.png",
+      "file": "sheet_318.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53902,7 +53902,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_doberman": {
       "file": "ui_pet_doberman.png",
@@ -53923,7 +53923,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_rottweiler_adult_idle": {
-      "file": "sheet_387.png",
+      "file": "sheet_384.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53935,10 +53935,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_rottweiler_adult_walk": {
-      "file": "sheet_384.png",
+      "file": "sheet_385.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53968,7 +53968,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_rottweiler_adult_sleep": {
-      "file": "sheet_387.png",
+      "file": "sheet_390.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53980,10 +53980,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_rottweiler_young_idle": {
-      "file": "sheet_387.png",
+      "file": "sheet_390.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -53995,10 +53995,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_rottweiler_young_walk": {
-      "file": "sheet_386.png",
+      "file": "sheet_387.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54013,7 +54013,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_rottweiler_young_play": {
-      "file": "sheet_385.png",
+      "file": "sheet_386.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54028,7 +54028,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_rottweiler_young_sleep": {
-      "file": "sheet_387.png",
+      "file": "sheet_390.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54040,7 +54040,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_rottweiler": {
       "file": "ui_pet_rottweiler.png",
@@ -54061,7 +54061,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_malamute_adult_idle": {
-      "file": "sheet_339.png",
+      "file": "sheet_336.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54073,10 +54073,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_malamute_adult_walk": {
-      "file": "sheet_336.png",
+      "file": "sheet_337.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54106,7 +54106,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_malamute_adult_sleep": {
-      "file": "sheet_339.png",
+      "file": "sheet_342.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54118,10 +54118,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_malamute_young_idle": {
-      "file": "sheet_339.png",
+      "file": "sheet_342.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54133,10 +54133,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_malamute_young_walk": {
-      "file": "sheet_338.png",
+      "file": "sheet_339.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54151,7 +54151,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_malamute_young_play": {
-      "file": "sheet_337.png",
+      "file": "sheet_338.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54166,7 +54166,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_malamute_young_sleep": {
-      "file": "sheet_339.png",
+      "file": "sheet_342.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54178,7 +54178,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_malamute": {
       "file": "ui_pet_malamute.png",
@@ -54199,7 +54199,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_stbernard_adult_idle": {
-      "file": "sheet_435.png",
+      "file": "sheet_432.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54211,10 +54211,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_stbernard_adult_walk": {
-      "file": "sheet_432.png",
+      "file": "sheet_433.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54244,7 +54244,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_stbernard_adult_sleep": {
-      "file": "sheet_435.png",
+      "file": "sheet_438.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54256,10 +54256,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_stbernard_young_idle": {
-      "file": "sheet_435.png",
+      "file": "sheet_438.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54271,10 +54271,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_stbernard_young_walk": {
-      "file": "sheet_434.png",
+      "file": "sheet_435.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54289,7 +54289,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_stbernard_young_play": {
-      "file": "sheet_433.png",
+      "file": "sheet_434.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54304,7 +54304,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_stbernard_young_sleep": {
-      "file": "sheet_435.png",
+      "file": "sheet_438.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54316,7 +54316,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "ui_pet_stbernard": {
       "file": "ui_pet_stbernard.png",
@@ -54337,7 +54337,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_mastiff_adult_idle": {
-      "file": "sheet_345.png",
+      "file": "sheet_348.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54349,7 +54349,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_mastiff_adult_walk": {
       "file": "sheet_346.png",
@@ -54367,7 +54367,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mastiff_adult_run": {
-      "file": "sheet_344.png",
+      "file": "sheet_345.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54382,7 +54382,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mastiff_adult_sleep": {
-      "file": "sheet_351.png",
+      "file": "sheet_348.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54394,10 +54394,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_mastiff_young_idle": {
-      "file": "sheet_351.png",
+      "file": "sheet_348.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54409,10 +54409,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_mastiff_young_walk": {
-      "file": "sheet_348.png",
+      "file": "sheet_349.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54442,7 +54442,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mastiff_young_sleep": {
-      "file": "sheet_351.png",
+      "file": "sheet_354.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54454,7 +54454,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_mastiff": {
       "file": "ui_pet_mastiff.png",
@@ -54475,7 +54475,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_tabby_adult_idle": {
-      "file": "sheet_441.png",
+      "file": "sheet_438.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54487,7 +54487,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_tabby_adult_walk": {
       "file": "sheet_437.png",
@@ -54520,7 +54520,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tabby_adult_sleep": {
-      "file": "sheet_441.png",
+      "file": "sheet_438.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54532,10 +54532,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_tabby_young_idle": {
-      "file": "sheet_441.png",
+      "file": "sheet_444.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54547,10 +54547,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_tabby_young_walk": {
-      "file": "sheet_439.png",
+      "file": "sheet_440.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54565,7 +54565,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tabby_young_play": {
-      "file": "sheet_438.png",
+      "file": "sheet_439.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54580,7 +54580,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tabby_young_sleep": {
-      "file": "sheet_441.png",
+      "file": "sheet_444.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54592,7 +54592,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_tabby": {
       "file": "ui_pet_tabby.png",
@@ -54613,7 +54613,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_tuxedo_adult_idle": {
-      "file": "sheet_441.png",
+      "file": "sheet_444.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54625,7 +54625,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_tuxedo_adult_walk": {
       "file": "sheet_442.png",
@@ -54643,7 +54643,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tuxedo_adult_run": {
-      "file": "sheet_440.png",
+      "file": "sheet_441.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54658,7 +54658,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tuxedo_adult_sleep": {
-      "file": "sheet_447.png",
+      "file": "sheet_444.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54670,10 +54670,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_tuxedo_young_idle": {
-      "file": "sheet_447.png",
+      "file": "sheet_444.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54685,10 +54685,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_tuxedo_young_walk": {
-      "file": "sheet_444.png",
+      "file": "sheet_445.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54718,7 +54718,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_tuxedo_young_sleep": {
-      "file": "sheet_447.png",
+      "file": "sheet_450.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54730,7 +54730,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "ui_pet_tuxedo": {
       "file": "ui_pet_tuxedo.png",
@@ -54751,7 +54751,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_british_adult_idle": {
-      "file": "sheet_273.png",
+      "file": "sheet_270.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54763,7 +54763,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_british_adult_walk": {
       "file": "sheet_269.png",
@@ -54796,7 +54796,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_british_adult_sleep": {
-      "file": "sheet_273.png",
+      "file": "sheet_270.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54808,10 +54808,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_british_young_idle": {
-      "file": "sheet_273.png",
+      "file": "sheet_276.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54823,10 +54823,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_british_young_walk": {
-      "file": "sheet_271.png",
+      "file": "sheet_272.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54841,7 +54841,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_british_young_play": {
-      "file": "sheet_270.png",
+      "file": "sheet_271.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54856,7 +54856,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_british_young_sleep": {
-      "file": "sheet_273.png",
+      "file": "sheet_276.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54868,7 +54868,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_british": {
       "file": "ui_pet_british.png",
@@ -54889,7 +54889,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_siamese_adult_idle": {
-      "file": "sheet_423.png",
+      "file": "sheet_426.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54901,10 +54901,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_siamese_adult_walk": {
-      "file": "sheet_422.png",
+      "file": "sheet_423.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54919,7 +54919,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_siamese_adult_run": {
-      "file": "sheet_421.png",
+      "file": "sheet_422.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54934,7 +54934,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_siamese_adult_sleep": {
-      "file": "sheet_423.png",
+      "file": "sheet_426.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54946,10 +54946,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_siamese_young_idle": {
-      "file": "sheet_429.png",
+      "file": "sheet_426.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -54961,7 +54961,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_siamese_young_walk": {
       "file": "sheet_425.png",
@@ -54994,7 +54994,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_siamese_young_sleep": {
-      "file": "sheet_429.png",
+      "file": "sheet_426.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55006,7 +55006,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "ui_pet_siamese": {
       "file": "ui_pet_siamese.png",
@@ -55027,7 +55027,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_russianblue_adult_idle": {
-      "file": "sheet_393.png",
+      "file": "sheet_390.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55039,7 +55039,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "pet_russianblue_adult_walk": {
       "file": "sheet_389.png",
@@ -55072,7 +55072,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_russianblue_adult_sleep": {
-      "file": "sheet_393.png",
+      "file": "sheet_390.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55084,10 +55084,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 192
+      "sy": 768
     },
     "pet_russianblue_young_idle": {
-      "file": "sheet_393.png",
+      "file": "sheet_396.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55099,10 +55099,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_russianblue_young_walk": {
-      "file": "sheet_391.png",
+      "file": "sheet_392.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55117,7 +55117,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_russianblue_young_play": {
-      "file": "sheet_390.png",
+      "file": "sheet_391.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55132,7 +55132,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_russianblue_young_sleep": {
-      "file": "sheet_393.png",
+      "file": "sheet_396.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55144,7 +55144,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "ui_pet_russianblue": {
       "file": "ui_pet_russianblue.png",
@@ -55165,7 +55165,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_scottishfold_adult_idle": {
-      "file": "sheet_405.png",
+      "file": "sheet_408.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55177,10 +55177,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_scottishfold_adult_walk": {
-      "file": "sheet_403.png",
+      "file": "sheet_404.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55195,7 +55195,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_scottishfold_adult_run": {
-      "file": "sheet_402.png",
+      "file": "sheet_403.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55210,7 +55210,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_scottishfold_adult_sleep": {
-      "file": "sheet_405.png",
+      "file": "sheet_408.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55222,10 +55222,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_scottishfold_young_idle": {
-      "file": "sheet_405.png",
+      "file": "sheet_408.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55237,7 +55237,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_scottishfold_young_walk": {
       "file": "sheet_406.png",
@@ -55255,7 +55255,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_scottishfold_young_play": {
-      "file": "sheet_404.png",
+      "file": "sheet_405.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55270,7 +55270,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_scottishfold_young_sleep": {
-      "file": "sheet_411.png",
+      "file": "sheet_408.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55282,7 +55282,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_scottishfold": {
       "file": "ui_pet_scottishfold.png",
@@ -55303,7 +55303,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_silvershade_adult_idle": {
-      "file": "sheet_429.png",
+      "file": "sheet_432.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55315,10 +55315,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_silvershade_adult_walk": {
-      "file": "sheet_427.png",
+      "file": "sheet_428.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55333,7 +55333,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_silvershade_adult_run": {
-      "file": "sheet_426.png",
+      "file": "sheet_427.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55348,7 +55348,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_silvershade_adult_sleep": {
-      "file": "sheet_429.png",
+      "file": "sheet_432.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55360,10 +55360,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_silvershade_young_idle": {
-      "file": "sheet_429.png",
+      "file": "sheet_432.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55375,7 +55375,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_silvershade_young_walk": {
       "file": "sheet_430.png",
@@ -55393,7 +55393,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_silvershade_young_play": {
-      "file": "sheet_428.png",
+      "file": "sheet_429.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55408,7 +55408,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_silvershade_young_sleep": {
-      "file": "sheet_435.png",
+      "file": "sheet_432.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55420,7 +55420,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_silvershade": {
       "file": "ui_pet_silvershade.png",
@@ -55441,7 +55441,7 @@ window.GAME_ATLAS = {
       ]
     },
     "pet_mainecoon_adult_idle": {
-      "file": "sheet_333.png",
+      "file": "sheet_336.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55453,10 +55453,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "pet_mainecoon_adult_walk": {
-      "file": "sheet_331.png",
+      "file": "sheet_332.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55471,7 +55471,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mainecoon_adult_run": {
-      "file": "sheet_330.png",
+      "file": "sheet_331.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55486,7 +55486,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mainecoon_adult_sleep": {
-      "file": "sheet_333.png",
+      "file": "sheet_336.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55498,10 +55498,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "pet_mainecoon_young_idle": {
-      "file": "sheet_333.png",
+      "file": "sheet_336.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55513,7 +55513,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "pet_mainecoon_young_walk": {
       "file": "sheet_334.png",
@@ -55531,7 +55531,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mainecoon_young_play": {
-      "file": "sheet_332.png",
+      "file": "sheet_333.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55546,7 +55546,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "pet_mainecoon_young_sleep": {
-      "file": "sheet_339.png",
+      "file": "sheet_336.png",
       "frames": 4,
       "frameWidth": 256,
       "frameHeight": 192,
@@ -55558,7 +55558,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 576
     },
     "ui_pet_mainecoon": {
       "file": "ui_pet_mainecoon.png",
@@ -58109,7 +58109,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "net_paper_ok": {
-      "file": "sheet_234.png",
+      "file": "sheet_228.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 220,
@@ -58123,7 +58123,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "net_paper_soft": {
-      "file": "sheet_234.png",
+      "file": "sheet_228.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 220,
@@ -58137,7 +58137,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "net_paper_torn": {
-      "file": "sheet_234.png",
+      "file": "sheet_228.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 220,
@@ -63767,7 +63767,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_bug_box_empty": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -63795,7 +63795,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_bug_box_larva": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -63823,7 +63823,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_bug_box_adult": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -65391,7 +65391,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_pygmy_perch": {
-      "file": "sheet_240.png",
+      "file": "sheet_241.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65407,7 +65407,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_pygmy_sleep": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65419,10 +65419,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 672
+      "sy": 448
     },
     "owl_pygmy_peck": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65434,10 +65434,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 448
+      "sy": 224
     },
     "owl_pygmy_fly": {
-      "file": "sheet_239.png",
+      "file": "sheet_240.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65506,7 +65506,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_burrowing_perch": {
-      "file": "sheet_233.png",
+      "file": "sheet_234.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65522,7 +65522,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_burrowing_sleep": {
-      "file": "sheet_243.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65534,10 +65534,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 672
     },
     "owl_burrowing_peck": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65549,10 +65549,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 672
+      "sy": 448
     },
     "owl_burrowing_fly": {
-      "file": "sheet_232.png",
+      "file": "sheet_233.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65621,7 +65621,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_boreal_perch": {
-      "file": "sheet_231.png",
+      "file": "sheet_232.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65637,7 +65637,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_boreal_sleep": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65649,10 +65649,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 672
+      "sy": 448
     },
     "owl_boreal_peck": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65664,10 +65664,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 448
+      "sy": 224
     },
     "owl_boreal_fly": {
-      "file": "sheet_230.png",
+      "file": "sheet_231.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65752,7 +65752,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_barn_sleep": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65764,10 +65764,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 224
+      "sy": 0
     },
     "owl_barn_peck": {
-      "file": "sheet_234.png",
+      "file": "sheet_228.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65778,8 +65778,8 @@ window.GAME_ATLAS = {
         196
       ],
       "scale": 4,
-      "sx": 480,
-      "sy": 0
+      "sx": 256,
+      "sy": 796
     },
     "owl_barn_fly": {
       "file": "sheet_226.png",
@@ -65851,7 +65851,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_tawny_perch": {
-      "file": "sheet_247.png",
+      "file": "sheet_248.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65867,7 +65867,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_tawny_sleep": {
-      "file": "sheet_249.png",
+      "file": "sheet_252.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65879,10 +65879,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 448
+      "sy": 224
     },
     "owl_tawny_peck": {
-      "file": "sheet_249.png",
+      "file": "sheet_252.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65894,10 +65894,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 224
+      "sy": 0
     },
     "owl_tawny_fly": {
-      "file": "sheet_246.png",
+      "file": "sheet_247.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65982,7 +65982,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_tawny_fish_sleep": {
-      "file": "sheet_249.png",
+      "file": "sheet_252.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -65994,10 +65994,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 224
+      "sy": 0
     },
     "owl_tawny_fish_peck": {
-      "file": "sheet_249.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66009,7 +66009,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 0
+      "sy": 672
     },
     "owl_tawny_fish_fly": {
       "file": "sheet_244.png",
@@ -66081,7 +66081,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_blakiston_perch": {
-      "file": "sheet_229.png",
+      "file": "sheet_230.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66097,7 +66097,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_blakiston_sleep": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66109,10 +66109,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 448
+      "sy": 224
     },
     "owl_blakiston_peck": {
-      "file": "sheet_234.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66124,10 +66124,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 224
+      "sy": 0
     },
     "owl_blakiston_fly": {
-      "file": "sheet_228.png",
+      "file": "sheet_229.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66196,7 +66196,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_snowy_perch": {
-      "file": "sheet_242.png",
+      "file": "sheet_243.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66212,7 +66212,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_snowy_sleep": {
-      "file": "sheet_249.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66224,10 +66224,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 0
+      "sy": 672
     },
     "owl_snowy_peck": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66239,10 +66239,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 672
+      "sy": 448
     },
     "owl_snowy_fly": {
-      "file": "sheet_241.png",
+      "file": "sheet_242.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66327,7 +66327,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_great_gray_sleep": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66339,10 +66339,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 224
+      "sy": 0
     },
     "owl_great_gray_peck": {
-      "file": "sheet_243.png",
+      "file": "sheet_237.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66354,7 +66354,7 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 0
+      "sy": 672
     },
     "owl_great_gray_fly": {
       "file": "sheet_235.png",
@@ -66426,7 +66426,7 @@ window.GAME_ATLAS = {
       ]
     },
     "owl_great_horned_perch": {
-      "file": "sheet_238.png",
+      "file": "sheet_239.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66442,7 +66442,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "owl_great_horned_sleep": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66454,10 +66454,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 0,
-      "sy": 448
+      "sy": 224
     },
     "owl_great_horned_peck": {
-      "file": "sheet_243.png",
+      "file": "sheet_246.png",
       "frames": 2,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66469,10 +66469,10 @@ window.GAME_ATLAS = {
       ],
       "scale": 4,
       "sx": 512,
-      "sy": 224
+      "sy": 0
     },
     "owl_great_horned_fly": {
-      "file": "sheet_237.png",
+      "file": "sheet_238.png",
       "frames": 8,
       "frameWidth": 256,
       "frameHeight": 224,
@@ -66559,7 +66559,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_building_owl_box_empty": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -66591,7 +66591,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_building_owl_box_home": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -66623,7 +66623,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_building_owl_box_out": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -68467,7 +68467,7 @@ window.GAME_ATLAS = {
       ]
     },
     "truck_garbage_turn_sw": {
-      "file": "sheet_562.png",
+      "file": "sheet_563.png",
       "frames": 9,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -68482,7 +68482,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_lamp_sw": {
-      "file": "sheet_568.png",
+      "file": "sheet_569.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68497,7 +68497,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_turn_se": {
-      "file": "sheet_561.png",
+      "file": "sheet_562.png",
       "frames": 9,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -68512,7 +68512,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_lamp_se": {
-      "file": "sheet_568.png",
+      "file": "sheet_569.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68527,36 +68527,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_garbage_turn_ne": {
-      "file": "sheet_559.png",
-      "frames": 9,
-      "frameWidth": 600,
-      "frameHeight": 500,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        300,
-        290
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_garbage_lamp_ne": {
-      "file": "sheet_563.png",
-      "frames": 1,
-      "frameWidth": 440,
-      "frameHeight": 460,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        220,
-        330
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 520
-    },
-    "truck_garbage_turn_nw": {
       "file": "sheet_560.png",
       "frames": 9,
       "frameWidth": 600,
@@ -68571,8 +68541,38 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_garbage_lamp_ne": {
+      "file": "sheet_564.png",
+      "frames": 1,
+      "frameWidth": 440,
+      "frameHeight": 460,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        220,
+        330
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 520
+    },
+    "truck_garbage_turn_nw": {
+      "file": "sheet_561.png",
+      "frames": 9,
+      "frameWidth": 600,
+      "frameHeight": 500,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        300,
+        290
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_garbage_lamp_nw": {
-      "file": "sheet_563.png",
+      "file": "sheet_564.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68587,7 +68587,7 @@ window.GAME_ATLAS = {
       "sy": 520
     },
     "truck_recycle_turn_sw": {
-      "file": "sheet_579.png",
+      "file": "sheet_580.png",
       "frames": 9,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -68602,7 +68602,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_lamp_sw": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68617,7 +68617,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_turn_se": {
-      "file": "sheet_578.png",
+      "file": "sheet_579.png",
       "frames": 9,
       "frameWidth": 600,
       "frameHeight": 500,
@@ -68632,7 +68632,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_lamp_se": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68647,36 +68647,6 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "truck_recycle_turn_ne": {
-      "file": "sheet_576.png",
-      "frames": 9,
-      "frameWidth": 600,
-      "frameHeight": 500,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        300,
-        290
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 0
-    },
-    "truck_recycle_lamp_ne": {
-      "file": "sheet_580.png",
-      "frames": 1,
-      "frameWidth": 440,
-      "frameHeight": 460,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        220,
-        330
-      ],
-      "scale": 4,
-      "sx": 0,
-      "sy": 520
-    },
-    "truck_recycle_turn_nw": {
       "file": "sheet_577.png",
       "frames": 9,
       "frameWidth": 600,
@@ -68691,8 +68661,38 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "truck_recycle_lamp_ne": {
+      "file": "sheet_581.png",
+      "frames": 1,
+      "frameWidth": 440,
+      "frameHeight": 460,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        220,
+        330
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 520
+    },
+    "truck_recycle_turn_nw": {
+      "file": "sheet_578.png",
+      "frames": 9,
+      "frameWidth": 600,
+      "frameHeight": 500,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        300,
+        290
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
     "truck_recycle_lamp_nw": {
-      "file": "sheet_580.png",
+      "file": "sheet_581.png",
       "frames": 1,
       "frameWidth": 440,
       "frameHeight": 460,
@@ -68839,27 +68839,6 @@ window.GAME_ATLAS = {
       ]
     },
     "portal_arch_x": {
-      "file": "sheet_461.png",
-      "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 200,
-      "fps": 8,
-      "loop": true,
-      "anchor": [
-        64,
-        164
-      ],
-      "sign": {
-        "cy": -84,
-        "t": 0.095,
-        "w": 64,
-        "h": 20
-      },
-      "axis": "x",
-      "sx": 0,
-      "sy": 0
-    },
-    "portal_arch_x_on": {
       "file": "sheet_462.png",
       "frames": 8,
       "frameWidth": 200,
@@ -68880,8 +68859,29 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
+    "portal_arch_x_on": {
+      "file": "sheet_463.png",
+      "frames": 8,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64,
+        164
+      ],
+      "sign": {
+        "cy": -84,
+        "t": 0.095,
+        "w": 64,
+        "h": 20
+      },
+      "axis": "x",
+      "sx": 0,
+      "sy": 0
+    },
     "portal_arch_x_light": {
-      "file": "sheet_464.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -68892,10 +68892,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 704,
-      "sy": 768
+      "sy": 384
     },
     "snow_portal_arch_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -68905,11 +68905,11 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 0,
-      "sy": 0
+      "sx": 128,
+      "sy": 192
     },
     "portal_arch_y": {
-      "file": "sheet_463.png",
+      "file": "sheet_464.png",
       "frames": 8,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -68951,7 +68951,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_arch_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -68962,10 +68962,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 584
     },
     "snow_portal_arch_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -68975,8 +68975,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 200,
-      "sy": 0
+      "sx": 328,
+      "sy": 192
     },
     "portal_door_x": {
       "file": "sheet_480.png",
@@ -69042,7 +69042,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_door_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69053,10 +69053,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 400,
-      "sy": 200
+      "sy": 784
     },
     "snow_portal_door_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69066,8 +69066,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 600,
-      "sy": 200
+      "sx": 800,
+      "sy": 392
     },
     "portal_door_y": {
       "file": "sheet_483.png",
@@ -69133,7 +69133,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_door_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69144,10 +69144,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 600,
-      "sy": 200
+      "sy": 784
     },
     "snow_portal_door_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69157,8 +69157,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 800,
-      "sy": 200
+      "sx": 0,
+      "sy": 592
     },
     "portal_barn_x": {
       "file": "sheet_466.png",
@@ -69224,7 +69224,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_barn_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69235,10 +69235,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 200,
-      "sy": 0
+      "sy": 584
     },
     "snow_portal_barn_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69248,8 +69248,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 400,
-      "sy": 0
+      "sx": 528,
+      "sy": 192
     },
     "portal_barn_y": {
       "file": "sheet_469.png",
@@ -69315,7 +69315,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_barn_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69326,10 +69326,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 400,
-      "sy": 0
+      "sy": 584
     },
     "snow_portal_barn_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69339,31 +69339,10 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 600,
-      "sy": 0
+      "sx": 728,
+      "sy": 192
     },
     "portal_shutter_x": {
-      "file": "sheet_496.png",
-      "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 200,
-      "fps": 8,
-      "loop": true,
-      "anchor": [
-        64,
-        164
-      ],
-      "sign": {
-        "cy": -98,
-        "t": 0.095,
-        "w": 64,
-        "h": 20
-      },
-      "axis": "x",
-      "sx": 0,
-      "sy": 0
-    },
-    "portal_shutter_x_on": {
       "file": "sheet_497.png",
       "frames": 8,
       "frameWidth": 200,
@@ -69384,8 +69363,29 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
-    "portal_shutter_x_open": {
+    "portal_shutter_x_on": {
       "file": "sheet_498.png",
+      "frames": 8,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64,
+        164
+      ],
+      "sign": {
+        "cy": -98,
+        "t": 0.095,
+        "w": 64,
+        "h": 20
+      },
+      "axis": "x",
+      "sx": 0,
+      "sy": 0
+    },
+    "portal_shutter_x_open": {
+      "file": "sheet_499.png",
       "frames": 6,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69406,7 +69406,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_shutter_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69417,10 +69417,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 600,
-      "sy": 400
+      "sy": 0
     },
     "snow_portal_shutter_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69430,31 +69430,10 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 800,
-      "sy": 400
+      "sx": 0,
+      "sy": 792
     },
     "portal_shutter_y": {
-      "file": "sheet_499.png",
-      "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 200,
-      "fps": 8,
-      "loop": true,
-      "anchor": [
-        64,
-        164
-      ],
-      "sign": {
-        "cy": -98,
-        "t": 0.095,
-        "w": 64,
-        "h": 20
-      },
-      "axis": "y",
-      "sx": 0,
-      "sy": 0
-    },
-    "portal_shutter_y_on": {
       "file": "sheet_500.png",
       "frames": 8,
       "frameWidth": 200,
@@ -69475,8 +69454,29 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
-    "portal_shutter_y_open": {
+    "portal_shutter_y_on": {
       "file": "sheet_501.png",
+      "frames": 8,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64,
+        164
+      ],
+      "sign": {
+        "cy": -98,
+        "t": 0.095,
+        "w": 64,
+        "h": 20
+      },
+      "axis": "y",
+      "sx": 0,
+      "sy": 0
+    },
+    "portal_shutter_y_open": {
+      "file": "sheet_502.png",
       "frames": 6,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69497,7 +69497,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_shutter_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69508,10 +69508,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 800,
-      "sy": 400
+      "sy": 0
     },
     "snow_portal_shutter_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69521,8 +69521,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 0,
-      "sy": 600
+      "sx": 200,
+      "sy": 792
     },
     "portal_flower_x": {
       "file": "sheet_486.png",
@@ -69567,7 +69567,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_flower_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69578,10 +69578,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 800,
-      "sy": 200
+      "sy": 784
     },
     "snow_portal_flower_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69591,8 +69591,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 0,
-      "sy": 400
+      "sx": 200,
+      "sy": 592
     },
     "portal_flower_y": {
       "file": "sheet_488.png",
@@ -69616,7 +69616,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_flower_y_on": {
-      "file": "sheet_489.png",
+      "file": "sheet_490.png",
       "frames": 8,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69637,7 +69637,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_flower_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69648,10 +69648,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 0,
-      "sy": 400
+      "sy": 0
     },
     "snow_portal_flower_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69661,8 +69661,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 200,
-      "sy": 400
+      "sx": 400,
+      "sy": 592
     },
     "portal_bulb_x": {
       "file": "sheet_472.png",
@@ -69707,7 +69707,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_bulb_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69718,10 +69718,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 600,
-      "sy": 0
+      "sy": 584
     },
     "snow_portal_bulb_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69731,8 +69731,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 800,
-      "sy": 0
+      "sx": 0,
+      "sy": 392
     },
     "portal_bulb_y": {
       "file": "sheet_474.png",
@@ -69777,7 +69777,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_bulb_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69788,10 +69788,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 800,
-      "sy": 0
+      "sy": 584
     },
     "snow_portal_bulb_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69801,31 +69801,10 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 0,
-      "sy": 200
+      "sx": 200,
+      "sy": 392
     },
     "portal_gate_x": {
-      "file": "sheet_490.png",
-      "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 200,
-      "fps": 8,
-      "loop": true,
-      "anchor": [
-        64,
-        164
-      ],
-      "sign": {
-        "cy": -104,
-        "t": -0.075,
-        "w": 64,
-        "h": 20
-      },
-      "axis": "x",
-      "sx": 0,
-      "sy": 0
-    },
-    "portal_gate_x_on": {
       "file": "sheet_491.png",
       "frames": 8,
       "frameWidth": 200,
@@ -69846,8 +69825,29 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
-    "portal_gate_x_open": {
+    "portal_gate_x_on": {
       "file": "sheet_492.png",
+      "frames": 8,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64,
+        164
+      ],
+      "sign": {
+        "cy": -104,
+        "t": -0.075,
+        "w": 64,
+        "h": 20
+      },
+      "axis": "x",
+      "sx": 0,
+      "sy": 0
+    },
+    "portal_gate_x_open": {
+      "file": "sheet_493.png",
       "frames": 6,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69868,7 +69868,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_gate_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69879,10 +69879,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 200,
-      "sy": 400
+      "sy": 0
     },
     "snow_portal_gate_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69892,31 +69892,10 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 400,
-      "sy": 400
+      "sx": 600,
+      "sy": 592
     },
     "portal_gate_y": {
-      "file": "sheet_493.png",
-      "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 200,
-      "fps": 8,
-      "loop": true,
-      "anchor": [
-        64,
-        164
-      ],
-      "sign": {
-        "cy": -104,
-        "t": -0.075,
-        "w": 64,
-        "h": 20
-      },
-      "axis": "y",
-      "sx": 0,
-      "sy": 0
-    },
-    "portal_gate_y_on": {
       "file": "sheet_494.png",
       "frames": 8,
       "frameWidth": 200,
@@ -69937,8 +69916,29 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 0
     },
-    "portal_gate_y_open": {
+    "portal_gate_y_on": {
       "file": "sheet_495.png",
+      "frames": 8,
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64,
+        164
+      ],
+      "sign": {
+        "cy": -104,
+        "t": -0.075,
+        "w": 64,
+        "h": 20
+      },
+      "axis": "y",
+      "sx": 0,
+      "sy": 0
+    },
+    "portal_gate_y_open": {
+      "file": "sheet_496.png",
       "frames": 6,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69959,7 +69959,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_gate_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_503.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69970,10 +69970,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 400,
-      "sy": 400
+      "sy": 0
     },
     "snow_portal_gate_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -69983,8 +69983,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 600,
-      "sy": 400
+      "sx": 800,
+      "sy": 592
     },
     "portal_cave_x": {
       "file": "sheet_476.png",
@@ -70029,7 +70029,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_cave_x_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -70040,10 +70040,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 0,
-      "sy": 200
+      "sy": 784
     },
     "snow_portal_cave_x": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -70053,8 +70053,8 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 200,
-      "sy": 200
+      "sx": 400,
+      "sy": 392
     },
     "portal_cave_y": {
       "file": "sheet_478.png",
@@ -70099,7 +70099,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "portal_cave_y_light": {
-      "file": "sheet_502.png",
+      "file": "sheet_489.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -70110,10 +70110,10 @@ window.GAME_ATLAS = {
         164
       ],
       "sx": 200,
-      "sy": 200
+      "sy": 784
     },
     "snow_portal_cave_y": {
-      "file": "sheet_646.png",
+      "file": "sheet_647.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 200,
@@ -70123,11 +70123,11 @@ window.GAME_ATLAS = {
         64,
         164
       ],
-      "sx": 400,
-      "sy": 200
+      "sx": 600,
+      "sy": 392
     },
     "tloco_elec_e": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70141,7 +70141,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_tloco_elec_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70155,7 +70155,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_e": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70169,7 +70169,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_tloco_steam_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70183,7 +70183,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_e": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70197,7 +70197,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_mat_empty_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70211,7 +70211,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_e": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70225,7 +70225,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_half_e": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70239,7 +70239,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_e": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70253,7 +70253,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_full_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70267,7 +70267,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_e": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70281,7 +70281,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "snow_wagon_farm_empty_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70295,7 +70295,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_e": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70309,7 +70309,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_half_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70323,7 +70323,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_e": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70337,7 +70337,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_full_e": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70351,7 +70351,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_w": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70365,7 +70365,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_tloco_elec_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70379,7 +70379,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_w": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70393,7 +70393,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_tloco_steam_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70407,7 +70407,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70421,7 +70421,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70435,7 +70435,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70449,7 +70449,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_w": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70463,7 +70463,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70477,7 +70477,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70491,7 +70491,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70505,7 +70505,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70519,7 +70519,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70533,7 +70533,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70547,7 +70547,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_w": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70561,7 +70561,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_w": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70575,7 +70575,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_s": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70589,7 +70589,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_tloco_elec_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70603,7 +70603,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_s": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70617,7 +70617,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_tloco_steam_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70631,7 +70631,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70645,7 +70645,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70659,7 +70659,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70673,7 +70673,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_s": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70687,7 +70687,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70701,7 +70701,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70715,7 +70715,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70729,7 +70729,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70743,7 +70743,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70757,7 +70757,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70771,7 +70771,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_s": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70785,7 +70785,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_s": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70799,7 +70799,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_n": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70813,7 +70813,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_tloco_elec_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70827,7 +70827,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_n": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70841,7 +70841,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_tloco_steam_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70855,7 +70855,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70869,7 +70869,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70883,7 +70883,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70897,7 +70897,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_n": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70911,7 +70911,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70925,7 +70925,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70939,7 +70939,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70953,7 +70953,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70967,7 +70967,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70981,7 +70981,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -70995,7 +70995,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_n": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71009,7 +71009,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_n": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71023,7 +71023,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_es": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71037,7 +71037,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_tloco_elec_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71051,7 +71051,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_es": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71065,7 +71065,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_tloco_steam_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71079,7 +71079,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71093,7 +71093,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71107,7 +71107,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71121,7 +71121,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_es": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71135,7 +71135,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71149,7 +71149,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71163,7 +71163,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71177,7 +71177,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71191,7 +71191,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71205,7 +71205,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71219,7 +71219,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_es": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71233,7 +71233,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_es": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71247,7 +71247,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_en": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71261,7 +71261,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_tloco_elec_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71275,7 +71275,7 @@ window.GAME_ATLAS = {
       "sy": 96
     },
     "tloco_steam_en": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71289,7 +71289,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_tloco_steam_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71303,7 +71303,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "wagon_mat_empty_en": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71317,7 +71317,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_mat_empty_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71331,7 +71331,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_mat_half_en": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71345,7 +71345,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_half_en": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71359,7 +71359,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_mat_full_en": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71373,7 +71373,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_full_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71387,7 +71387,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_farm_empty_en": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71401,7 +71401,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "snow_wagon_farm_empty_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71415,7 +71415,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_farm_half_en": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71429,7 +71429,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_half_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71443,7 +71443,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "wagon_farm_full_en": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71457,7 +71457,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_full_en": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71471,7 +71471,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "tloco_elec_ws": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71485,7 +71485,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_tloco_elec_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71499,7 +71499,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "tloco_steam_ws": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71513,7 +71513,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_tloco_steam_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71527,7 +71527,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_mat_empty_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71541,7 +71541,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71555,7 +71555,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_mat_half_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71569,7 +71569,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_ws": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71583,7 +71583,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "wagon_mat_full_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71597,7 +71597,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_ws": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71611,7 +71611,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_farm_empty_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71625,7 +71625,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71639,7 +71639,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "wagon_farm_half_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71653,7 +71653,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71667,7 +71667,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_farm_full_ws": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71681,7 +71681,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_ws": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71695,7 +71695,7 @@ window.GAME_ATLAS = {
       "sy": 608
     },
     "tloco_elec_wn": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71709,7 +71709,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_tloco_elec_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71723,7 +71723,7 @@ window.GAME_ATLAS = {
       "sy": 224
     },
     "tloco_steam_wn": {
-      "file": "sheet_537.png",
+      "file": "sheet_538.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71737,7 +71737,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_tloco_steam_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71751,7 +71751,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "wagon_mat_empty_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71765,7 +71765,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_wagon_mat_empty_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71779,7 +71779,7 @@ window.GAME_ATLAS = {
       "sy": 864
     },
     "wagon_mat_half_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71793,7 +71793,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_wagon_mat_half_wn": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71807,7 +71807,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "wagon_mat_full_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71821,7 +71821,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_wagon_mat_full_wn": {
-      "file": "sheet_664.png",
+      "file": "sheet_665.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71835,7 +71835,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "wagon_farm_empty_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71849,7 +71849,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_wagon_farm_empty_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71863,7 +71863,7 @@ window.GAME_ATLAS = {
       "sy": 480
     },
     "wagon_farm_half_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71877,7 +71877,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_wagon_farm_half_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71891,7 +71891,7 @@ window.GAME_ATLAS = {
       "sy": 736
     },
     "wagon_farm_full_wn": {
-      "file": "sheet_590.png",
+      "file": "sheet_591.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71905,7 +71905,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_wagon_farm_full_wn": {
-      "file": "sheet_663.png",
+      "file": "sheet_664.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -71930,7 +71930,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 128,
-      "sy": 192
+      "sy": 832
     },
     "shelf_1_half": {
       "file": "sheet_512.png",
@@ -71944,7 +71944,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 384,
-      "sy": 192
+      "sy": 832
     },
     "shelf_1_full": {
       "file": "sheet_512.png",
@@ -71958,10 +71958,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 256,
-      "sy": 192
+      "sy": 832
     },
     "snow_shelf_1": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -71971,8 +71971,8 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 0,
-      "sy": 640
+      "sx": 256,
+      "sy": 800
     },
     "shelf_2_empty": {
       "file": "sheet_512.png",
@@ -71986,7 +71986,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 512,
-      "sy": 192
+      "sy": 832
     },
     "shelf_2_half": {
       "file": "sheet_512.png",
@@ -72000,7 +72000,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 768,
-      "sy": 192
+      "sy": 832
     },
     "shelf_2_full": {
       "file": "sheet_512.png",
@@ -72014,10 +72014,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 640,
-      "sy": 192
+      "sy": 832
     },
     "snow_shelf_2": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72027,8 +72027,8 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 256,
-      "sy": 640
+      "sx": 512,
+      "sy": 800
     },
     "shelf_3_empty": {
       "file": "sheet_512.png",
@@ -72042,10 +72042,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 896,
-      "sy": 192
+      "sy": 832
     },
     "shelf_3_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72056,10 +72056,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 128,
-      "sy": 384
+      "sy": 0
     },
     "shelf_3_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72070,10 +72070,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 0
     },
     "snow_shelf_3": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72083,11 +72083,11 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 384,
-      "sy": 640
+      "sx": 640,
+      "sy": 800
     },
     "shelf_4_empty": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72098,10 +72098,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 256,
-      "sy": 384
+      "sy": 0
     },
     "shelf_4_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72112,10 +72112,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 512,
-      "sy": 384
+      "sy": 0
     },
     "shelf_4_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72126,10 +72126,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 384,
-      "sy": 384
+      "sy": 0
     },
     "snow_shelf_4": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72139,11 +72139,11 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 512,
-      "sy": 640
+      "sx": 768,
+      "sy": 800
     },
     "shelf_5_empty": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72154,10 +72154,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 640,
-      "sy": 384
+      "sy": 0
     },
     "shelf_5_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72168,10 +72168,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 896,
-      "sy": 384
+      "sy": 0
     },
     "shelf_5_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72182,10 +72182,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 768,
-      "sy": 384
+      "sy": 0
     },
     "snow_shelf_5": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72195,11 +72195,11 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 640,
-      "sy": 640
+      "sx": 896,
+      "sy": 800
     },
     "shelf_6_empty": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72210,10 +72210,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 0,
-      "sy": 576
+      "sy": 192
     },
     "shelf_6_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72224,10 +72224,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 256,
-      "sy": 576
+      "sy": 192
     },
     "shelf_6_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72238,10 +72238,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 128,
-      "sy": 576
+      "sy": 192
     },
     "snow_shelf_6": {
-      "file": "sheet_647.png",
+      "file": "sheet_649.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72251,11 +72251,11 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 768,
-      "sy": 640
+      "sx": 0,
+      "sy": 0
     },
     "shelf_7_empty": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72266,10 +72266,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 384,
-      "sy": 576
+      "sy": 192
     },
     "shelf_7_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72280,10 +72280,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 640,
-      "sy": 576
+      "sy": 192
     },
     "shelf_7_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72294,10 +72294,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 512,
-      "sy": 576
+      "sy": 192
     },
     "snow_shelf_7": {
-      "file": "sheet_647.png",
+      "file": "sheet_649.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72307,11 +72307,11 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 896,
-      "sy": 640
+      "sx": 128,
+      "sy": 0
     },
     "shelf_8_empty": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72322,10 +72322,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 768,
-      "sy": 576
+      "sy": 192
     },
     "shelf_8_half": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72336,10 +72336,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 384
     },
     "shelf_8_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72350,52 +72350,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 896,
-      "sy": 576
+      "sy": 192
     },
     "snow_shelf_8": {
-      "file": "sheet_647.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 192,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        160
-      ],
-      "sx": 0,
-      "sy": 832
-    },
-    "shelf_9_empty": {
-      "file": "sheet_512.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 192,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        160
-      ],
-      "sx": 128,
-      "sy": 768
-    },
-    "shelf_9_half": {
-      "file": "sheet_512.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 192,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        160
-      ],
-      "sx": 384,
-      "sy": 768
-    },
-    "shelf_9_full": {
-      "file": "sheet_512.png",
+      "file": "sheet_649.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72406,10 +72364,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 256,
-      "sy": 768
+      "sy": 0
     },
-    "snow_shelf_9": {
-      "file": "sheet_647.png",
+    "shelf_9_empty": {
+      "file": "sheet_513.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72420,7 +72378,49 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 128,
-      "sy": 832
+      "sy": 384
+    },
+    "shelf_9_half": {
+      "file": "sheet_513.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 384
+    },
+    "shelf_9_full": {
+      "file": "sheet_513.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 256,
+      "sy": 384
+    },
+    "snow_shelf_9": {
+      "file": "sheet_649.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 0
     },
     "shelf_10_empty": {
       "file": "sheet_512.png",
@@ -72434,7 +72434,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 768,
-      "sy": 0
+      "sy": 640
     },
     "shelf_10_half": {
       "file": "sheet_512.png",
@@ -72448,7 +72448,7 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 0,
-      "sy": 192
+      "sy": 832
     },
     "shelf_10_full": {
       "file": "sheet_512.png",
@@ -72462,10 +72462,10 @@ window.GAME_ATLAS = {
         160
       ],
       "sx": 896,
-      "sy": 0
+      "sy": 640
     },
     "snow_shelf_10": {
-      "file": "sheet_647.png",
+      "file": "sheet_648.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -72475,8 +72475,8 @@ window.GAME_ATLAS = {
         64,
         160
       ],
-      "sx": 128,
-      "sy": 640
+      "sx": 384,
+      "sy": 800
     },
     "robot_loader_move": {
       "file": "sheet_508.png",
@@ -72490,7 +72490,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 608
     },
     "robot_loader_work": {
       "file": "sheet_508.png",
@@ -72504,7 +72504,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 864
     },
     "robot_loader_rest": {
       "file": "sheet_508.png",
@@ -72518,10 +72518,10 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 736
     },
     "robot_loader_charge": {
-      "file": "sheet_507.png",
+      "file": "sheet_508.png",
       "frames": 6,
       "frameWidth": 160,
       "frameHeight": 128,
@@ -72532,7 +72532,7 @@ window.GAME_ATLAS = {
         100
       ],
       "sx": 0,
-      "sy": 864
+      "sy": 480
     },
     "ui_portal_arch": {
       "file": "ui_portal_arch.png",
@@ -72915,7 +72915,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_building_shop_idle": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -72929,7 +72929,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_building_shop_off": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -72943,7 +72943,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_shop_lit": {
-      "file": "sheet_612.png",
+      "file": "sheet_613.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -73557,7 +73557,7 @@ window.GAME_ATLAS = {
       ]
     },
     "snow_building_barn11_empty": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 160,
@@ -73571,7 +73571,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_barn11_half": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 160,
@@ -73585,7 +73585,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_barn11_full": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 160,
@@ -73599,7 +73599,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_barn12x_empty": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -73613,7 +73613,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_barn12x_half": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -73627,7 +73627,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_barn12x_full": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -73641,7 +73641,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_building_barn12y_empty": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -73655,7 +73655,7 @@ window.GAME_ATLAS = {
       "sy": 496
     },
     "snow_building_barn12y_half": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -73669,7 +73669,7 @@ window.GAME_ATLAS = {
       "sy": 496
     },
     "snow_building_barn12y_full": {
-      "file": "sheet_606.png",
+      "file": "sheet_607.png",
       "frames": 1,
       "frameWidth": 224,
       "frameHeight": 240,
@@ -78069,7 +78069,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "utility_meter95_day_off": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 107,
       "frameHeight": 128,
@@ -78083,7 +78083,7 @@ window.GAME_ATLAS = {
       "sy": 780
     },
     "utility_meter95_day_idle": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 1,
       "frameWidth": 107,
       "frameHeight": 128,
@@ -78097,7 +78097,7 @@ window.GAME_ATLAS = {
       "sy": 652
     },
     "utility_meter95_day_flow": {
-      "file": "sheet_589.png",
+      "file": "sheet_590.png",
       "frames": 8,
       "frameWidth": 107,
       "frameHeight": 128,
@@ -78111,7 +78111,7 @@ window.GAME_ATLAS = {
       "sy": 652
     },
     "snow_building_tower95": {
-      "file": "sheet_614.png",
+      "file": "sheet_615.png",
       "frames": 1,
       "frameWidth": 107,
       "frameHeight": 128,
@@ -78161,7 +78161,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_pump95": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 1,
       "frameWidth": 133,
       "frameHeight": 105,
@@ -79222,7 +79222,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_meteor_crater_wild": {
-      "file": "sheet_645.png",
+      "file": "sheet_646.png",
       "frames": 1,
       "frameWidth": 861,
       "frameHeight": 527,
@@ -79256,7 +79256,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_meteor_crater_mine": {
-      "file": "sheet_644.png",
+      "file": "sheet_645.png",
       "frames": 1,
       "frameWidth": 861,
       "frameHeight": 545,
@@ -79290,7 +79290,7 @@ window.GAME_ATLAS = {
       "sy": 527
     },
     "snow_meteor_crater_empty": {
-      "file": "sheet_645.png",
+      "file": "sheet_646.png",
       "frames": 1,
       "frameWidth": 861,
       "frameHeight": 494,
@@ -79511,7 +79511,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_pier_meteor_x_float": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79539,7 +79539,7 @@ window.GAME_ATLAS = {
       "sy": 811
     },
     "snow_bridge_pier_meteor_x": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79567,7 +79567,7 @@ window.GAME_ATLAS = {
       "sy": 380
     },
     "snow_bridge_pier_meteor_y_float": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79595,7 +79595,7 @@ window.GAME_ATLAS = {
       "sy": 190
     },
     "snow_bridge_pier_meteor_y": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79623,7 +79623,7 @@ window.GAME_ATLAS = {
       "sy": 760
     },
     "snow_bridge_pier_star_x_float": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79651,7 +79651,7 @@ window.GAME_ATLAS = {
       "sy": 570
     },
     "snow_bridge_pier_star_x": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79679,7 +79679,7 @@ window.GAME_ATLAS = {
       "sy": 190
     },
     "snow_bridge_pier_star_y_float": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 6,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79707,7 +79707,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_pier_star_y": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 190,
@@ -79735,7 +79735,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_scaffold_x": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 172,
@@ -79763,7 +79763,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_scaffold_y": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 172,
@@ -80262,7 +80262,7 @@ window.GAME_ATLAS = {
       ]
     },
     "terrain_coal_seam_wild": {
-      "file": "sheet_534.png",
+      "file": "sheet_535.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 323,
@@ -80279,7 +80279,7 @@ window.GAME_ATLAS = {
       "sy": 475
     },
     "snow_terrain_coal_seam_wild": {
-      "file": "sheet_661.png",
+      "file": "sheet_662.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 323,
@@ -80296,7 +80296,7 @@ window.GAME_ATLAS = {
       "sy": 475
     },
     "terrain_coal_seam_mine": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 304,
@@ -80313,7 +80313,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_coal_seam_mine": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 548,
       "frameHeight": 304,
@@ -80330,7 +80330,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "terrain_coal_seam_empty": {
-      "file": "sheet_535.png",
+      "file": "sheet_536.png",
       "frames": 1,
       "frameWidth": 456,
       "frameHeight": 247,
@@ -80347,7 +80347,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_terrain_coal_seam_empty": {
-      "file": "sheet_662.png",
+      "file": "sheet_663.png",
       "frames": 1,
       "frameWidth": 456,
       "frameHeight": 247,
@@ -80804,7 +80804,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_whale_skeleton": {
-      "file": "sheet_636.png",
+      "file": "sheet_637.png",
       "frames": 1,
       "frameWidth": 808,
       "frameHeight": 686,
@@ -81039,7 +81039,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_bridge_deck_stone_x_one_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 222,
       "frameHeight": 156,
@@ -81067,7 +81067,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_bridge_deck_stone_x_one_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 222,
       "frameHeight": 156,
@@ -81095,7 +81095,7 @@ window.GAME_ATLAS = {
       "sy": 124
     },
     "snow_bridge_deck_stone_x_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 120,
@@ -81123,7 +81123,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_stone_x_b_head": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 166,
       "frameHeight": 101,
@@ -81151,7 +81151,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_stone_x_b_head_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 166,
       "frameHeight": 101,
@@ -81179,7 +81179,7 @@ window.GAME_ATLAS = {
       "sy": 541
     },
     "snow_bridge_deck_stone_x_one_m1": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81207,7 +81207,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "snow_bridge_deck_stone_x_one_m1_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81235,7 +81235,7 @@ window.GAME_ATLAS = {
       "sy": 795
     },
     "snow_bridge_deck_stone_x_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -81263,7 +81263,7 @@ window.GAME_ATLAS = {
       "sy": 301
     },
     "snow_bridge_deck_stone_x_b_m1": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81291,7 +81291,7 @@ window.GAME_ATLAS = {
       "sy": 301
     },
     "snow_bridge_deck_stone_x_b_m1_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81319,7 +81319,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "snow_bridge_deck_stone_x_one_m2": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81347,7 +81347,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "snow_bridge_deck_stone_x_one_m2_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81375,7 +81375,7 @@ window.GAME_ATLAS = {
       "sy": 795
     },
     "snow_bridge_deck_stone_x_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -81403,7 +81403,7 @@ window.GAME_ATLAS = {
       "sy": 301
     },
     "snow_bridge_deck_stone_x_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81431,7 +81431,7 @@ window.GAME_ATLAS = {
       "sy": 301
     },
     "snow_bridge_deck_stone_x_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81459,7 +81459,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "snow_bridge_deck_stone_x_one_m3": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81487,7 +81487,7 @@ window.GAME_ATLAS = {
       "sy": 800
     },
     "snow_bridge_deck_stone_x_one_m3_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81515,7 +81515,7 @@ window.GAME_ATLAS = {
       "sy": 893
     },
     "snow_bridge_deck_stone_x_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -81543,7 +81543,7 @@ window.GAME_ATLAS = {
       "sy": 301
     },
     "snow_bridge_deck_stone_x_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81571,7 +81571,7 @@ window.GAME_ATLAS = {
       "sy": 400
     },
     "snow_bridge_deck_stone_x_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81599,7 +81599,7 @@ window.GAME_ATLAS = {
       "sy": 800
     },
     "snow_bridge_deck_stone_x_one_m4": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81627,7 +81627,7 @@ window.GAME_ATLAS = {
       "sy": 800
     },
     "snow_bridge_deck_stone_x_one_m4_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -81655,7 +81655,7 @@ window.GAME_ATLAS = {
       "sy": 893
     },
     "snow_bridge_deck_stone_x_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -81683,7 +81683,7 @@ window.GAME_ATLAS = {
       "sy": 400
     },
     "snow_bridge_deck_stone_x_b_m4": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81711,7 +81711,7 @@ window.GAME_ATLAS = {
       "sy": 400
     },
     "snow_bridge_deck_stone_x_b_m4_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -81739,7 +81739,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_x_one_tail": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 136,
@@ -81767,7 +81767,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_x_one_tail_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 136,
@@ -81795,7 +81795,7 @@ window.GAME_ATLAS = {
       "sy": 219
     },
     "snow_bridge_deck_stone_x_a_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -81823,7 +81823,7 @@ window.GAME_ATLAS = {
       "sy": 328
     },
     "snow_bridge_deck_stone_x_b_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 201,
       "frameHeight": 107,
@@ -81851,7 +81851,7 @@ window.GAME_ATLAS = {
       "sy": 436
     },
     "snow_bridge_deck_stone_x_b_tail_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 201,
       "frameHeight": 107,
@@ -81879,7 +81879,7 @@ window.GAME_ATLAS = {
       "sy": 317
     },
     "snow_bridge_deck_stone_y_one_head": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 223,
       "frameHeight": 155,
@@ -81907,7 +81907,7 @@ window.GAME_ATLAS = {
       "sy": 472
     },
     "snow_bridge_deck_stone_y_one_head_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 223,
       "frameHeight": 155,
@@ -81935,7 +81935,7 @@ window.GAME_ATLAS = {
       "sy": 124
     },
     "snow_bridge_deck_stone_y_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 121,
@@ -81963,7 +81963,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_b_head": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 100,
@@ -81991,7 +81991,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_b_head_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 100,
@@ -82019,7 +82019,7 @@ window.GAME_ATLAS = {
       "sy": 800
     },
     "snow_bridge_deck_stone_y_one_m1": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82047,7 +82047,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_m1_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82075,7 +82075,7 @@ window.GAME_ATLAS = {
       "sy": 893
     },
     "snow_bridge_deck_stone_y_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -82103,7 +82103,7 @@ window.GAME_ATLAS = {
       "sy": 598
     },
     "snow_bridge_deck_stone_y_b_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82131,7 +82131,7 @@ window.GAME_ATLAS = {
       "sy": 697
     },
     "snow_bridge_deck_stone_y_b_m1_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82159,7 +82159,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_m2": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82187,7 +82187,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_m2_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82215,7 +82215,7 @@ window.GAME_ATLAS = {
       "sy": 893
     },
     "snow_bridge_deck_stone_y_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -82243,7 +82243,7 @@ window.GAME_ATLAS = {
       "sy": 697
     },
     "snow_bridge_deck_stone_y_b_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82271,7 +82271,7 @@ window.GAME_ATLAS = {
       "sy": 697
     },
     "snow_bridge_deck_stone_y_b_m2_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82299,7 +82299,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_m3": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82327,7 +82327,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_bridge_deck_stone_y_one_m3_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82355,7 +82355,7 @@ window.GAME_ATLAS = {
       "sy": 893
     },
     "snow_bridge_deck_stone_y_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -82383,7 +82383,7 @@ window.GAME_ATLAS = {
       "sy": 697
     },
     "snow_bridge_deck_stone_y_b_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82411,7 +82411,7 @@ window.GAME_ATLAS = {
       "sy": 697
     },
     "snow_bridge_deck_stone_y_b_m3_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82439,7 +82439,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_bridge_deck_stone_y_one_m4": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82467,7 +82467,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_bridge_deck_stone_y_one_m4_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 234,
       "frameHeight": 128,
@@ -82495,7 +82495,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -82523,7 +82523,7 @@ window.GAME_ATLAS = {
       "sy": 795
     },
     "snow_bridge_deck_stone_y_b_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82551,7 +82551,7 @@ window.GAME_ATLAS = {
       "sy": 795
     },
     "snow_bridge_deck_stone_y_b_m4_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -82579,7 +82579,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_tail": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 137,
@@ -82607,7 +82607,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_stone_y_one_tail_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 137,
@@ -82635,7 +82635,7 @@ window.GAME_ATLAS = {
       "sy": 219
     },
     "snow_bridge_deck_stone_y_a_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -82663,7 +82663,7 @@ window.GAME_ATLAS = {
       "sy": 436
     },
     "snow_bridge_deck_stone_y_b_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 107,
@@ -82691,7 +82691,7 @@ window.GAME_ATLAS = {
       "sy": 436
     },
     "snow_bridge_deck_stone_y_b_tail_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 200,
       "frameHeight": 107,
@@ -82743,7 +82743,7 @@ window.GAME_ATLAS = {
       "sy": 627
     },
     "snow_bridge_deck_wood_x_one_head": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 221,
       "frameHeight": 150,
@@ -82771,7 +82771,7 @@ window.GAME_ATLAS = {
       "sy": 627
     },
     "snow_bridge_deck_wood_x_one_head_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 221,
       "frameHeight": 150,
@@ -82799,7 +82799,7 @@ window.GAME_ATLAS = {
       "sy": 124
     },
     "snow_bridge_deck_wood_x_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 117,
@@ -82827,7 +82827,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_wood_x_b_head": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 101,
@@ -82855,7 +82855,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_wood_x_b_head_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 101,
@@ -82883,7 +82883,7 @@ window.GAME_ATLAS = {
       "sy": 639
     },
     "snow_bridge_deck_wood_x_one_m1": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -82911,7 +82911,7 @@ window.GAME_ATLAS = {
       "sy": 765
     },
     "snow_bridge_deck_wood_x_one_m1_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -82939,7 +82939,7 @@ window.GAME_ATLAS = {
       "sy": 97
     },
     "snow_bridge_deck_wood_x_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -82967,7 +82967,7 @@ window.GAME_ATLAS = {
       "sy": 400
     },
     "snow_bridge_deck_wood_x_b_m1": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -82995,7 +82995,7 @@ window.GAME_ATLAS = {
       "sy": 400
     },
     "snow_bridge_deck_wood_x_b_m1_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83023,7 +83023,7 @@ window.GAME_ATLAS = {
       "sy": 765
     },
     "snow_bridge_deck_wood_x_one_m2": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83051,7 +83051,7 @@ window.GAME_ATLAS = {
       "sy": 765
     },
     "snow_bridge_deck_wood_x_one_m2_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83079,7 +83079,7 @@ window.GAME_ATLAS = {
       "sy": 97
     },
     "snow_bridge_deck_wood_x_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -83107,7 +83107,7 @@ window.GAME_ATLAS = {
       "sy": 499
     },
     "snow_bridge_deck_wood_x_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83135,7 +83135,7 @@ window.GAME_ATLAS = {
       "sy": 499
     },
     "snow_bridge_deck_wood_x_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83163,7 +83163,7 @@ window.GAME_ATLAS = {
       "sy": 765
     },
     "snow_bridge_deck_wood_x_one_m3": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83191,7 +83191,7 @@ window.GAME_ATLAS = {
       "sy": 891
     },
     "snow_bridge_deck_wood_x_one_m3_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83219,7 +83219,7 @@ window.GAME_ATLAS = {
       "sy": 97
     },
     "snow_bridge_deck_wood_x_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -83247,7 +83247,7 @@ window.GAME_ATLAS = {
       "sy": 499
     },
     "snow_bridge_deck_wood_x_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83275,7 +83275,7 @@ window.GAME_ATLAS = {
       "sy": 499
     },
     "snow_bridge_deck_wood_x_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83303,7 +83303,7 @@ window.GAME_ATLAS = {
       "sy": 891
     },
     "snow_bridge_deck_wood_x_one_m4": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83331,7 +83331,7 @@ window.GAME_ATLAS = {
       "sy": 891
     },
     "snow_bridge_deck_wood_x_one_m4_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 126,
@@ -83359,7 +83359,7 @@ window.GAME_ATLAS = {
       "sy": 193
     },
     "snow_bridge_deck_wood_x_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -83387,7 +83387,7 @@ window.GAME_ATLAS = {
       "sy": 499
     },
     "snow_bridge_deck_wood_x_b_m4": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83415,7 +83415,7 @@ window.GAME_ATLAS = {
       "sy": 598
     },
     "snow_bridge_deck_wood_x_b_m4_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 99,
@@ -83443,7 +83443,7 @@ window.GAME_ATLAS = {
       "sy": 137
     },
     "snow_bridge_deck_wood_x_one_tail": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 135,
@@ -83471,7 +83471,7 @@ window.GAME_ATLAS = {
       "sy": 137
     },
     "snow_bridge_deck_wood_x_one_tail_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 135,
@@ -83499,7 +83499,7 @@ window.GAME_ATLAS = {
       "sy": 810
     },
     "snow_bridge_deck_wood_x_a_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 110,
@@ -83527,7 +83527,7 @@ window.GAME_ATLAS = {
       "sy": 328
     },
     "snow_bridge_deck_wood_x_b_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 108,
@@ -83555,7 +83555,7 @@ window.GAME_ATLAS = {
       "sy": 328
     },
     "snow_bridge_deck_wood_x_b_tail_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 108,
@@ -83583,7 +83583,7 @@ window.GAME_ATLAS = {
       "sy": 472
     },
     "snow_bridge_deck_wood_y_one_head": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 152,
@@ -83611,7 +83611,7 @@ window.GAME_ATLAS = {
       "sy": 472
     },
     "snow_bridge_deck_wood_y_one_head_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 152,
@@ -83639,7 +83639,7 @@ window.GAME_ATLAS = {
       "sy": 245
     },
     "snow_bridge_deck_wood_y_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 117,
@@ -83667,7 +83667,7 @@ window.GAME_ATLAS = {
       "sy": 753
     },
     "snow_bridge_deck_wood_y_b_head": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 102,
@@ -83695,7 +83695,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_wood_y_b_head_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 102,
@@ -83723,7 +83723,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_bridge_deck_wood_y_one_m1": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -83751,7 +83751,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_bridge_deck_wood_y_one_m1_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -83779,7 +83779,7 @@ window.GAME_ATLAS = {
       "sy": 193
     },
     "snow_bridge_deck_wood_y_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -83807,7 +83807,7 @@ window.GAME_ATLAS = {
       "sy": 101
     },
     "snow_bridge_deck_wood_y_b_m1": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -83835,7 +83835,7 @@ window.GAME_ATLAS = {
       "sy": 101
     },
     "snow_bridge_deck_wood_y_b_m1_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -83863,7 +83863,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_bridge_deck_wood_y_one_m2": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -83891,7 +83891,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_bridge_deck_wood_y_one_m2_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -83919,7 +83919,7 @@ window.GAME_ATLAS = {
       "sy": 193
     },
     "snow_bridge_deck_wood_y_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -83947,7 +83947,7 @@ window.GAME_ATLAS = {
       "sy": 101
     },
     "snow_bridge_deck_wood_y_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -83975,7 +83975,7 @@ window.GAME_ATLAS = {
       "sy": 201
     },
     "snow_bridge_deck_wood_y_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -84003,7 +84003,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_bridge_deck_wood_y_one_m3": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -84031,7 +84031,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_wood_y_one_m3_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -84059,7 +84059,7 @@ window.GAME_ATLAS = {
       "sy": 193
     },
     "snow_bridge_deck_wood_y_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -84087,7 +84087,7 @@ window.GAME_ATLAS = {
       "sy": 201
     },
     "snow_bridge_deck_wood_y_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -84115,7 +84115,7 @@ window.GAME_ATLAS = {
       "sy": 201
     },
     "snow_bridge_deck_wood_y_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -84143,7 +84143,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_wood_y_one_m4": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -84171,7 +84171,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_wood_y_one_m4_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 128,
@@ -84199,7 +84199,7 @@ window.GAME_ATLAS = {
       "sy": 193
     },
     "snow_bridge_deck_wood_y_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -84227,7 +84227,7 @@ window.GAME_ATLAS = {
       "sy": 201
     },
     "snow_bridge_deck_wood_y_b_m4": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -84255,7 +84255,7 @@ window.GAME_ATLAS = {
       "sy": 201
     },
     "snow_bridge_deck_wood_y_b_m4_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -84283,7 +84283,7 @@ window.GAME_ATLAS = {
       "sy": 137
     },
     "snow_bridge_deck_wood_y_one_tail": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 136,
@@ -84311,7 +84311,7 @@ window.GAME_ATLAS = {
       "sy": 137
     },
     "snow_bridge_deck_wood_y_one_tail_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 136,
@@ -84339,7 +84339,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_wood_y_a_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 110,
@@ -84367,7 +84367,7 @@ window.GAME_ATLAS = {
       "sy": 328
     },
     "snow_bridge_deck_wood_y_b_tail": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 108,
@@ -84395,7 +84395,7 @@ window.GAME_ATLAS = {
       "sy": 328
     },
     "snow_bridge_deck_wood_y_b_tail_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 108,
@@ -84447,7 +84447,7 @@ window.GAME_ATLAS = {
       "sy": 513
     },
     "snow_bridge_deck_steel_x_one_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 165,
@@ -84475,7 +84475,7 @@ window.GAME_ATLAS = {
       "sy": 513
     },
     "snow_bridge_deck_steel_x_one_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 165,
@@ -84503,7 +84503,7 @@ window.GAME_ATLAS = {
       "sy": 891
     },
     "snow_bridge_deck_steel_x_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 124,
@@ -84531,7 +84531,7 @@ window.GAME_ATLAS = {
       "sy": 110
     },
     "snow_bridge_deck_steel_x_b_head": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -84559,7 +84559,7 @@ window.GAME_ATLAS = {
       "sy": 110
     },
     "snow_bridge_deck_steel_x_b_head_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -84587,7 +84587,7 @@ window.GAME_ATLAS = {
       "sy": 143
     },
     "snow_bridge_deck_steel_x_one_m1": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84615,7 +84615,7 @@ window.GAME_ATLAS = {
       "sy": 143
     },
     "snow_bridge_deck_steel_x_one_m1_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84643,7 +84643,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_x_a_m1": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -84671,7 +84671,7 @@ window.GAME_ATLAS = {
       "sy": 436
     },
     "snow_bridge_deck_steel_x_b_m1": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -84699,7 +84699,7 @@ window.GAME_ATLAS = {
       "sy": 436
     },
     "snow_bridge_deck_steel_x_b_m1_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -84727,7 +84727,7 @@ window.GAME_ATLAS = {
       "sy": 284
     },
     "snow_bridge_deck_steel_x_one_m2": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84755,7 +84755,7 @@ window.GAME_ATLAS = {
       "sy": 284
     },
     "snow_bridge_deck_steel_x_one_m2_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84783,7 +84783,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_x_a_m2": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -84811,7 +84811,7 @@ window.GAME_ATLAS = {
       "sy": 543
     },
     "snow_bridge_deck_steel_x_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -84839,7 +84839,7 @@ window.GAME_ATLAS = {
       "sy": 543
     },
     "snow_bridge_deck_steel_x_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -84867,7 +84867,7 @@ window.GAME_ATLAS = {
       "sy": 284
     },
     "snow_bridge_deck_steel_x_one_m3": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84895,7 +84895,7 @@ window.GAME_ATLAS = {
       "sy": 284
     },
     "snow_bridge_deck_steel_x_one_m3_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -84923,7 +84923,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_x_a_m3": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -84951,7 +84951,7 @@ window.GAME_ATLAS = {
       "sy": 543
     },
     "snow_bridge_deck_steel_x_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -84979,7 +84979,7 @@ window.GAME_ATLAS = {
       "sy": 543
     },
     "snow_bridge_deck_steel_x_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85007,7 +85007,7 @@ window.GAME_ATLAS = {
       "sy": 423
     },
     "snow_bridge_deck_steel_x_one_m4": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85035,7 +85035,7 @@ window.GAME_ATLAS = {
       "sy": 423
     },
     "snow_bridge_deck_steel_x_one_m4_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85063,7 +85063,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_x_a_m4": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -85091,7 +85091,7 @@ window.GAME_ATLAS = {
       "sy": 543
     },
     "snow_bridge_deck_steel_x_b_m4": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85119,7 +85119,7 @@ window.GAME_ATLAS = {
       "sy": 648
     },
     "snow_bridge_deck_steel_x_b_m4_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85147,7 +85147,7 @@ window.GAME_ATLAS = {
       "sy": 627
     },
     "snow_bridge_deck_steel_x_one_tail": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 146,
@@ -85175,7 +85175,7 @@ window.GAME_ATLAS = {
       "sy": 627
     },
     "snow_bridge_deck_steel_x_one_tail_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 146,
@@ -85203,7 +85203,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_x_a_tail": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 124,
@@ -85231,7 +85231,7 @@ window.GAME_ATLAS = {
       "sy": 362
     },
     "snow_bridge_deck_steel_x_b_tail": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 207,
       "frameHeight": 112,
@@ -85259,7 +85259,7 @@ window.GAME_ATLAS = {
       "sy": 362
     },
     "snow_bridge_deck_steel_x_b_tail_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 207,
       "frameHeight": 112,
@@ -85287,7 +85287,7 @@ window.GAME_ATLAS = {
       "sy": 513
     },
     "snow_bridge_deck_steel_y_one_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 165,
@@ -85315,7 +85315,7 @@ window.GAME_ATLAS = {
       "sy": 681
     },
     "snow_bridge_deck_steel_y_one_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 165,
@@ -85343,7 +85343,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_y_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 124,
@@ -85371,7 +85371,7 @@ window.GAME_ATLAS = {
       "sy": 219
     },
     "snow_bridge_deck_steel_y_b_head": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -85399,7 +85399,7 @@ window.GAME_ATLAS = {
       "sy": 219
     },
     "snow_bridge_deck_steel_y_b_head_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 109,
@@ -85427,7 +85427,7 @@ window.GAME_ATLAS = {
       "sy": 423
     },
     "snow_bridge_deck_steel_y_one_m1": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85455,7 +85455,7 @@ window.GAME_ATLAS = {
       "sy": 423
     },
     "snow_bridge_deck_steel_y_one_m1_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85483,7 +85483,7 @@ window.GAME_ATLAS = {
       "sy": 110
     },
     "snow_bridge_deck_steel_y_a_m1": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -85511,7 +85511,7 @@ window.GAME_ATLAS = {
       "sy": 648
     },
     "snow_bridge_deck_steel_y_b_m1": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85539,7 +85539,7 @@ window.GAME_ATLAS = {
       "sy": 648
     },
     "snow_bridge_deck_steel_y_b_m1_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85567,7 +85567,7 @@ window.GAME_ATLAS = {
       "sy": 562
     },
     "snow_bridge_deck_steel_y_one_m2": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85595,7 +85595,7 @@ window.GAME_ATLAS = {
       "sy": 562
     },
     "snow_bridge_deck_steel_y_one_m2_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85623,7 +85623,7 @@ window.GAME_ATLAS = {
       "sy": 110
     },
     "snow_bridge_deck_steel_y_a_m2": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -85651,7 +85651,7 @@ window.GAME_ATLAS = {
       "sy": 648
     },
     "snow_bridge_deck_steel_y_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85679,7 +85679,7 @@ window.GAME_ATLAS = {
       "sy": 648
     },
     "snow_bridge_deck_steel_y_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85707,7 +85707,7 @@ window.GAME_ATLAS = {
       "sy": 562
     },
     "snow_bridge_deck_steel_y_one_m3": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85735,7 +85735,7 @@ window.GAME_ATLAS = {
       "sy": 562
     },
     "snow_bridge_deck_steel_y_one_m3_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85763,7 +85763,7 @@ window.GAME_ATLAS = {
       "sy": 110
     },
     "snow_bridge_deck_steel_y_a_m3": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -85791,7 +85791,7 @@ window.GAME_ATLAS = {
       "sy": 753
     },
     "snow_bridge_deck_steel_y_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85819,7 +85819,7 @@ window.GAME_ATLAS = {
       "sy": 753
     },
     "snow_bridge_deck_steel_y_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85847,7 +85847,7 @@ window.GAME_ATLAS = {
       "sy": 701
     },
     "snow_bridge_deck_steel_y_one_m4": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85875,7 +85875,7 @@ window.GAME_ATLAS = {
       "sy": 701
     },
     "snow_bridge_deck_steel_y_one_m4_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 139,
@@ -85903,7 +85903,7 @@ window.GAME_ATLAS = {
       "sy": 219
     },
     "snow_bridge_deck_steel_y_a_m4": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 109,
@@ -85931,7 +85931,7 @@ window.GAME_ATLAS = {
       "sy": 753
     },
     "snow_bridge_deck_steel_y_b_m4": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85959,7 +85959,7 @@ window.GAME_ATLAS = {
       "sy": 753
     },
     "snow_bridge_deck_steel_y_b_m4_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 105,
@@ -85987,7 +85987,7 @@ window.GAME_ATLAS = {
       "sy": 777
     },
     "snow_bridge_deck_steel_y_one_tail": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 146,
@@ -86015,7 +86015,7 @@ window.GAME_ATLAS = {
       "sy": 777
     },
     "snow_bridge_deck_steel_y_one_tail_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 146,
@@ -86043,7 +86043,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_steel_y_a_tail": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 124,
@@ -86071,7 +86071,7 @@ window.GAME_ATLAS = {
       "sy": 362
     },
     "snow_bridge_deck_steel_y_b_tail": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 207,
       "frameHeight": 112,
@@ -86099,7 +86099,7 @@ window.GAME_ATLAS = {
       "sy": 362
     },
     "snow_bridge_deck_steel_y_b_tail_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 207,
       "frameHeight": 112,
@@ -86151,7 +86151,7 @@ window.GAME_ATLAS = {
       "sy": 243
     },
     "snow_bridge_deck_arch_x_one_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 221,
       "frameHeight": 211,
@@ -86179,7 +86179,7 @@ window.GAME_ATLAS = {
       "sy": 468
     },
     "snow_bridge_deck_arch_x_one_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 221,
       "frameHeight": 211,
@@ -86207,7 +86207,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 121,
@@ -86235,7 +86235,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_b_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 157,
@@ -86263,7 +86263,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_bridge_deck_arch_x_b_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 157,
@@ -86291,7 +86291,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "snow_bridge_deck_arch_x_one_m1": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 197,
@@ -86319,7 +86319,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "snow_bridge_deck_arch_x_one_m1_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 197,
@@ -86347,7 +86347,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -86375,7 +86375,7 @@ window.GAME_ATLAS = {
       "sy": 172
     },
     "snow_bridge_deck_arch_x_b_m1": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 171,
@@ -86403,7 +86403,7 @@ window.GAME_ATLAS = {
       "sy": 172
     },
     "snow_bridge_deck_arch_x_b_m1_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 171,
@@ -86431,7 +86431,7 @@ window.GAME_ATLAS = {
       "sy": 564
     },
     "snow_bridge_deck_arch_x_one_m2": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 182,
@@ -86459,7 +86459,7 @@ window.GAME_ATLAS = {
       "sy": 564
     },
     "snow_bridge_deck_arch_x_one_m2_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 182,
@@ -86487,7 +86487,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -86515,7 +86515,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_bridge_deck_arch_x_b_m2": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -86543,7 +86543,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "snow_bridge_deck_arch_x_b_m2_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -86571,7 +86571,7 @@ window.GAME_ATLAS = {
       "sy": 208
     },
     "snow_bridge_deck_arch_x_one_m3": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 199,
@@ -86599,7 +86599,7 @@ window.GAME_ATLAS = {
       "sy": 208
     },
     "snow_bridge_deck_arch_x_one_m3_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 199,
@@ -86627,7 +86627,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -86655,7 +86655,7 @@ window.GAME_ATLAS = {
       "sy": 172
     },
     "snow_bridge_deck_arch_x_b_m3": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 170,
@@ -86683,7 +86683,7 @@ window.GAME_ATLAS = {
       "sy": 343
     },
     "snow_bridge_deck_arch_x_b_m3_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 170,
@@ -86711,7 +86711,7 @@ window.GAME_ATLAS = {
       "sy": 190
     },
     "snow_bridge_deck_arch_x_one_m4": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 184,
@@ -86739,7 +86739,7 @@ window.GAME_ATLAS = {
       "sy": 380
     },
     "snow_bridge_deck_arch_x_one_m4_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 184,
@@ -86767,7 +86767,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_x_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -86795,7 +86795,7 @@ window.GAME_ATLAS = {
       "sy": 472
     },
     "snow_bridge_deck_arch_x_b_m4": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 154,
@@ -86823,7 +86823,7 @@ window.GAME_ATLAS = {
       "sy": 472
     },
     "snow_bridge_deck_arch_x_b_m4_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 154,
@@ -86851,7 +86851,7 @@ window.GAME_ATLAS = {
       "sy": 468
     },
     "snow_bridge_deck_arch_x_one_tail": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 214,
       "frameHeight": 210,
@@ -86879,7 +86879,7 @@ window.GAME_ATLAS = {
       "sy": 468
     },
     "snow_bridge_deck_arch_x_one_tail_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 214,
       "frameHeight": 210,
@@ -86907,7 +86907,7 @@ window.GAME_ATLAS = {
       "sy": 777
     },
     "snow_bridge_deck_arch_x_a_tail": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 144,
@@ -86935,7 +86935,7 @@ window.GAME_ATLAS = {
       "sy": 538
     },
     "snow_bridge_deck_arch_x_b_tail": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 274,
       "frameHeight": 178,
@@ -86963,7 +86963,7 @@ window.GAME_ATLAS = {
       "sy": 538
     },
     "snow_bridge_deck_arch_x_b_tail_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 274,
       "frameHeight": 178,
@@ -86991,7 +86991,7 @@ window.GAME_ATLAS = {
       "sy": 468
     },
     "snow_bridge_deck_arch_y_one_head": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 209,
@@ -87019,7 +87019,7 @@ window.GAME_ATLAS = {
       "sy": 679
     },
     "snow_bridge_deck_arch_y_one_head_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 209,
@@ -87047,7 +87047,7 @@ window.GAME_ATLAS = {
       "sy": 124
     },
     "snow_bridge_deck_arch_y_a_head": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 120,
@@ -87075,7 +87075,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_y_b_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 158,
@@ -87103,7 +87103,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_y_b_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 158,
@@ -87131,7 +87131,7 @@ window.GAME_ATLAS = {
       "sy": 343
     },
     "snow_bridge_deck_arch_y_one_m1": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 169,
@@ -87159,7 +87159,7 @@ window.GAME_ATLAS = {
       "sy": 343
     },
     "snow_bridge_deck_arch_y_one_m1_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 169,
@@ -87187,7 +87187,7 @@ window.GAME_ATLAS = {
       "sy": 289
     },
     "snow_bridge_deck_arch_y_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 95,
@@ -87215,7 +87215,7 @@ window.GAME_ATLAS = {
       "sy": 172
     },
     "snow_bridge_deck_arch_y_b_m1": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 171,
@@ -87243,7 +87243,7 @@ window.GAME_ATLAS = {
       "sy": 172
     },
     "snow_bridge_deck_arch_y_b_m1_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 171,
@@ -87271,7 +87271,7 @@ window.GAME_ATLAS = {
       "sy": 746
     },
     "snow_bridge_deck_arch_y_one_m2": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 181,
@@ -87299,7 +87299,7 @@ window.GAME_ATLAS = {
       "sy": 746
     },
     "snow_bridge_deck_arch_y_one_m2_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 181,
@@ -87327,7 +87327,7 @@ window.GAME_ATLAS = {
       "sy": 289
     },
     "snow_bridge_deck_arch_y_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 95,
@@ -87355,7 +87355,7 @@ window.GAME_ATLAS = {
       "sy": 317
     },
     "snow_bridge_deck_arch_y_b_m2": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -87383,7 +87383,7 @@ window.GAME_ATLAS = {
       "sy": 317
     },
     "snow_bridge_deck_arch_y_b_m2_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -87411,7 +87411,7 @@ window.GAME_ATLAS = {
       "sy": 614
     },
     "snow_bridge_deck_arch_y_one_m3": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 196,
@@ -87439,7 +87439,7 @@ window.GAME_ATLAS = {
       "sy": 614
     },
     "snow_bridge_deck_arch_y_one_m3_fr": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 196,
@@ -87467,7 +87467,7 @@ window.GAME_ATLAS = {
       "sy": 289
     },
     "snow_bridge_deck_arch_y_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 95,
@@ -87495,7 +87495,7 @@ window.GAME_ATLAS = {
       "sy": 716
     },
     "snow_bridge_deck_arch_y_b_m3": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 172,
@@ -87523,7 +87523,7 @@ window.GAME_ATLAS = {
       "sy": 716
     },
     "snow_bridge_deck_arch_y_b_m3_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 172,
@@ -87551,7 +87551,7 @@ window.GAME_ATLAS = {
       "sy": 380
     },
     "snow_bridge_deck_arch_y_one_m4": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 183,
@@ -87579,7 +87579,7 @@ window.GAME_ATLAS = {
       "sy": 380
     },
     "snow_bridge_deck_arch_y_one_m4_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 183,
@@ -87607,7 +87607,7 @@ window.GAME_ATLAS = {
       "sy": 289
     },
     "snow_bridge_deck_arch_y_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 95,
@@ -87635,7 +87635,7 @@ window.GAME_ATLAS = {
       "sy": 317
     },
     "snow_bridge_deck_arch_y_b_m4": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -87663,7 +87663,7 @@ window.GAME_ATLAS = {
       "sy": 317
     },
     "snow_bridge_deck_arch_y_b_m4_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 155,
@@ -87691,7 +87691,7 @@ window.GAME_ATLAS = {
       "sy": 679
     },
     "snow_bridge_deck_arch_y_one_tail": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 214,
       "frameHeight": 208,
@@ -87719,7 +87719,7 @@ window.GAME_ATLAS = {
       "sy": 679
     },
     "snow_bridge_deck_arch_y_one_tail_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 214,
       "frameHeight": 208,
@@ -87747,7 +87747,7 @@ window.GAME_ATLAS = {
       "sy": 777
     },
     "snow_bridge_deck_arch_y_a_tail": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 144,
@@ -87775,7 +87775,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_y_b_tail": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 273,
       "frameHeight": 179,
@@ -87803,7 +87803,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_arch_y_b_tail_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 273,
       "frameHeight": 179,
@@ -87855,7 +87855,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_susp_x_one_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 303,
@@ -87883,7 +87883,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_susp_x_one_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 246,
       "frameHeight": 303,
@@ -87911,7 +87911,7 @@ window.GAME_ATLAS = {
       "sy": 208
     },
     "snow_bridge_deck_susp_x_a_head": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 199,
@@ -87939,7 +87939,7 @@ window.GAME_ATLAS = {
       "sy": 687
     },
     "snow_bridge_deck_susp_x_b_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 250,
@@ -87967,7 +87967,7 @@ window.GAME_ATLAS = {
       "sy": 687
     },
     "snow_bridge_deck_susp_x_b_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 250,
@@ -87995,7 +87995,7 @@ window.GAME_ATLAS = {
       "sy": 180
     },
     "snow_bridge_deck_susp_x_one_m1": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 244,
       "frameHeight": 179,
@@ -88023,7 +88023,7 @@ window.GAME_ATLAS = {
       "sy": 180
     },
     "snow_bridge_deck_susp_x_one_m1_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 244,
       "frameHeight": 179,
@@ -88051,7 +88051,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_a_m1": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 142,
@@ -88079,7 +88079,7 @@ window.GAME_ATLAS = {
       "sy": 701
     },
     "snow_bridge_deck_susp_x_b_m1": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 138,
@@ -88107,7 +88107,7 @@ window.GAME_ATLAS = {
       "sy": 701
     },
     "snow_bridge_deck_susp_x_b_m1_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 138,
@@ -88135,7 +88135,7 @@ window.GAME_ATLAS = {
       "sy": 273
     },
     "snow_bridge_deck_susp_x_one_m2": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 254,
       "frameHeight": 134,
@@ -88163,7 +88163,7 @@ window.GAME_ATLAS = {
       "sy": 273
     },
     "snow_bridge_deck_susp_x_one_m2_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 254,
       "frameHeight": 134,
@@ -88191,7 +88191,7 @@ window.GAME_ATLAS = {
       "sy": 362
     },
     "snow_bridge_deck_susp_x_a_m2": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 112,
@@ -88219,7 +88219,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -88247,7 +88247,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -88275,7 +88275,7 @@ window.GAME_ATLAS = {
       "sy": 746
     },
     "snow_bridge_deck_susp_x_one_m3": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 290,
       "frameHeight": 180,
@@ -88303,7 +88303,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_one_m3_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 290,
       "frameHeight": 180,
@@ -88331,7 +88331,7 @@ window.GAME_ATLAS = {
       "sy": 698
     },
     "snow_bridge_deck_susp_x_a_m3": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -88359,7 +88359,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_bridge_deck_susp_x_b_m3": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 203,
       "frameHeight": 126,
@@ -88387,7 +88387,7 @@ window.GAME_ATLAS = {
       "sy": 639
     },
     "snow_bridge_deck_susp_x_b_m3_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 203,
       "frameHeight": 126,
@@ -88415,7 +88415,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_one_m4": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 208,
@@ -88443,7 +88443,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_one_m4_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 208,
@@ -88471,7 +88471,7 @@ window.GAME_ATLAS = {
       "sy": 716
     },
     "snow_bridge_deck_susp_x_a_m4": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 176,
@@ -88499,7 +88499,7 @@ window.GAME_ATLAS = {
       "sy": 698
     },
     "snow_bridge_deck_susp_x_b_m4": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -88527,7 +88527,7 @@ window.GAME_ATLAS = {
       "sy": 698
     },
     "snow_bridge_deck_susp_x_b_m4_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -88555,7 +88555,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "snow_bridge_deck_susp_x_one_tail": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 197,
@@ -88583,7 +88583,7 @@ window.GAME_ATLAS = {
       "sy": 614
     },
     "snow_bridge_deck_susp_x_one_tail_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 197,
@@ -88611,7 +88611,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_x_a_tail": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 236,
@@ -88639,7 +88639,7 @@ window.GAME_ATLAS = {
       "sy": 681
     },
     "snow_bridge_deck_susp_x_b_tail": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 240,
       "frameHeight": 161,
@@ -88667,7 +88667,7 @@ window.GAME_ATLAS = {
       "sy": 681
     },
     "snow_bridge_deck_susp_x_b_tail_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 240,
       "frameHeight": 161,
@@ -88695,7 +88695,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_susp_y_one_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 247,
       "frameHeight": 302,
@@ -88723,7 +88723,7 @@ window.GAME_ATLAS = {
       "sy": 687
     },
     "snow_bridge_deck_susp_y_one_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 247,
       "frameHeight": 302,
@@ -88751,7 +88751,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "snow_bridge_deck_susp_y_a_head": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 198,
@@ -88779,7 +88779,7 @@ window.GAME_ATLAS = {
       "sy": 687
     },
     "snow_bridge_deck_susp_y_b_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 248,
@@ -88807,7 +88807,7 @@ window.GAME_ATLAS = {
       "sy": 687
     },
     "snow_bridge_deck_susp_y_b_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 248,
@@ -88835,7 +88835,7 @@ window.GAME_ATLAS = {
       "sy": 180
     },
     "snow_bridge_deck_susp_y_one_m1": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 245,
       "frameHeight": 179,
@@ -88863,7 +88863,7 @@ window.GAME_ATLAS = {
       "sy": 359
     },
     "snow_bridge_deck_susp_y_one_m1_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 245,
       "frameHeight": 179,
@@ -88891,7 +88891,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_y_a_m1": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 142,
@@ -88919,7 +88919,7 @@ window.GAME_ATLAS = {
       "sy": 840
     },
     "snow_bridge_deck_susp_y_b_m1": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 138,
@@ -88947,7 +88947,7 @@ window.GAME_ATLAS = {
       "sy": 840
     },
     "snow_bridge_deck_susp_y_b_m1_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 138,
@@ -88975,7 +88975,7 @@ window.GAME_ATLAS = {
       "sy": 407
     },
     "snow_bridge_deck_susp_y_one_m2": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 254,
       "frameHeight": 134,
@@ -89003,7 +89003,7 @@ window.GAME_ATLAS = {
       "sy": 407
     },
     "snow_bridge_deck_susp_y_one_m2_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 254,
       "frameHeight": 134,
@@ -89031,7 +89031,7 @@ window.GAME_ATLAS = {
       "sy": 474
     },
     "snow_bridge_deck_susp_y_a_m2": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 112,
@@ -89059,7 +89059,7 @@ window.GAME_ATLAS = {
       "sy": 101
     },
     "snow_bridge_deck_susp_y_b_m2": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -89087,7 +89087,7 @@ window.GAME_ATLAS = {
       "sy": 101
     },
     "snow_bridge_deck_susp_y_b_m2_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 100,
@@ -89115,7 +89115,7 @@ window.GAME_ATLAS = {
       "sy": 359
     },
     "snow_bridge_deck_susp_y_one_m3": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 290,
       "frameHeight": 179,
@@ -89143,7 +89143,7 @@ window.GAME_ATLAS = {
       "sy": 359
     },
     "snow_bridge_deck_susp_y_one_m3_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 290,
       "frameHeight": 179,
@@ -89171,7 +89171,7 @@ window.GAME_ATLAS = {
       "sy": 698
     },
     "snow_bridge_deck_susp_y_a_m3": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -89199,7 +89199,7 @@ window.GAME_ATLAS = {
       "sy": 639
     },
     "snow_bridge_deck_susp_y_b_m3": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 126,
@@ -89227,7 +89227,7 @@ window.GAME_ATLAS = {
       "sy": 639
     },
     "snow_bridge_deck_susp_y_b_m3_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 126,
@@ -89255,7 +89255,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_y_one_m4": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 208,
@@ -89283,7 +89283,7 @@ window.GAME_ATLAS = {
       "sy": 208
     },
     "snow_bridge_deck_susp_y_one_m4_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 208,
@@ -89311,7 +89311,7 @@ window.GAME_ATLAS = {
       "sy": 716
     },
     "snow_bridge_deck_susp_y_a_m4": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 176,
@@ -89339,7 +89339,7 @@ window.GAME_ATLAS = {
       "sy": 810
     },
     "snow_bridge_deck_susp_y_b_m4": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -89367,7 +89367,7 @@ window.GAME_ATLAS = {
       "sy": 810
     },
     "snow_bridge_deck_susp_y_b_m4_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 111,
@@ -89395,7 +89395,7 @@ window.GAME_ATLAS = {
       "sy": 614
     },
     "snow_bridge_deck_susp_y_one_tail": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 196,
@@ -89423,7 +89423,7 @@ window.GAME_ATLAS = {
       "sy": 811
     },
     "snow_bridge_deck_susp_y_one_tail_fr": {
-      "file": "sheet_595.png",
+      "file": "sheet_596.png",
       "frames": 1,
       "frameWidth": 213,
       "frameHeight": 196,
@@ -89451,7 +89451,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_susp_y_a_tail": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 165,
       "frameHeight": 235,
@@ -89479,7 +89479,7 @@ window.GAME_ATLAS = {
       "sy": 681
     },
     "snow_bridge_deck_susp_y_b_tail": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 240,
       "frameHeight": 160,
@@ -89507,7 +89507,7 @@ window.GAME_ATLAS = {
       "sy": 846
     },
     "snow_bridge_deck_susp_y_b_tail_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 240,
       "frameHeight": 160,
@@ -89559,7 +89559,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_one_head": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 210,
       "frameHeight": 243,
@@ -89587,7 +89587,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_one_head_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 210,
       "frameHeight": 243,
@@ -89615,7 +89615,7 @@ window.GAME_ATLAS = {
       "sy": 777
     },
     "snow_bridge_deck_iron_x_a_head": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 180,
       "frameHeight": 145,
@@ -89643,7 +89643,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_b_head": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 179,
@@ -89671,7 +89671,7 @@ window.GAME_ATLAS = {
       "sy": 180
     },
     "snow_bridge_deck_iron_x_b_head_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 160,
       "frameHeight": 179,
@@ -89699,7 +89699,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_one_m1": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 143,
@@ -89727,7 +89727,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_one_m1_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 232,
       "frameHeight": 143,
@@ -89755,7 +89755,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_x_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 92,
@@ -89783,7 +89783,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_x_b_m1": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 121,
@@ -89811,7 +89811,7 @@ window.GAME_ATLAS = {
       "sy": 124
     },
     "snow_bridge_deck_iron_x_b_m1_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 121,
@@ -89839,7 +89839,7 @@ window.GAME_ATLAS = {
       "sy": 840
     },
     "snow_bridge_deck_iron_x_one_m2": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 137,
@@ -89867,7 +89867,7 @@ window.GAME_ATLAS = {
       "sy": 840
     },
     "snow_bridge_deck_iron_x_one_m2_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 230,
       "frameHeight": 137,
@@ -89895,7 +89895,7 @@ window.GAME_ATLAS = {
       "sy": 598
     },
     "snow_bridge_deck_iron_x_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -89923,7 +89923,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_x_b_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 92,
@@ -89951,7 +89951,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_x_b_m2_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 92,
@@ -89979,7 +89979,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_x_one_m3": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 127,
@@ -90007,7 +90007,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_bridge_deck_iron_x_one_m3_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 233,
       "frameHeight": 127,
@@ -90035,7 +90035,7 @@ window.GAME_ATLAS = {
       "sy": 289
     },
     "snow_bridge_deck_iron_x_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 93,
@@ -90063,7 +90063,7 @@ window.GAME_ATLAS = {
       "sy": 598
     },
     "snow_bridge_deck_iron_x_b_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -90091,7 +90091,7 @@ window.GAME_ATLAS = {
       "sy": 598
     },
     "snow_bridge_deck_iron_x_b_m3_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 98,
@@ -90119,7 +90119,7 @@ window.GAME_ATLAS = {
       "sy": 143
     },
     "snow_bridge_deck_iron_x_one_m4": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 266,
       "frameHeight": 141,
@@ -90147,7 +90147,7 @@ window.GAME_ATLAS = {
       "sy": 143
     },
     "snow_bridge_deck_iron_x_one_m4_fr": {
-      "file": "sheet_599.png",
+      "file": "sheet_600.png",
       "frames": 1,
       "frameWidth": 266,
       "frameHeight": 141,
@@ -90175,7 +90175,7 @@ window.GAME_ATLAS = {
       "sy": 795
     },
     "snow_bridge_deck_iron_x_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 97,
@@ -90203,7 +90203,7 @@ window.GAME_ATLAS = {
       "sy": 245
     },
     "snow_bridge_deck_iron_x_b_m4": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 115,
@@ -90231,7 +90231,7 @@ window.GAME_ATLAS = {
       "sy": 245
     },
     "snow_bridge_deck_iron_x_b_m4_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 115,
@@ -90259,7 +90259,7 @@ window.GAME_ATLAS = {
       "sy": 243
     },
     "snow_bridge_deck_iron_x_one_tail": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 222,
       "frameHeight": 220,
@@ -90287,7 +90287,7 @@ window.GAME_ATLAS = {
       "sy": 243
     },
     "snow_bridge_deck_iron_x_one_tail_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 222,
       "frameHeight": 220,
@@ -90315,7 +90315,7 @@ window.GAME_ATLAS = {
       "sy": 380
     },
     "snow_bridge_deck_iron_x_a_tail": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 172,
       "frameHeight": 183,
@@ -90343,7 +90343,7 @@ window.GAME_ATLAS = {
       "sy": 538
     },
     "snow_bridge_deck_iron_x_b_tail": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 278,
       "frameHeight": 177,
@@ -90371,7 +90371,7 @@ window.GAME_ATLAS = {
       "sy": 716
     },
     "snow_bridge_deck_iron_x_b_tail_fr": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 278,
       "frameHeight": 177,
@@ -90399,7 +90399,7 @@ window.GAME_ATLAS = {
       "sy": 679
     },
     "snow_bridge_deck_iron_y_one_head": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 199,
       "frameHeight": 208,
@@ -90427,7 +90427,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_y_one_head_fr": {
-      "file": "sheet_594.png",
+      "file": "sheet_595.png",
       "frames": 1,
       "frameWidth": 199,
       "frameHeight": 208,
@@ -90455,7 +90455,7 @@ window.GAME_ATLAS = {
       "sy": 541
     },
     "snow_bridge_deck_iron_y_a_head": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 131,
@@ -90483,7 +90483,7 @@ window.GAME_ATLAS = {
       "sy": 343
     },
     "snow_bridge_deck_iron_y_b_head": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 163,
       "frameHeight": 168,
@@ -90511,7 +90511,7 @@ window.GAME_ATLAS = {
       "sy": 513
     },
     "snow_bridge_deck_iron_y_b_head_fr": {
-      "file": "sheet_598.png",
+      "file": "sheet_599.png",
       "frames": 1,
       "frameWidth": 163,
       "frameHeight": 168,
@@ -90539,7 +90539,7 @@ window.GAME_ATLAS = {
       "sy": 541
     },
     "snow_bridge_deck_iron_y_one_m1": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 128,
@@ -90567,7 +90567,7 @@ window.GAME_ATLAS = {
       "sy": 541
     },
     "snow_bridge_deck_iron_y_one_m1_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 220,
       "frameHeight": 128,
@@ -90595,7 +90595,7 @@ window.GAME_ATLAS = {
       "sy": 476
     },
     "snow_bridge_deck_iron_y_a_m1": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 174,
       "frameHeight": 83,
@@ -90623,7 +90623,7 @@ window.GAME_ATLAS = {
       "sy": 245
     },
     "snow_bridge_deck_iron_y_b_m1": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 115,
@@ -90651,7 +90651,7 @@ window.GAME_ATLAS = {
       "sy": 245
     },
     "snow_bridge_deck_iron_y_b_m1_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 115,
@@ -90679,7 +90679,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_bridge_deck_iron_y_one_m2": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 216,
       "frameHeight": 127,
@@ -90707,7 +90707,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_bridge_deck_iron_y_one_m2_fr": {
-      "file": "sheet_602.png",
+      "file": "sheet_603.png",
       "frames": 1,
       "frameWidth": 216,
       "frameHeight": 127,
@@ -90735,7 +90735,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_y_a_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 167,
       "frameHeight": 88,
@@ -90763,7 +90763,7 @@ window.GAME_ATLAS = {
       "sy": 97
     },
     "snow_bridge_deck_iron_y_b_m2": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -90791,7 +90791,7 @@ window.GAME_ATLAS = {
       "sy": 97
     },
     "snow_bridge_deck_iron_y_b_m2_fr": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 96,
@@ -90819,7 +90819,7 @@ window.GAME_ATLAS = {
       "sy": 407
     },
     "snow_bridge_deck_iron_y_one_m3": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 218,
       "frameHeight": 132,
@@ -90847,7 +90847,7 @@ window.GAME_ATLAS = {
       "sy": 407
     },
     "snow_bridge_deck_iron_y_one_m3_fr": {
-      "file": "sheet_601.png",
+      "file": "sheet_602.png",
       "frames": 1,
       "frameWidth": 218,
       "frameHeight": 132,
@@ -90875,7 +90875,7 @@ window.GAME_ATLAS = {
       "sy": 476
     },
     "snow_bridge_deck_iron_y_a_m3": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 168,
       "frameHeight": 84,
@@ -90903,7 +90903,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_iron_y_b_m3": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 101,
@@ -90931,7 +90931,7 @@ window.GAME_ATLAS = {
       "sy": 858
     },
     "snow_bridge_deck_iron_y_b_m3_fr": {
-      "file": "sheet_604.png",
+      "file": "sheet_605.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 101,
@@ -90959,7 +90959,7 @@ window.GAME_ATLAS = {
       "sy": 273
     },
     "snow_bridge_deck_iron_y_one_m4": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 134,
@@ -90987,7 +90987,7 @@ window.GAME_ATLAS = {
       "sy": 273
     },
     "snow_bridge_deck_iron_y_one_m4_fr": {
-      "file": "sheet_600.png",
+      "file": "sheet_601.png",
       "frames": 1,
       "frameWidth": 250,
       "frameHeight": 134,
@@ -91015,7 +91015,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_bridge_deck_iron_y_a_m4": {
-      "file": "sheet_605.png",
+      "file": "sheet_606.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 89,
@@ -91043,7 +91043,7 @@ window.GAME_ATLAS = {
       "sy": 810
     },
     "snow_bridge_deck_iron_y_b_m4": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 110,
@@ -91071,7 +91071,7 @@ window.GAME_ATLAS = {
       "sy": 810
     },
     "snow_bridge_deck_iron_y_b_m4_fr": {
-      "file": "sheet_603.png",
+      "file": "sheet_604.png",
       "frames": 1,
       "frameWidth": 178,
       "frameHeight": 110,
@@ -91099,7 +91099,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_bridge_deck_iron_y_one_tail": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 216,
       "frameHeight": 225,
@@ -91127,7 +91127,7 @@ window.GAME_ATLAS = {
       "sy": 243
     },
     "snow_bridge_deck_iron_y_one_tail_fr": {
-      "file": "sheet_593.png",
+      "file": "sheet_594.png",
       "frames": 1,
       "frameWidth": 216,
       "frameHeight": 225,
@@ -91155,7 +91155,7 @@ window.GAME_ATLAS = {
       "sy": 343
     },
     "snow_bridge_deck_iron_y_a_tail": {
-      "file": "sheet_597.png",
+      "file": "sheet_598.png",
       "frames": 1,
       "frameWidth": 166,
       "frameHeight": 168,
@@ -91183,7 +91183,7 @@ window.GAME_ATLAS = {
       "sy": 564
     },
     "snow_bridge_deck_iron_y_b_tail": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 273,
       "frameHeight": 182,
@@ -91211,7 +91211,7 @@ window.GAME_ATLAS = {
       "sy": 564
     },
     "snow_bridge_deck_iron_y_b_tail_fr": {
-      "file": "sheet_596.png",
+      "file": "sheet_597.png",
       "frames": 1,
       "frameWidth": 273,
       "frameHeight": 182,
@@ -93901,7 +93901,7 @@ window.GAME_ATLAS = {
       ]
     },
     "tree_pomelo_sapling_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93915,7 +93915,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_pomelo_grown_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93929,7 +93929,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_pomelo_fruiting_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93943,7 +93943,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_pomelo_dry_sway": {
-      "file": "sheet_549.png",
+      "file": "sheet_550.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93957,7 +93957,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_pomelo_harvest_drop": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93984,7 +93984,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_starfruit_sapling_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -93998,7 +93998,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_starfruit_grown_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94012,7 +94012,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_starfruit_fruiting_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94026,7 +94026,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_starfruit_dry_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94040,7 +94040,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_starfruit_harvest_drop": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94067,7 +94067,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_wax_apple_sapling_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94081,7 +94081,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_wax_apple_grown_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94095,7 +94095,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_wax_apple_fruiting_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94109,7 +94109,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_wax_apple_dry_sway": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94123,7 +94123,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_wax_apple_harvest_drop": {
-      "file": "sheet_551.png",
+      "file": "sheet_552.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94150,7 +94150,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_guava_white_sapling_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94164,7 +94164,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_guava_white_grown_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94178,7 +94178,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_guava_white_fruiting_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94192,7 +94192,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_guava_white_dry_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94206,7 +94206,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_guava_white_harvest_drop": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94233,7 +94233,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_guava_pink_sapling_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94247,7 +94247,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_guava_pink_grown_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94261,7 +94261,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_guava_pink_fruiting_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94275,7 +94275,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_guava_pink_dry_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94289,7 +94289,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_guava_pink_harvest_drop": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94316,7 +94316,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_custard_apple_sapling_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94330,7 +94330,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_custard_apple_grown_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94344,7 +94344,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_custard_apple_fruiting_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94358,7 +94358,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_custard_apple_dry_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94372,7 +94372,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_custard_apple_harvest_drop": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94399,7 +94399,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_fig_sapling_sway": {
-      "file": "sheet_542.png",
+      "file": "sheet_543.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94413,7 +94413,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_fig_grown_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94427,7 +94427,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_fig_fruiting_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94441,7 +94441,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_fig_dry_sway": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94455,7 +94455,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_fig_harvest_drop": {
-      "file": "sheet_541.png",
+      "file": "sheet_542.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94482,7 +94482,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_olive_sapling_sway": {
-      "file": "sheet_547.png",
+      "file": "sheet_548.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94496,7 +94496,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_olive_grown_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94510,7 +94510,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_olive_fruiting_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94524,7 +94524,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_olive_dry_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94538,7 +94538,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_olive_harvest_drop": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94565,7 +94565,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_rambutan_sapling_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94579,7 +94579,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_rambutan_grown_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94593,7 +94593,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_rambutan_fruiting_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94607,7 +94607,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_rambutan_dry_sway": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94621,7 +94621,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_rambutan_harvest_drop": {
-      "file": "sheet_550.png",
+      "file": "sheet_551.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94648,7 +94648,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_jackfruit_sapling_sway": {
-      "file": "sheet_544.png",
+      "file": "sheet_545.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94662,7 +94662,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_jackfruit_grown_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94676,7 +94676,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_jackfruit_fruiting_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94690,7 +94690,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_jackfruit_dry_sway": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94704,7 +94704,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_jackfruit_harvest_drop": {
-      "file": "sheet_543.png",
+      "file": "sheet_544.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94731,7 +94731,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_mangosteen_sapling_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94745,7 +94745,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_mangosteen_grown_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94759,7 +94759,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_mangosteen_fruiting_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94773,7 +94773,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "tree_mangosteen_dry_sway": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94787,7 +94787,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "tree_mangosteen_harvest_drop": {
-      "file": "sheet_546.png",
+      "file": "sheet_547.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94814,7 +94814,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "tree_cacao_sapling_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94828,7 +94828,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "tree_cacao_grown_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94842,7 +94842,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_cacao_fruiting_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94856,7 +94856,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "tree_cacao_dry_sway": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -94870,7 +94870,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "tree_cacao_harvest_drop": {
-      "file": "sheet_539.png",
+      "file": "sheet_540.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -96808,7 +96808,7 @@ window.GAME_ATLAS = {
       "scale": 4
     },
     "snow_crop_blackberry_mature_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96822,7 +96822,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_blackberry_seed_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96836,7 +96836,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_blackberry_sprout_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96850,7 +96850,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_blackberry_withered_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96864,7 +96864,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_blackberry_young_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96878,7 +96878,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_blueberry_mature_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96892,7 +96892,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_blueberry_seed_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96906,7 +96906,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_blueberry_sprout_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96920,7 +96920,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_blueberry_withered_sway": {
-      "file": "sheet_617.png",
+      "file": "sheet_618.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96934,7 +96934,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_blueberry_young_sway": {
-      "file": "sheet_618.png",
+      "file": "sheet_619.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96948,7 +96948,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_dragonfruit_red_mature_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96962,7 +96962,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_dragonfruit_red_seed_sway": {
-      "file": "sheet_620.png",
+      "file": "sheet_621.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96976,7 +96976,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_dragonfruit_red_sprout_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -96990,7 +96990,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_dragonfruit_red_withered_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97004,7 +97004,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_dragonfruit_red_young_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97018,7 +97018,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_dragonfruit_white_mature_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97032,7 +97032,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_dragonfruit_white_seed_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97046,7 +97046,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_dragonfruit_white_sprout_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97060,7 +97060,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_dragonfruit_white_withered_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97074,7 +97074,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_dragonfruit_white_young_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97088,7 +97088,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_garlic_mature_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97102,7 +97102,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_garlic_seed_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97116,7 +97116,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_garlic_sprout_sway": {
-      "file": "sheet_621.png",
+      "file": "sheet_622.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97130,7 +97130,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_garlic_withered_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97144,7 +97144,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_garlic_young_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97158,7 +97158,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_ginger_mature_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97172,7 +97172,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_ginger_seed_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97186,7 +97186,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_ginger_sprout_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97200,7 +97200,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_ginger_withered_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97214,7 +97214,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_ginger_young_sway": {
-      "file": "sheet_622.png",
+      "file": "sheet_623.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97228,7 +97228,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_kiwi_mature_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97242,7 +97242,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_kiwi_seed_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97256,7 +97256,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_kiwi_sprout_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97270,7 +97270,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_kiwi_withered_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97284,7 +97284,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_kiwi_young_sway": {
-      "file": "sheet_623.png",
+      "file": "sheet_624.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97298,7 +97298,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_onion_mature_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97312,7 +97312,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_onion_seed_sway": {
-      "file": "sheet_625.png",
+      "file": "sheet_626.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97326,7 +97326,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "snow_crop_onion_sprout_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97340,7 +97340,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_onion_withered_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97354,7 +97354,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_crop_onion_young_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97368,7 +97368,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_passion_fruit_mature_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97382,7 +97382,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "snow_crop_passion_fruit_seed_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97396,7 +97396,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_passion_fruit_sprout_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97410,7 +97410,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_passion_fruit_withered_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97424,7 +97424,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_passion_fruit_young_sway": {
-      "file": "sheet_626.png",
+      "file": "sheet_627.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97438,7 +97438,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_pineapple_mature_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97452,7 +97452,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_pineapple_seed_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97466,7 +97466,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_pineapple_sprout_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97480,7 +97480,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_pineapple_withered_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97494,7 +97494,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_pineapple_young_sway": {
-      "file": "sheet_627.png",
+      "file": "sheet_628.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97508,7 +97508,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_raspberry_mature_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97522,7 +97522,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_raspberry_seed_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97536,7 +97536,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_raspberry_sprout_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97550,7 +97550,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_raspberry_withered_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97564,7 +97564,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_raspberry_young_sway": {
-      "file": "sheet_628.png",
+      "file": "sheet_629.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97578,7 +97578,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_scallion_mature_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97592,7 +97592,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_scallion_seed_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97606,7 +97606,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "snow_crop_scallion_sprout_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97620,7 +97620,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_scallion_withered_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97634,7 +97634,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_crop_scallion_young_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97648,7 +97648,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_sesame_mature_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97662,7 +97662,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "snow_crop_sesame_seed_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97676,7 +97676,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_sesame_sprout_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97690,7 +97690,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_crop_sesame_withered_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97704,7 +97704,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "snow_crop_sesame_young_sway": {
-      "file": "sheet_630.png",
+      "file": "sheet_631.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -97758,7 +97758,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_mushroom_room_6_empty": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -97812,7 +97812,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_building_mushroom_room_6_bags": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -97866,7 +97866,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "snow_building_mushroom_room_6_growing": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -97920,7 +97920,7 @@ window.GAME_ATLAS = {
       "sy": 192
     },
     "snow_building_mushroom_room_6_ready": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -97986,7 +97986,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_building_mushroom_room_9_empty": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98052,7 +98052,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "snow_building_mushroom_room_9_bags": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98118,7 +98118,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_building_mushroom_room_9_growing": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98184,7 +98184,7 @@ window.GAME_ATLAS = {
       "sy": 576
     },
     "snow_building_mushroom_room_9_ready": {
-      "file": "sheet_611.png",
+      "file": "sheet_612.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98262,7 +98262,7 @@ window.GAME_ATLAS = {
       "sy": 600
     },
     "snow_building_mushroom_room_12_empty": {
-      "file": "sheet_610.png",
+      "file": "sheet_611.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98340,7 +98340,7 @@ window.GAME_ATLAS = {
       "sy": 600
     },
     "snow_building_mushroom_room_12_bags": {
-      "file": "sheet_610.png",
+      "file": "sheet_611.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98418,7 +98418,7 @@ window.GAME_ATLAS = {
       "sy": 792
     },
     "snow_building_mushroom_room_12_growing": {
-      "file": "sheet_610.png",
+      "file": "sheet_611.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98496,7 +98496,7 @@ window.GAME_ATLAS = {
       "sy": 792
     },
     "snow_building_mushroom_room_12_ready": {
-      "file": "sheet_610.png",
+      "file": "sheet_611.png",
       "frames": 4,
       "frameWidth": 128,
       "frameHeight": 192,
@@ -98814,6 +98814,962 @@ window.GAME_ATLAS = {
       ],
       "sx": 876,
       "sy": 440
+    },
+    "oshelf_1_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 864,
+      "sy": 0
+    },
+    "oshelf_1_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 128,
+      "sy": 220
+    },
+    "oshelf_1_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 220
+    },
+    "snow_oshelf_1": {
+      "file": "sheet_646.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 861,
+      "sy": 527
+    },
+    "oshelf_2_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 256,
+      "sy": 220
+    },
+    "oshelf_2_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 512,
+      "sy": 220
+    },
+    "oshelf_2_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 220
+    },
+    "snow_oshelf_2": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 128,
+      "sy": 0
+    },
+    "oshelf_3_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 640,
+      "sy": 220
+    },
+    "oshelf_3_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 896,
+      "sy": 220
+    },
+    "oshelf_3_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 768,
+      "sy": 220
+    },
+    "snow_oshelf_3": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 256,
+      "sy": 0
+    },
+    "oshelf_4_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 412
+    },
+    "oshelf_4_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 256,
+      "sy": 412
+    },
+    "oshelf_4_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 128,
+      "sy": 412
+    },
+    "snow_oshelf_4": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 0
+    },
+    "oshelf_5_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 412
+    },
+    "oshelf_5_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 640,
+      "sy": 412
+    },
+    "oshelf_5_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 512,
+      "sy": 412
+    },
+    "snow_oshelf_5": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 512,
+      "sy": 0
+    },
+    "oshelf_6_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 768,
+      "sy": 412
+    },
+    "oshelf_6_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 604
+    },
+    "oshelf_6_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 896,
+      "sy": 412
+    },
+    "snow_oshelf_6": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 640,
+      "sy": 0
+    },
+    "oshelf_7_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 128,
+      "sy": 604
+    },
+    "oshelf_7_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 384,
+      "sy": 604
+    },
+    "oshelf_7_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 256,
+      "sy": 604
+    },
+    "snow_oshelf_7": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 768,
+      "sy": 0
+    },
+    "oshelf_8_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 512,
+      "sy": 604
+    },
+    "oshelf_8_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 768,
+      "sy": 604
+    },
+    "oshelf_8_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 640,
+      "sy": 604
+    },
+    "snow_oshelf_8": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 896,
+      "sy": 0
+    },
+    "oshelf_9_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 896,
+      "sy": 604
+    },
+    "oshelf_9_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 128,
+      "sy": 796
+    },
+    "oshelf_9_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 796
+    },
+    "snow_oshelf_9": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 192
+    },
+    "oshelf_10_empty": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 480,
+      "sy": 0
+    },
+    "oshelf_10_half": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 736,
+      "sy": 0
+    },
+    "oshelf_10_full": {
+      "file": "sheet_228.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 608,
+      "sy": 0
+    },
+    "snow_oshelf_10": {
+      "file": "sheet_647.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        160
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "ui_oshelf": {
+      "file": "ui_oshelf.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_oshelf": {
+      "file": "ui_hd_oshelf.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_lemon": {
+      "file": "ui_badge_crop_lemon.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_lemon_off": {
+      "file": "ui_badge_crop_lemon_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_papaya": {
+      "file": "ui_badge_crop_papaya.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_papaya_off": {
+      "file": "ui_badge_crop_papaya_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_mango": {
+      "file": "ui_badge_crop_mango.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_mango_off": {
+      "file": "ui_badge_crop_mango_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_banana": {
+      "file": "ui_badge_crop_banana.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_banana_off": {
+      "file": "ui_badge_crop_banana_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_apple": {
+      "file": "ui_badge_crop_apple.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_apple_off": {
+      "file": "ui_badge_crop_apple_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_orange": {
+      "file": "ui_badge_crop_orange.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_orange_off": {
+      "file": "ui_badge_crop_orange_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_peach": {
+      "file": "ui_badge_crop_peach.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_peach_off": {
+      "file": "ui_badge_crop_peach_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_persimmon": {
+      "file": "ui_badge_crop_persimmon.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_persimmon_off": {
+      "file": "ui_badge_crop_persimmon_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_lychee": {
+      "file": "ui_badge_crop_lychee.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_lychee_off": {
+      "file": "ui_badge_crop_lychee_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_longan": {
+      "file": "ui_badge_crop_longan.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_longan_off": {
+      "file": "ui_badge_crop_longan_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_pear": {
+      "file": "ui_badge_crop_pear.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_pear_off": {
+      "file": "ui_badge_crop_pear_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_coconut": {
+      "file": "ui_badge_crop_coconut.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_coconut_off": {
+      "file": "ui_badge_crop_coconut_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_cherry": {
+      "file": "ui_badge_crop_cherry.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_cherry_off": {
+      "file": "ui_badge_crop_cherry_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_avocado": {
+      "file": "ui_badge_crop_avocado.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_avocado_off": {
+      "file": "ui_badge_crop_avocado_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_grape": {
+      "file": "ui_badge_crop_grape.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_crop_grape_off": {
+      "file": "ui_badge_crop_grape_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_tab_veg": {
+      "file": "ui_tab_veg.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
     }
   }
 };

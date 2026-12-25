@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.72.22",
+  "configVersion": "2.72.25",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -161,7 +161,7 @@
    "xp": 13,
    "waterUse": 1.0,
    "yield": 1,
-   "group": "melon"
+   "group": "berry"
   },
   "cabbage": {
    "name": "高麗菜",
@@ -191,7 +191,7 @@
    "xp": 44,
    "waterUse": 1.0,
    "yield": 1,
-   "group": "fruitveg"
+   "group": "melon"
   },
   "watermelon": {
    "name": "西瓜",
@@ -457,7 +457,7 @@
    "xp": 9,
    "waterUse": 1.5,
    "yield": 1,
-   "group": "fruitveg",
+   "group": "melon",
    "unlockLevel": 7
   },
   "eggplant": {
@@ -729,7 +729,7 @@
    "xp": 104,
    "waterUse": 0.75,
    "yield": 1,
-   "group": "fruitveg",
+   "group": "melon",
    "unlockLevel": 21,
    "since": "2.71"
   },
@@ -8762,7 +8762,26 @@
     {
      "id": "crops",
      "label": "作物",
-     "icon": "ui_tab_crops"
+     "icon": "ui_tab_crops",
+     "groups": [
+      "forage",
+      "grain",
+      "bean",
+      "cash",
+      "spice"
+     ]
+    },
+    {
+     "id": "veg",
+     "label": "蔬果",
+     "icon": "ui_tab_veg",
+     "groups": [
+      "leafy",
+      "root",
+      "fruitveg",
+      "melon",
+      "berry"
+     ]
     },
     {
      "id": "trees",
@@ -8783,7 +8802,11 @@
     {
      "id": "flowers",
      "label": "花苗",
-     "icon": "ui_tab_flowers"
+     "icon": "ui_tab_flowers",
+     "groups": [
+      "flower",
+      "herb"
+     ]
     },
     {
      "id": "bfgarden",
@@ -9506,7 +9529,20 @@
   "ach": {
    "note": "成就面板（v2.19）：徽章圖 ui_badge_<id>（彩色）與 ui_badge_<id>_off（灰色），分組圖示用該組第一個徽章，groupIcon 可以另外指定",
    "groupIcon": {
-    "作物專家": "ui_badge_cropgroup"
+    "牧草": "ui_cg_forage",
+    "穀物": "ui_cg_grain",
+    "豆類": "ui_cg_bean",
+    "經濟作物": "ui_cg_cash",
+    "辛香": "ui_cg_spice",
+    "葉菜": "ui_cg_leafy",
+    "根莖": "ui_cg_root",
+    "果菜": "ui_cg_fruitveg",
+    "瓜果": "ui_cg_melon",
+    "莓果": "ui_cg_berry",
+    "果樹": "ui_tab_trees",
+    "爬藤": "ui_tab_vines",
+    "香草": "ui_cg_herb",
+    "菇類": "ui_badge_crop_shiitake"
    }
   },
   "worldMap": {
@@ -9777,68 +9813,6 @@
      ]
     },
     {
-     "id": "root",
-     "label": "根莖",
-     "icon": "ui_cg_root",
-     "ids": [
-      "potato",
-      "carrot",
-      "sweet_potato",
-      "daikon",
-      "beet",
-      "taro",
-      "onion"
-     ]
-    },
-    {
-     "id": "leafy",
-     "label": "葉菜",
-     "icon": "ui_cg_leafy",
-     "ids": [
-      "cabbage",
-      "lettuce",
-      "spinach",
-      "bok_choy",
-      "napa_cabbage"
-     ]
-    },
-    {
-     "id": "fruitveg",
-     "label": "果菜",
-     "icon": "ui_cg_fruitveg",
-     "ids": [
-      "tomato",
-      "pumpkin",
-      "eggplant",
-      "cucumber",
-      "bell_pepper",
-      "chili",
-      "okra",
-      "pineapple"
-     ]
-    },
-    {
-     "id": "melon",
-     "label": "瓜果",
-     "icon": "ui_cg_melon",
-     "ids": [
-      "strawberry",
-      "watermelon",
-      "honeydew",
-      "muskmelon"
-     ]
-    },
-    {
-     "id": "berry",
-     "label": "莓果",
-     "icon": "ui_cg_berry",
-     "ids": [
-      "blueberry",
-      "raspberry",
-      "blackberry"
-     ]
-    },
-    {
      "id": "cash",
      "label": "經濟作物",
      "icon": "ui_cg_cash",
@@ -9862,6 +9836,68 @@
      ]
     },
     {
+     "id": "leafy",
+     "label": "葉菜",
+     "icon": "ui_cg_leafy",
+     "ids": [
+      "cabbage",
+      "lettuce",
+      "spinach",
+      "bok_choy",
+      "napa_cabbage"
+     ]
+    },
+    {
+     "id": "root",
+     "label": "根莖",
+     "icon": "ui_cg_root",
+     "ids": [
+      "potato",
+      "carrot",
+      "sweet_potato",
+      "daikon",
+      "beet",
+      "taro",
+      "onion"
+     ]
+    },
+    {
+     "id": "fruitveg",
+     "label": "果菜",
+     "icon": "ui_cg_fruitveg",
+     "ids": [
+      "tomato",
+      "eggplant",
+      "bell_pepper",
+      "chili",
+      "okra"
+     ]
+    },
+    {
+     "id": "melon",
+     "label": "瓜果",
+     "icon": "ui_cg_melon",
+     "ids": [
+      "pumpkin",
+      "cucumber",
+      "watermelon",
+      "honeydew",
+      "muskmelon",
+      "pineapple"
+     ]
+    },
+    {
+     "id": "berry",
+     "label": "莓果",
+     "icon": "ui_cg_berry",
+     "ids": [
+      "strawberry",
+      "blueberry",
+      "raspberry",
+      "blackberry"
+     ]
+    },
+    {
      "id": "herb",
      "label": "香草",
      "icon": "ui_cg_herb",
@@ -9875,8 +9911,13 @@
     }
    ],
    "ungrouped": [],
-   "note": "播種 → 作物分頁裡再分 9 類（照 ids 順序排）；v2.32 向日葵併入經濟作物，沒有「其他」分類",
-   "note271": "v2.71：加 辛香（青蔥、大蒜、薑）、莓果（藍莓、覆盆子、黑莓）；洋蔥 根莖、芝麻 經濟作物、鳳梨 果菜；爬藤 4 種在播種「爬藤」分頁，不在作物分頁"
+   "note": "播種第二排的小分類；哪一類在第一排的哪個分頁底下看 trayTabs.seed 的 groups（flower＝花卉，裡面是花苗）",
+   "note271": "v2.71：加 辛香（青蔥、大蒜、薑）、莓果（藍莓、覆盆子、黑莓）；洋蔥 根莖、芝麻 經濟作物、鳳梨 果菜；爬藤 4 種在播種「爬藤」分頁，不在作物分頁",
+   "flowerGroup": {
+    "id": "flower",
+    "label": "花卉",
+    "icon": "ui_tab_flowers"
+   }
   },
   "worldClocks": {
    "cities": [
@@ -11162,7 +11203,7 @@
     "for": [
      "sweep"
     ],
-    "lifeWorkHours": 120,
+    "lifeWorkHours": 30,
     "price": 12,
     "waste": "general",
     "wasteBags": 0.2
@@ -11172,7 +11213,7 @@
     "for": [
      "sweep"
     ],
-    "lifeWorkHours": 60,
+    "lifeWorkHours": 15,
     "price": 5,
     "waste": "general",
     "wasteBags": 0.1
@@ -12764,7 +12805,7 @@
    {
     "id": "crop_pasture",
     "name": "牧草專家",
-    "group": "作物專家",
+    "group": "牧草",
     "stat": "crop:pasture",
     "tiers": [
      100,
@@ -12775,9 +12816,35 @@
     "desc": "累計收成牧草個數"
    },
    {
+    "id": "crop_alfalfa",
+    "name": "苜蓿草專家",
+    "group": "牧草",
+    "stat": "crop:alfalfa",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成苜蓿草個數"
+   },
+   {
+    "id": "crop_timothy",
+    "name": "提摩西草專家",
+    "group": "牧草",
+    "stat": "crop:timothy",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成提摩西草個數"
+   },
+   {
     "id": "crop_wheat",
     "name": "小麥專家",
-    "group": "作物專家",
+    "group": "穀物",
     "stat": "crop:wheat",
     "tiers": [
      100,
@@ -12788,35 +12855,9 @@
     "desc": "累計收成小麥個數"
    },
    {
-    "id": "crop_tomato",
-    "name": "番茄專家",
-    "group": "作物專家",
-    "stat": "crop:tomato",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成番茄個數"
-   },
-   {
-    "id": "crop_potato",
-    "name": "馬鈴薯專家",
-    "group": "作物專家",
-    "stat": "crop:potato",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成馬鈴薯個數"
-   },
-   {
     "id": "crop_corn",
     "name": "玉米專家",
-    "group": "作物專家",
+    "group": "穀物",
     "stat": "crop:corn",
     "tiers": [
      100,
@@ -12827,48 +12868,9 @@
     "desc": "累計收成玉米個數"
    },
    {
-    "id": "crop_peanut",
-    "name": "花生專家",
-    "group": "作物專家",
-    "stat": "crop:peanut",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成花生個數"
-   },
-   {
-    "id": "crop_strawberry",
-    "name": "草莓專家",
-    "group": "作物專家",
-    "stat": "crop:strawberry",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成草莓個數"
-   },
-   {
-    "id": "crop_cabbage",
-    "name": "高麗菜專家",
-    "group": "作物專家",
-    "stat": "crop:cabbage",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成高麗菜個數"
-   },
-   {
     "id": "crop_rice",
     "name": "水稻專家",
-    "group": "作物專家",
+    "group": "穀物",
     "stat": "crop:rice",
     "tiers": [
      100,
@@ -12879,9 +12881,495 @@
     "desc": "累計收成水稻個數"
    },
    {
+    "id": "crop_oats",
+    "name": "燕麥專家",
+    "group": "穀物",
+    "stat": "crop:oats",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成燕麥個數"
+   },
+   {
+    "id": "crop_barley",
+    "name": "大麥專家",
+    "group": "穀物",
+    "stat": "crop:barley",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成大麥個數"
+   },
+   {
+    "id": "crop_rye",
+    "name": "黑麥專家",
+    "group": "穀物",
+    "stat": "crop:rye",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成黑麥個數"
+   },
+   {
+    "id": "crop_millet",
+    "name": "小米專家",
+    "group": "穀物",
+    "stat": "crop:millet",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成小米個數"
+   },
+   {
+    "id": "crop_sorghum",
+    "name": "高粱專家",
+    "group": "穀物",
+    "stat": "crop:sorghum",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成高粱個數"
+   },
+   {
+    "id": "crop_peanut",
+    "name": "花生專家",
+    "group": "豆類",
+    "stat": "crop:peanut",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成花生個數"
+   },
+   {
+    "id": "crop_soybean",
+    "name": "黃豆專家",
+    "group": "豆類",
+    "stat": "crop:soybean",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成黃豆個數"
+   },
+   {
+    "id": "crop_red_bean",
+    "name": "紅豆專家",
+    "group": "豆類",
+    "stat": "crop:red_bean",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成紅豆個數"
+   },
+   {
+    "id": "crop_mung_bean",
+    "name": "綠豆專家",
+    "group": "豆類",
+    "stat": "crop:mung_bean",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成綠豆個數"
+   },
+   {
+    "id": "crop_pea",
+    "name": "豌豆專家",
+    "group": "豆類",
+    "stat": "crop:pea",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成豌豆個數"
+   },
+   {
+    "id": "crop_green_bean",
+    "name": "四季豆專家",
+    "group": "豆類",
+    "stat": "crop:green_bean",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成四季豆個數"
+   },
+   {
+    "id": "crop_sugarcane",
+    "name": "甘蔗專家",
+    "group": "經濟作物",
+    "stat": "crop:sugarcane",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成甘蔗個數"
+   },
+   {
+    "id": "crop_cotton",
+    "name": "棉花專家",
+    "group": "經濟作物",
+    "stat": "crop:cotton",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成棉花個數"
+   },
+   {
+    "id": "crop_tea",
+    "name": "茶樹專家",
+    "group": "經濟作物",
+    "stat": "crop:tea",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成茶樹個數"
+   },
+   {
+    "id": "crop_coffee",
+    "name": "咖啡專家",
+    "group": "經濟作物",
+    "stat": "crop:coffee",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成咖啡個數"
+   },
+   {
+    "id": "crop_sunflower",
+    "name": "向日葵專家",
+    "group": "經濟作物",
+    "stat": "crop:sunflower",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成向日葵個數"
+   },
+   {
+    "id": "crop_sesame",
+    "name": "芝麻專家",
+    "group": "經濟作物",
+    "stat": "crop:sesame",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成芝麻個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_scallion",
+    "name": "青蔥專家",
+    "group": "辛香",
+    "stat": "crop:scallion",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成青蔥個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_garlic",
+    "name": "大蒜專家",
+    "group": "辛香",
+    "stat": "crop:garlic",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成大蒜個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_ginger",
+    "name": "薑專家",
+    "group": "辛香",
+    "stat": "crop:ginger",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成薑個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_cabbage",
+    "name": "高麗菜專家",
+    "group": "葉菜",
+    "stat": "crop:cabbage",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成高麗菜個數"
+   },
+   {
+    "id": "crop_lettuce",
+    "name": "生菜專家",
+    "group": "葉菜",
+    "stat": "crop:lettuce",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成生菜個數"
+   },
+   {
+    "id": "crop_spinach",
+    "name": "菠菜專家",
+    "group": "葉菜",
+    "stat": "crop:spinach",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成菠菜個數"
+   },
+   {
+    "id": "crop_bok_choy",
+    "name": "青江菜專家",
+    "group": "葉菜",
+    "stat": "crop:bok_choy",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成青江菜個數"
+   },
+   {
+    "id": "crop_napa_cabbage",
+    "name": "大白菜專家",
+    "group": "葉菜",
+    "stat": "crop:napa_cabbage",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成大白菜個數"
+   },
+   {
+    "id": "crop_potato",
+    "name": "馬鈴薯專家",
+    "group": "根莖",
+    "stat": "crop:potato",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成馬鈴薯個數"
+   },
+   {
+    "id": "crop_carrot",
+    "name": "胡蘿蔔專家",
+    "group": "根莖",
+    "stat": "crop:carrot",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成胡蘿蔔個數"
+   },
+   {
+    "id": "crop_sweet_potato",
+    "name": "地瓜專家",
+    "group": "根莖",
+    "stat": "crop:sweet_potato",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成地瓜個數"
+   },
+   {
+    "id": "crop_daikon",
+    "name": "白蘿蔔專家",
+    "group": "根莖",
+    "stat": "crop:daikon",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成白蘿蔔個數"
+   },
+   {
+    "id": "crop_beet",
+    "name": "甜菜根專家",
+    "group": "根莖",
+    "stat": "crop:beet",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成甜菜根個數"
+   },
+   {
+    "id": "crop_taro",
+    "name": "芋頭專家",
+    "group": "根莖",
+    "stat": "crop:taro",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成芋頭個數"
+   },
+   {
+    "id": "crop_onion",
+    "name": "洋蔥專家",
+    "group": "根莖",
+    "stat": "crop:onion",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成洋蔥個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_tomato",
+    "name": "番茄專家",
+    "group": "果菜",
+    "stat": "crop:tomato",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成番茄個數"
+   },
+   {
+    "id": "crop_eggplant",
+    "name": "茄子專家",
+    "group": "果菜",
+    "stat": "crop:eggplant",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成茄子個數"
+   },
+   {
+    "id": "crop_bell_pepper",
+    "name": "甜椒專家",
+    "group": "果菜",
+    "stat": "crop:bell_pepper",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成甜椒個數"
+   },
+   {
+    "id": "crop_chili",
+    "name": "辣椒專家",
+    "group": "果菜",
+    "stat": "crop:chili",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成辣椒個數"
+   },
+   {
+    "id": "crop_okra",
+    "name": "秋葵專家",
+    "group": "果菜",
+    "stat": "crop:okra",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成秋葵個數"
+   },
+   {
     "id": "crop_pumpkin",
     "name": "南瓜專家",
-    "group": "作物專家",
+    "group": "瓜果",
     "stat": "crop:pumpkin",
     "tiers": [
      100,
@@ -12892,9 +13380,22 @@
     "desc": "累計收成南瓜個數"
    },
    {
+    "id": "crop_cucumber",
+    "name": "小黃瓜專家",
+    "group": "瓜果",
+    "stat": "crop:cucumber",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成小黃瓜個數"
+   },
+   {
     "id": "crop_watermelon",
     "name": "西瓜專家",
-    "group": "作物專家",
+    "group": "瓜果",
     "stat": "crop:watermelon",
     "tiers": [
      100,
@@ -12905,17 +13406,649 @@
     "desc": "累計收成西瓜個數"
    },
    {
-    "id": "crop_sunflower",
-    "name": "向日葵專家",
-    "group": "作物專家",
-    "stat": "crop:sunflower",
+    "id": "crop_honeydew",
+    "name": "哈密瓜專家",
+    "group": "瓜果",
+    "stat": "crop:honeydew",
     "tiers": [
      100,
      1000,
      5000,
      10000
     ],
-    "desc": "累計收成向日葵個數"
+    "desc": "累計收成哈密瓜個數"
+   },
+   {
+    "id": "crop_muskmelon",
+    "name": "香瓜專家",
+    "group": "瓜果",
+    "stat": "crop:muskmelon",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成香瓜個數"
+   },
+   {
+    "id": "crop_pineapple",
+    "name": "鳳梨專家",
+    "group": "瓜果",
+    "stat": "crop:pineapple",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成鳳梨個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_strawberry",
+    "name": "草莓專家",
+    "group": "莓果",
+    "stat": "crop:strawberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成草莓個數"
+   },
+   {
+    "id": "crop_blueberry",
+    "name": "藍莓專家",
+    "group": "莓果",
+    "stat": "crop:blueberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成藍莓個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_raspberry",
+    "name": "覆盆子專家",
+    "group": "莓果",
+    "stat": "crop:raspberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成覆盆子個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_blackberry",
+    "name": "黑莓專家",
+    "group": "莓果",
+    "stat": "crop:blackberry",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成黑莓個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_lemon",
+    "name": "檸檬專家",
+    "group": "果樹",
+    "stat": "crop:lemon",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成檸檬個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_papaya",
+    "name": "木瓜專家",
+    "group": "果樹",
+    "stat": "crop:papaya",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成木瓜個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_mango",
+    "name": "芒果專家",
+    "group": "果樹",
+    "stat": "crop:mango",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成芒果個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_banana",
+    "name": "香蕉專家",
+    "group": "果樹",
+    "stat": "crop:banana",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成香蕉個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_apple",
+    "name": "蘋果專家",
+    "group": "果樹",
+    "stat": "crop:apple",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成蘋果個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_orange",
+    "name": "柳丁專家",
+    "group": "果樹",
+    "stat": "crop:orange",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成柳丁個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_peach",
+    "name": "桃子專家",
+    "group": "果樹",
+    "stat": "crop:peach",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成桃子個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_persimmon",
+    "name": "柿子專家",
+    "group": "果樹",
+    "stat": "crop:persimmon",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成柿子個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_lychee",
+    "name": "荔枝專家",
+    "group": "果樹",
+    "stat": "crop:lychee",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成荔枝個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_longan",
+    "name": "龍眼專家",
+    "group": "果樹",
+    "stat": "crop:longan",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成龍眼個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_pear",
+    "name": "梨子專家",
+    "group": "果樹",
+    "stat": "crop:pear",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成梨子個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_coconut",
+    "name": "椰子專家",
+    "group": "果樹",
+    "stat": "crop:coconut",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成椰子個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_cherry",
+    "name": "櫻桃專家",
+    "group": "果樹",
+    "stat": "crop:cherry",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成櫻桃個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_avocado",
+    "name": "酪梨專家",
+    "group": "果樹",
+    "stat": "crop:avocado",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成酪梨個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_grape",
+    "name": "葡萄專家",
+    "group": "果樹",
+    "stat": "crop:grape",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成葡萄個數",
+    "since": "2.72.24"
+   },
+   {
+    "id": "crop_pomelo",
+    "name": "柚子專家",
+    "group": "果樹",
+    "stat": "crop:pomelo",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成柚子個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_starfruit",
+    "name": "楊桃專家",
+    "group": "果樹",
+    "stat": "crop:starfruit",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成楊桃個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_wax_apple",
+    "name": "蓮霧專家",
+    "group": "果樹",
+    "stat": "crop:wax_apple",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成蓮霧個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_guava_white",
+    "name": "芭樂（白心）專家",
+    "group": "果樹",
+    "stat": "crop:guava_white",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成芭樂（白心）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_guava_pink",
+    "name": "芭樂（紅心）專家",
+    "group": "果樹",
+    "stat": "crop:guava_pink",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成芭樂（紅心）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_custard_apple",
+    "name": "釋迦專家",
+    "group": "果樹",
+    "stat": "crop:custard_apple",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成釋迦個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_fig",
+    "name": "無花果專家",
+    "group": "果樹",
+    "stat": "crop:fig",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成無花果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_olive",
+    "name": "橄欖專家",
+    "group": "果樹",
+    "stat": "crop:olive",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成橄欖個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_rambutan",
+    "name": "紅毛丹專家",
+    "group": "果樹",
+    "stat": "crop:rambutan",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成紅毛丹個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_jackfruit",
+    "name": "波羅蜜專家",
+    "group": "果樹",
+    "stat": "crop:jackfruit",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成波羅蜜個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_mangosteen",
+    "name": "山竹專家",
+    "group": "果樹",
+    "stat": "crop:mangosteen",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成山竹個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_cacao",
+    "name": "可可專家",
+    "group": "果樹",
+    "stat": "crop:cacao",
+    "tiers": [
+     10,
+     100,
+     500,
+     1000
+    ],
+    "desc": "累計收成可可個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_passion_fruit",
+    "name": "百香果專家",
+    "group": "爬藤",
+    "stat": "crop:passion_fruit",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成百香果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_kiwi",
+    "name": "奇異果專家",
+    "group": "爬藤",
+    "stat": "crop:kiwi",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成奇異果個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_dragonfruit_white",
+    "name": "火龍果（白肉）專家",
+    "group": "爬藤",
+    "stat": "crop:dragonfruit_white",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成火龍果（白肉）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_dragonfruit_red",
+    "name": "火龍果（紅肉）專家",
+    "group": "爬藤",
+    "stat": "crop:dragonfruit_red",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成火龍果（紅肉）個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_mint",
+    "name": "薄荷專家",
+    "group": "香草",
+    "stat": "crop:mint",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成薄荷個數"
+   },
+   {
+    "id": "crop_basil",
+    "name": "羅勒專家",
+    "group": "香草",
+    "stat": "crop:basil",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成羅勒個數"
+   },
+   {
+    "id": "crop_rosemary",
+    "name": "迷迭香專家",
+    "group": "香草",
+    "stat": "crop:rosemary",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成迷迭香個數"
+   },
+   {
+    "id": "crop_thyme",
+    "name": "百里香專家",
+    "group": "香草",
+    "stat": "crop:thyme",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成百里香個數"
+   },
+   {
+    "id": "crop_sage",
+    "name": "鼠尾草專家",
+    "group": "香草",
+    "stat": "crop:sage",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成鼠尾草個數"
+   },
+   {
+    "id": "crop_shiitake",
+    "name": "香菇專家",
+    "group": "菇類",
+    "stat": "crop:shiitake",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成香菇個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_button_mushroom",
+    "name": "洋菇專家",
+    "group": "菇類",
+    "stat": "crop:button_mushroom",
+    "tiers": [
+     100,
+     1000,
+     5000,
+     10000
+    ],
+    "desc": "累計收成洋菇個數",
+    "since": "2.71"
+   },
+   {
+    "id": "crop_truffle",
+    "name": "松露專家",
+    "group": "菇類",
+    "stat": "crop:truffle",
+    "tiers": [
+     5,
+     25,
+     100,
+     250
+    ],
+    "desc": "累計收成松露個數",
+    "since": "2.71"
+   },
+   {
+    "id": "truffle_hunter",
+    "name": "松露獵人",
+    "group": "菇類",
+    "stat": "truffleFirst",
+    "tiers": null,
+    "desc": "第一次在橡樹下撿到松露",
+    "since": "2.71"
    },
    {
     "id": "ranch",
@@ -13139,487 +14272,6 @@
     "stat": "fullFleet",
     "tiers": null,
     "desc": "同一種機器人買滿 5 台"
-   },
-   {
-    "id": "crop_alfalfa",
-    "name": "苜蓿草專家",
-    "group": "作物專家",
-    "stat": "crop:alfalfa",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成苜蓿草個數"
-   },
-   {
-    "id": "crop_timothy",
-    "name": "提摩西草專家",
-    "group": "作物專家",
-    "stat": "crop:timothy",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成提摩西草個數"
-   },
-   {
-    "id": "crop_oats",
-    "name": "燕麥專家",
-    "group": "作物專家",
-    "stat": "crop:oats",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成燕麥個數"
-   },
-   {
-    "id": "crop_barley",
-    "name": "大麥專家",
-    "group": "作物專家",
-    "stat": "crop:barley",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成大麥個數"
-   },
-   {
-    "id": "crop_rye",
-    "name": "黑麥專家",
-    "group": "作物專家",
-    "stat": "crop:rye",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成黑麥個數"
-   },
-   {
-    "id": "crop_millet",
-    "name": "小米專家",
-    "group": "作物專家",
-    "stat": "crop:millet",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成小米個數"
-   },
-   {
-    "id": "crop_sorghum",
-    "name": "高粱專家",
-    "group": "作物專家",
-    "stat": "crop:sorghum",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成高粱個數"
-   },
-   {
-    "id": "crop_soybean",
-    "name": "黃豆專家",
-    "group": "作物專家",
-    "stat": "crop:soybean",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成黃豆個數"
-   },
-   {
-    "id": "crop_pea",
-    "name": "豌豆專家",
-    "group": "作物專家",
-    "stat": "crop:pea",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成豌豆個數"
-   },
-   {
-    "id": "crop_mung_bean",
-    "name": "綠豆專家",
-    "group": "作物專家",
-    "stat": "crop:mung_bean",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成綠豆個數"
-   },
-   {
-    "id": "crop_green_bean",
-    "name": "四季豆專家",
-    "group": "作物專家",
-    "stat": "crop:green_bean",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成四季豆個數"
-   },
-   {
-    "id": "crop_red_bean",
-    "name": "紅豆專家",
-    "group": "作物專家",
-    "stat": "crop:red_bean",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成紅豆個數"
-   },
-   {
-    "id": "crop_carrot",
-    "name": "胡蘿蔔專家",
-    "group": "作物專家",
-    "stat": "crop:carrot",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成胡蘿蔔個數"
-   },
-   {
-    "id": "crop_sweet_potato",
-    "name": "地瓜專家",
-    "group": "作物專家",
-    "stat": "crop:sweet_potato",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成地瓜個數"
-   },
-   {
-    "id": "crop_daikon",
-    "name": "白蘿蔔專家",
-    "group": "作物專家",
-    "stat": "crop:daikon",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成白蘿蔔個數"
-   },
-   {
-    "id": "crop_beet",
-    "name": "甜菜根專家",
-    "group": "作物專家",
-    "stat": "crop:beet",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成甜菜根個數"
-   },
-   {
-    "id": "crop_taro",
-    "name": "芋頭專家",
-    "group": "作物專家",
-    "stat": "crop:taro",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成芋頭個數"
-   },
-   {
-    "id": "crop_lettuce",
-    "name": "生菜專家",
-    "group": "作物專家",
-    "stat": "crop:lettuce",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成生菜個數"
-   },
-   {
-    "id": "crop_spinach",
-    "name": "菠菜專家",
-    "group": "作物專家",
-    "stat": "crop:spinach",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成菠菜個數"
-   },
-   {
-    "id": "crop_bok_choy",
-    "name": "青江菜專家",
-    "group": "作物專家",
-    "stat": "crop:bok_choy",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成青江菜個數"
-   },
-   {
-    "id": "crop_napa_cabbage",
-    "name": "大白菜專家",
-    "group": "作物專家",
-    "stat": "crop:napa_cabbage",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成大白菜個數"
-   },
-   {
-    "id": "crop_cucumber",
-    "name": "小黃瓜專家",
-    "group": "作物專家",
-    "stat": "crop:cucumber",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成小黃瓜個數"
-   },
-   {
-    "id": "crop_eggplant",
-    "name": "茄子專家",
-    "group": "作物專家",
-    "stat": "crop:eggplant",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成茄子個數"
-   },
-   {
-    "id": "crop_okra",
-    "name": "秋葵專家",
-    "group": "作物專家",
-    "stat": "crop:okra",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成秋葵個數"
-   },
-   {
-    "id": "crop_bell_pepper",
-    "name": "甜椒專家",
-    "group": "作物專家",
-    "stat": "crop:bell_pepper",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成甜椒個數"
-   },
-   {
-    "id": "crop_chili",
-    "name": "辣椒專家",
-    "group": "作物專家",
-    "stat": "crop:chili",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成辣椒個數"
-   },
-   {
-    "id": "crop_muskmelon",
-    "name": "香瓜專家",
-    "group": "作物專家",
-    "stat": "crop:muskmelon",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成香瓜個數"
-   },
-   {
-    "id": "crop_honeydew",
-    "name": "哈密瓜專家",
-    "group": "作物專家",
-    "stat": "crop:honeydew",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成哈密瓜個數"
-   },
-   {
-    "id": "crop_sugarcane",
-    "name": "甘蔗專家",
-    "group": "作物專家",
-    "stat": "crop:sugarcane",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成甘蔗個數"
-   },
-   {
-    "id": "crop_cotton",
-    "name": "棉花專家",
-    "group": "作物專家",
-    "stat": "crop:cotton",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成棉花個數"
-   },
-   {
-    "id": "crop_tea",
-    "name": "茶樹專家",
-    "group": "作物專家",
-    "stat": "crop:tea",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成茶樹個數"
-   },
-   {
-    "id": "crop_coffee",
-    "name": "咖啡專家",
-    "group": "作物專家",
-    "stat": "crop:coffee",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成咖啡個數"
-   },
-   {
-    "id": "crop_mint",
-    "name": "薄荷專家",
-    "group": "作物專家",
-    "stat": "crop:mint",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成薄荷個數"
-   },
-   {
-    "id": "crop_basil",
-    "name": "羅勒專家",
-    "group": "作物專家",
-    "stat": "crop:basil",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成羅勒個數"
-   },
-   {
-    "id": "crop_thyme",
-    "name": "百里香專家",
-    "group": "作物專家",
-    "stat": "crop:thyme",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成百里香個數"
-   },
-   {
-    "id": "crop_rosemary",
-    "name": "迷迭香專家",
-    "group": "作物專家",
-    "stat": "crop:rosemary",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成迷迭香個數"
-   },
-   {
-    "id": "crop_sage",
-    "name": "鼠尾草專家",
-    "group": "作物專家",
-    "stat": "crop:sage",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成鼠尾草個數"
    },
    {
     "id": "fish_tilapia",
@@ -14501,407 +15153,6 @@
     "noCoins": true,
     "desc": "完成鐵道練習場",
     "since": "2.70"
-   },
-   {
-    "id": "crop_pomelo",
-    "name": "柚子專家",
-    "group": "作物專家",
-    "stat": "crop:pomelo",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成柚子個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_starfruit",
-    "name": "楊桃專家",
-    "group": "作物專家",
-    "stat": "crop:starfruit",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成楊桃個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_wax_apple",
-    "name": "蓮霧專家",
-    "group": "作物專家",
-    "stat": "crop:wax_apple",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成蓮霧個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_guava_white",
-    "name": "芭樂（白心）專家",
-    "group": "作物專家",
-    "stat": "crop:guava_white",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成芭樂（白心）個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_guava_pink",
-    "name": "芭樂（紅心）專家",
-    "group": "作物專家",
-    "stat": "crop:guava_pink",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成芭樂（紅心）個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_custard_apple",
-    "name": "釋迦專家",
-    "group": "作物專家",
-    "stat": "crop:custard_apple",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成釋迦個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_fig",
-    "name": "無花果專家",
-    "group": "作物專家",
-    "stat": "crop:fig",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成無花果個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_olive",
-    "name": "橄欖專家",
-    "group": "作物專家",
-    "stat": "crop:olive",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成橄欖個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_rambutan",
-    "name": "紅毛丹專家",
-    "group": "作物專家",
-    "stat": "crop:rambutan",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成紅毛丹個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_jackfruit",
-    "name": "波羅蜜專家",
-    "group": "作物專家",
-    "stat": "crop:jackfruit",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成波羅蜜個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_mangosteen",
-    "name": "山竹專家",
-    "group": "作物專家",
-    "stat": "crop:mangosteen",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成山竹個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_cacao",
-    "name": "可可專家",
-    "group": "作物專家",
-    "stat": "crop:cacao",
-    "tiers": [
-     10,
-     100,
-     500,
-     1000
-    ],
-    "desc": "累計收成可可個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_scallion",
-    "name": "青蔥專家",
-    "group": "作物專家",
-    "stat": "crop:scallion",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成青蔥個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_garlic",
-    "name": "大蒜專家",
-    "group": "作物專家",
-    "stat": "crop:garlic",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成大蒜個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_onion",
-    "name": "洋蔥專家",
-    "group": "作物專家",
-    "stat": "crop:onion",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成洋蔥個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_sesame",
-    "name": "芝麻專家",
-    "group": "作物專家",
-    "stat": "crop:sesame",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成芝麻個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_ginger",
-    "name": "薑專家",
-    "group": "作物專家",
-    "stat": "crop:ginger",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成薑個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_blueberry",
-    "name": "藍莓專家",
-    "group": "作物專家",
-    "stat": "crop:blueberry",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成藍莓個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_raspberry",
-    "name": "覆盆子專家",
-    "group": "作物專家",
-    "stat": "crop:raspberry",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成覆盆子個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_blackberry",
-    "name": "黑莓專家",
-    "group": "作物專家",
-    "stat": "crop:blackberry",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成黑莓個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_pineapple",
-    "name": "鳳梨專家",
-    "group": "作物專家",
-    "stat": "crop:pineapple",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成鳳梨個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_passion_fruit",
-    "name": "百香果專家",
-    "group": "作物專家",
-    "stat": "crop:passion_fruit",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成百香果個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_kiwi",
-    "name": "奇異果專家",
-    "group": "作物專家",
-    "stat": "crop:kiwi",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成奇異果個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_dragonfruit_white",
-    "name": "火龍果（白肉）專家",
-    "group": "作物專家",
-    "stat": "crop:dragonfruit_white",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成火龍果（白肉）個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_dragonfruit_red",
-    "name": "火龍果（紅肉）專家",
-    "group": "作物專家",
-    "stat": "crop:dragonfruit_red",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成火龍果（紅肉）個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_shiitake",
-    "name": "香菇專家",
-    "group": "作物專家",
-    "stat": "crop:shiitake",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成香菇個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_button_mushroom",
-    "name": "洋菇專家",
-    "group": "作物專家",
-    "stat": "crop:button_mushroom",
-    "tiers": [
-     100,
-     1000,
-     5000,
-     10000
-    ],
-    "desc": "累計收成洋菇個數",
-    "since": "2.71"
-   },
-   {
-    "id": "crop_truffle",
-    "name": "松露專家",
-    "group": "作物專家",
-    "stat": "crop:truffle",
-    "tiers": [
-     5,
-     25,
-     100,
-     250
-    ],
-    "desc": "累計收成松露個數",
-    "since": "2.71"
-   },
-   {
-    "id": "truffle_hunter",
-    "name": "松露獵人",
-    "group": "作物專家",
-    "stat": "truffleFirst",
-    "tiers": null,
-    "desc": "第一次在橡樹下撿到松露",
-    "since": "2.71"
    }
   ],
   "badgeSources227": {
