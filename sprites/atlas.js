@@ -99914,6 +99914,474 @@ window.GAME_ATLAS = {
         0,
         0
       ]
+    },
+    "ui_product_egg_xl": {
+      "file": "ui_product_egg_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_wool_xl": {
+      "file": "ui_product_wool_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_goat_milk_xl": {
+      "file": "ui_product_goat_milk_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_cow_milk_xl": {
+      "file": "ui_product_cow_milk_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_chicken_xl": {
+      "file": "ui_product_chicken_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_mutton_xl": {
+      "file": "ui_product_mutton_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_pork_xl": {
+      "file": "ui_product_pork_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_beef_xl": {
+      "file": "ui_product_beef_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_wild_xl": {
+      "file": "ui_honey_wild_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_rapeseed_xl": {
+      "file": "ui_honey_rapeseed_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_vetch_xl": {
+      "file": "ui_honey_vetch_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_hundred_xl": {
+      "file": "ui_honey_hundred_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_buckwheat_xl": {
+      "file": "ui_honey_buckwheat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_lavender_xl": {
+      "file": "ui_honey_lavender_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_rose_xl": {
+      "file": "ui_honey_rose_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_spring_xl": {
+      "file": "ui_honey_spring_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_summer_xl": {
+      "file": "ui_honey_summer_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_autumn_xl": {
+      "file": "ui_honey_autumn_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_honey_winter_xl": {
+      "file": "ui_honey_winter_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_feather_xl": {
+      "file": "ui_product_feather_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_duck_meat_xl": {
+      "file": "ui_product_duck_meat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_goose_meat_xl": {
+      "file": "ui_product_goose_meat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_duck_egg_xl": {
+      "file": "ui_product_duck_egg_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_angora_wool_xl": {
+      "file": "ui_product_angora_wool_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_alpaca_fiber_xl": {
+      "file": "ui_product_alpaca_fiber_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_rabbit_meat_xl": {
+      "file": "ui_product_rabbit_meat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_product_ostrich_meat_xl": {
+      "file": "ui_product_ostrich_meat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_plank_xl": {
+      "file": "ui_prod_plank_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_stick_xl": {
+      "file": "ui_prod_stick_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_charcoal_xl": {
+      "file": "ui_prod_charcoal_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_brick_xl": {
+      "file": "ui_prod_brick_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_glass_xl": {
+      "file": "ui_prod_glass_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_iron_ingot_xl": {
+      "file": "ui_prod_iron_ingot_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_copper_ingot_xl": {
+      "file": "ui_prod_copper_ingot_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_steel_xl": {
+      "file": "ui_prod_steel_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_amethyst_xl": {
+      "file": "ui_prod_amethyst_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_rosequartz_xl": {
+      "file": "ui_prod_rosequartz_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_citrine_xl": {
+      "file": "ui_prod_citrine_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_smoky_xl": {
+      "file": "ui_prod_smoky_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
     }
   }
 };

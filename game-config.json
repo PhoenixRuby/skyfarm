@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.74",
+  "configVersion": "2.74.1",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
