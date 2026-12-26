@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.74.2",
+  "configVersion": "2.76",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -9531,6 +9531,7 @@
   "ach": {
    "note": "成就面板（v2.19）：徽章圖 ui_badge_<id>（彩色）與 ui_badge_<id>_off（灰色），分組圖示用該組第一個徽章，groupIcon 可以另外指定",
    "groupIcon": {
+    "加工廠": "ui_fac_tote",
     "牧草": "ui_cg_forage",
     "穀物": "ui_cg_grain",
     "豆類": "ui_cg_bean",
@@ -10229,7 +10230,7 @@
    "zap": {
     "color": "#ffd400",
     "edge": "#7a4a00",
-    "lift": 30
+    "lift": 46
    },
    "texts": {
     "stuck": "沒路可走，幫幫我",
@@ -15155,6 +15156,19 @@
     "noCoins": true,
     "desc": "完成鐵道練習場",
     "since": "2.70"
+   },
+   {
+    "id": "tipster",
+    "name": "包打聽",
+    "group": "加工廠",
+    "stat": "tipster",
+    "tiers": [
+     1,
+     3,
+     6,
+     10
+    ],
+    "desc": "從介紹信打聽到的店家數"
    }
   ],
   "badgeSources227": {
@@ -19015,6 +19029,42 @@
    "boardMax": 3,
    "boardPerPlot": 1,
    "declineRefillSeconds": 600,
+   "auto": {
+    "perDay": 3,
+    "shipSeconds": 600
+   },
+   "letters": {
+    "chance": 0.25,
+    "pity": 3,
+    "perDay": 1,
+    "declineDays": 3,
+    "sampleQty": 8,
+    "sampleMax": 3,
+    "keepDone": 20,
+    "grip": {
+     "pygmy": {"x": 127, "y": [192, 184, 177, 175, 175, 175, 177, 184], "z": 28},
+     "burrowing": {"x": 124, "y": [193, 181, 175, 175, 172, 175, 175, 181], "z": 32},
+     "boreal": {"x": 122, "y": [194, 182, 171, 168, 168, 168, 171, 182], "z": 32},
+     "barn": {"x": 134, "y": [188, 179, 165, 165, 153, 165, 165, 179], "z": 40},
+     "tawny": {"x": 128, "y": [192, 176, 164, 164, 163, 164, 164, 176], "z": 42},
+     "tawny_fish": {"x": 138, "y": [192, 179, 166, 166, 161, 166, 166, 179], "z": 44},
+     "blakiston": {"x": 137, "y": [192, 174, 159, 159, 150, 159, 159, 174], "z": 46},
+     "snowy": {"x": 122, "y": [193, 172, 154, 144, 142, 144, 154, 172], "z": 46},
+     "great_gray": {"x": 118, "y": [188, 169, 153, 149, 147, 149, 153, 169], "z": 46},
+     "great_horned": {"x": 129, "y": [193, 178, 165, 165, 154, 165, 165, 178], "z": 44}
+    },
+    "open": [
+     "你的{n}每次都很準時，客人都說好。",
+     "這次的{n}收到了，品質很好，謝謝你。",
+     "{n}一到就賣完了，大家都在問是哪裡來的。",
+     "跟你買{n}這麼久，從來沒讓我失望過。"
+    ]
+   },
+   "wait": {
+    "max": 4,
+    "batch": 2,
+    "soloUntil": 5
+   },
    "maxCoins": 20000,
    "ads": {
      "freePerDay": 5,
@@ -19177,6 +19227,61 @@
        }
      },
      "copy": {
+       "preserves": [
+         "酸酸甜甜，一顆接一顆",
+         "太陽曬的，時間醃的",
+         "嘴巴無聊的時候最需要"
+       ],
+       "chocolate": [
+         "心情不好？先吃一塊",
+         "入口就化，煩惱也化",
+         "苦一點點，甜很多"
+       ],
+       "friedchicken": [
+         "咬下去，隔壁都聽得到",
+         "剛起鍋，小心燙嘴",
+         "今天不想煮，就吃這個"
+       ],
+       "burger": [
+         "一手拿不住才夠大",
+         "層層疊好，一口咬下",
+         "肉要厚，菜要脆"
+       ],
+       "milkshake": [
+         "濃到吸管站得直",
+         "上面那顆櫻桃是你的",
+         "喝完會有白鬍子"
+       ],
+       "shavedice": [
+         "夏天的救命恩人",
+         "堆得比山高，融得比夢快",
+         "料多到看不到冰"
+       ],
+       "rice": [
+         "新米飄香，三碗起跳",
+         "一粒一粒，都站得直",
+         "配菜可以省，飯不能省"
+       ],
+       "clothes": [
+         "冬天的毛衣，從這團毛線開始",
+         "軟綿綿的，摸了就不想放手",
+         "自己織的，尺寸剛剛好"
+       ],
+       "drinks": [
+         "大杯、少冰、果汁滿滿",
+         "現榨的，吸管都站得直",
+         "走過路過，先喝一杯"
+       ],
+       "cafe": [
+         "第一口醒來，第二口微笑",
+         "豆子剛到，整條街都香",
+         "今天的拉花是一隻羊"
+       ],
+       "bakery": [
+         "剛出爐，小心燙手",
+         "香味先到，麵包後到",
+         "外面脆，裡面軟，跟老闆一樣"
+       ],
        "meatshop": [
          "今天現切，晚來就沒了",
          "老闆刀工好，肉也挑得好",
@@ -19374,7 +19479,201 @@
      "fresh": [
       "fish"
      ]
+    },
+    {
+     "id": "clothes",
+     "name": "服裝店",
+     "items": [
+      "wool",
+      "feather",
+      "cotton",
+      "angora_wool",
+      "alpaca_fiber"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "有人在找好毛線",
+      "s": "我這件毛衣就是在服裝店買的，老闆什麼都自己織。他最近找不到好的羊毛和棉花，我跟他提到你了，要不要送點樣品過去？"
+     }
+    },
+    {
+     "id": "drinks",
+     "name": "飲料店",
+     "items": [
+      "tea",
+      "sugarcane",
+      "mint",
+      "lemon",
+      "orange",
+      "passion_fruit",
+      "kiwi",
+      "pineapple",
+      "mango"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "巷口那家飲料店",
+      "s": "我每天下午都去飲料店買一杯，老闆堅持現榨現泡。他想找新鮮的水果和茶，我說我認識你，要不要送點樣品給他試試？"
+     }
+    },
+    {
+     "id": "cafe",
+     "name": "咖啡店",
+     "items": [
+      "coffee",
+      "cacao",
+      "cow_milk",
+      "goat_milk"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "咖啡香的那家店",
+      "s": "有一家咖啡店，坐一下午老闆也不會趕人。他說豆子和牛奶要夠好，拉花才漂亮，要不要送點樣品過去？"
+     }
+    },
+    {
+     "id": "bakery",
+     "name": "麵包店",
+     "items": [
+      "wheat",
+      "barley",
+      "oats",
+      "rye",
+      "sesame",
+      "egg",
+      "cow_milk",
+      "strawberry",
+      "blueberry"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "麵包店缺好麵粉",
+      "s": "我認識一家麵包店，老闆天還沒亮就在揉麵。他最近缺好的麥子和雞蛋，我跟他提到你了，要不要送點樣品過去？"
+     }
+    },
+    {
+     "id": "preserves",
+     "name": "蜜餞店",
+     "items": [
+      "mango",
+      "guava_white",
+      "guava_pink",
+      "starfruit",
+      "olive",
+      "passion_fruit",
+      "lemon"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "有一家蜜餞老店",
+      "s": "街尾有一家蜜餞店，罐子從地上排到天花板。老闆挑水果很嚴格，但一吃就知道好不好，要不要送點樣品給他？"
+     }
+    },
+    {
+     "id": "chocolate",
+     "name": "巧克力店",
+     "items": [
+      "cacao",
+      "cow_milk",
+      "strawberry",
+      "peanut"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "巧克力店的祕密",
+      "s": "偷偷跟你說，巧克力店的老闆在找新的可可和牛奶，好像要做新口味。要不要送點樣品，搶先一步？"
+     }
+    },
+    {
+     "id": "friedchicken",
+     "name": "炸雞店",
+     "items": [
+      "chicken_meat",
+      "potato",
+      "sweet_potato"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "半夜還在排隊的店",
+      "s": "有一家炸雞店，半夜還有人排隊。老闆說油炸只是手藝，雞肉和馬鈴薯才是本錢，要不要送點樣品過去？"
+     }
+    },
+    {
+     "id": "burger",
+     "name": "漢堡店",
+     "items": [
+      "beef",
+      "chicken_meat",
+      "lettuce",
+      "tomato",
+      "onion",
+      "cucumber",
+      "sesame"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "漢堡店要換菜單",
+      "s": "漢堡店的老闆說要做一個疊到倒的漢堡，正在找肉和蔬菜。我第一個就想到你，要不要送點樣品給他？"
+     }
+    },
+    {
+     "id": "milkshake",
+     "name": "奶昔店",
+     "items": [
+      "cow_milk",
+      "banana",
+      "strawberry",
+      "blueberry",
+      "raspberry",
+      "avocado"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "喝了會想跳舞的奶昔",
+      "s": "有一家奶昔店，牆上都是老唱片。老闆說牛奶要濃、水果要甜，不然吸管站不住，要不要送點樣品過去？"
+     }
+    },
+    {
+     "id": "shavedice",
+     "name": "挫冰店",
+     "items": [
+      "mango",
+      "pineapple",
+      "red_bean",
+      "mung_bean",
+      "taro",
+      "strawberry",
+      "peanut"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "你喜歡吃冰嗎？",
+      "s": "挫冰店的老闆連冬天都在開店，他說冰誰都會刨，料才是重點。他在找水果和豆子，要不要送點樣品給他？"
+     }
+    },
+    {
+     "id": "rice",
+     "name": "米店",
+     "items": [
+      "rice",
+      "millet",
+      "barley",
+      "oats",
+      "sorghum"
+     ],
+     "discover": true,
+     "intro": {
+      "t": "米店老闆很會挑米",
+      "s": "我家吃的米都是跟米店買的，老闆抓一把聞一聞，就知道哪裡種的。要不要送點樣品，考考他？"
+     }
     }
+   ],
+   "onlyItems": [
+    "wool",
+    "feather",
+    "cotton",
+    "angora_wool",
+    "alpaca_fiber"
    ],
    "neverFresh": [
     "goldfish"
@@ -20019,5 +20318,15 @@
    "bare": "deco_wisteria_bare"
   },
   "note": "3～4 月開花（花串會晃，算蜜源）、5～10 月綠葉、11～2 月只剩藤；積雪照樹的做法即時加"
+ },
+ "v277": {
+  "wetSeconds": 6,
+  "face": {
+   "petSeconds": 2,
+   "dizzySeconds": 3,
+   "happySeconds": 3,
+   "sleepySeconds": 60,
+   "lowBattery": 0.15
+  }
  }
 }
