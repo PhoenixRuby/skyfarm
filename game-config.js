@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.74.1",
+  "configVersion": "2.74.2",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -6520,6 +6520,7 @@ window.GAME_CONFIG = {
   "showerWindowDays": 1,
   "showerPerMinute": 6,
   "sporadicPerHour": 20,
+  "needShardPerHour": 60,
   "needsDarkness": 0.6,
   "hiddenWhenRaining": true,
   "wish": {
@@ -19607,6 +19608,8 @@ window.GAME_CONFIG = {
   "shards": {
    "perFall": 12,
    "wishChance": 0.25,
+   "wishFirst": true,
+   "wishPity": 3,
    "mineChance": 0.02,
    "pickSeconds": 0,
    "lifeHours": 0,
