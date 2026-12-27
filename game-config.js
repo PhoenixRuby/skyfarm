@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.76",
+  "configVersion": "2.77",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2148,6 +2148,38 @@ window.GAME_CONFIG = {
    "cost": 120,
    "sellable": true,
    "since": "2.71"
+  },
+  "onsen_vent": {
+   "name": "噴氣孔",
+   "source": "build",
+   "tray": "build",
+   "cost": 0,
+   "sellable": false,
+   "since": "2.77"
+  },
+  "onsen": {
+   "name": "溫泉池",
+   "source": "build",
+   "tray": "build",
+   "cost": 500,
+   "merge": true,
+   "autotile": true,
+   "sellable": true,
+   "since": "2.77"
+  },
+  "stone_lantern": {
+   "name": "石燈籠",
+   "source": "shop",
+   "cost": 300,
+   "sellable": true,
+   "since": "2.77"
+  },
+  "onsen_bucket": {
+   "name": "木桶",
+   "source": "shop",
+   "cost": 120,
+   "sellable": true,
+   "since": "2.77"
   }
  },
  "expansion": {
@@ -2594,7 +2626,11 @@ window.GAME_CONFIG = {
     "cinnamomum",
     "bf:zizeeria_maha",
     "block:5",
-    "scallion"
+    "scallion",
+    "onsen_vent",
+    "onsen",
+    "stone_lantern",
+    "onsen_bucket"
    ],
    "animalCap": 12,
    "fishPoolTileCap": 12,
@@ -4888,6 +4924,12 @@ window.GAME_CONFIG = {
    "name": "松露",
    "category": "crop",
    "sellPrice": 400
+  },
+  "sulfur": {
+   "name": "硫磺",
+   "category": "buildMat",
+   "sellPrice": 6,
+   "store": "material_shed"
   }
  },
  "feedShop": {
@@ -8884,7 +8926,9 @@ window.GAME_CONFIG = {
       "weather_rooster",
       "hot_air_balloon",
       "lighthouse",
-      "observatory"
+      "observatory",
+      "stone_lantern",
+      "onsen_bucket"
      ],
      "icon2725b_old": "ui_tab_scenery"
     },
@@ -9384,6 +9428,17 @@ window.GAME_CONFIG = {
       "dynamite"
      ],
      "icon2725b_old": "ui_river_dig"
+    },
+    {
+     "id": "onsen",
+     "label": "溫泉",
+     "icon": "ui_it_onsen",
+     "ids": [
+      "onsen_vent",
+      "onsen",
+      "stone_lantern",
+      "onsen_bucket"
+     ]
     }
    ],
    "seedDefault": "crops",
@@ -9532,6 +9587,7 @@ window.GAME_CONFIG = {
   "ach": {
    "note": "成就面板（v2.19）：徽章圖 ui_badge_<id>（彩色）與 ui_badge_<id>_off（灰色），分組圖示用該組第一個徽章，groupIcon 可以另外指定",
    "groupIcon": {
+    "溫泉": "ui_hd_onsen",
     "加工廠": "ui_fac_tote",
     "牧草": "ui_cg_forage",
     "穀物": "ui_cg_grain",
@@ -15170,6 +15226,29 @@ window.GAME_CONFIG = {
      10
     ],
     "desc": "從介紹信打聽到的店家數"
+   },
+   {
+    "id": "capyfriend",
+    "name": "大家的好朋友",
+    "group": "溫泉",
+    "stat": "onsenPals",
+    "tiers": [
+     2,
+     5,
+     10,
+     20
+    ],
+    "desc": "跟卡皮巴拉一起泡過湯的動物種類數",
+    "since": "2.77"
+   },
+   {
+    "id": "onsen",
+    "name": "溫泉鄉",
+    "group": "溫泉",
+    "stat": "onsenTown",
+    "tiers": null,
+    "desc": "溫泉池拼到 16 格",
+    "since": "2.77"
    }
   ],
   "badgeSources227": {
@@ -16056,7 +16135,8 @@ window.GAME_CONFIG = {
     "amethyst",
     "rose_quartz",
     "citrine",
-    "smoky_quartz"
+    "smoky_quartz",
+    "sulfur"
    ],
    "groupName": "建材",
    "storeName": "建材小屋",
@@ -20328,6 +20408,272 @@ window.GAME_CONFIG = {
    "happySeconds": 3,
    "sleepySeconds": 60,
    "lowBattery": 0.15
+  }
+ },
+ "onsen277": {
+  "unlockLevel": 8,
+  "cap": {
+   "base": 8,
+   "perLevel": 1,
+   "max": 20
+  },
+  "stages": [
+   [
+    1,
+    "足湯"
+   ],
+   [
+    4,
+    "小溫泉"
+   ],
+   [
+    9,
+    "大溫泉"
+   ],
+   [
+    16,
+    "溫泉鄉"
+   ]
+  ],
+  "sulfur": {
+   "item": "sulfur",
+   "seconds": 28800,
+   "perTile": 1,
+   "fullTiles": 9,
+   "extraRate": 0.5,
+   "keepRounds": 3
+  },
+  "capybara": {
+   "count": [
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "bigFirst": 2,
+   "smallScale": 0.62,
+   "walk": 0.4,
+   "swim": 0.22
+  },
+  "bath": {
+   "everySeconds": 9,
+   "winterSeconds": 5,
+   "staySeconds": [
+    35,
+    80
+   ],
+   "againSeconds": [
+    150,
+    330
+   ],
+   "maxPath": 40,
+   "pairSeconds": 3,
+   "animals": {
+    "wool_sheep": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      7.5,
+      -22.5,
+      0.95
+     ],
+     "card": 1.9
+    },
+    "meat_sheep": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      8,
+      -23,
+      0.95
+     ],
+     "card": 1.9
+    },
+    "dairy_goat": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      9.5,
+      -22,
+      0.85
+     ],
+     "card": 1.9
+    },
+    "dairy_cow": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      13,
+      -24.3,
+      0.72
+     ],
+     "card": 1.9
+    },
+    "beef_cattle": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      12.3,
+      -26.5,
+      0.7
+     ],
+     "card": 1.9
+    },
+    "pig": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      12,
+      -22.8,
+      0.78
+     ],
+     "card": 1.9
+    },
+    "alpaca": {
+     "mode": "soak",
+     "dip": 9.5,
+     "ring": "l",
+     "towel": [
+      6,
+      -28.6,
+      0.78
+     ],
+     "card": 1.9
+    },
+    "egg_hen": {
+     "mode": "foot",
+     "dip": 2.5,
+     "ring": "s",
+     "card": 1.4
+    },
+    "broiler": {
+     "mode": "foot",
+     "dip": 2.5,
+     "ring": "s",
+     "card": 1.4
+    },
+    "meat_rabbit": {
+     "mode": "foot",
+     "dip": 2.5,
+     "ring": "s",
+     "card": 1.4
+    },
+    "angora_rabbit": {
+     "mode": "foot",
+     "dip": 2.5,
+     "ring": "s",
+     "card": 1.4
+    },
+    "ostrich": {
+     "mode": "foot",
+     "dip": 3,
+     "ring": "m",
+     "card": 1.9
+    },
+    "meat_duck": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    },
+    "down_duck": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    },
+    "egg_duck": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    },
+    "mallard": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    },
+    "meat_goose": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    },
+    "down_goose": {
+     "mode": "float",
+     "dip": 4,
+     "ring": "m",
+     "card": 1.4
+    }
+   },
+   "dog": {
+    "mode": "swim",
+    "dip": 8,
+    "ring": "m",
+    "card": 1.5
+   },
+   "cat": {
+    "mode": "warm",
+    "dip": 0,
+    "ring": "s",
+    "card": 1.5
+   }
+  },
+  "ride": {
+   "adult": [
+    "egg_hen",
+    "broiler",
+    "meat_duck",
+    "down_duck",
+    "egg_duck",
+    "mallard",
+    "meat_rabbit",
+    "angora_rabbit"
+   ],
+   "young": [
+    "egg_hen",
+    "broiler",
+    "meat_duck",
+    "down_duck",
+    "egg_duck",
+    "mallard",
+    "meat_goose",
+    "down_goose",
+    "meat_rabbit",
+    "angora_rabbit"
+   ],
+   "head": [
+    "egg_hen",
+    "broiler",
+    "meat_duck",
+    "down_duck",
+    "egg_duck",
+    "mallard"
+   ],
+   "dogSize": "S",
+   "notCats": [
+    "mainecoon"
+   ],
+   "chance": 0.5
+  },
+  "announce": {
+   "title": "溫泉開張了",
+   "body": "你可以蓋溫泉了！到「建設 → 溫泉」，先放免費的噴氣孔，再從它旁邊一格一格拼溫泉池。每 8 小時會結一次硫磺；拼到 4 格，說不定有客人自己找上門。"
   }
  }
 };
