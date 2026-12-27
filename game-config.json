@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.77",
+  "configVersion": "2.77.1",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -18444,7 +18444,7 @@
    "noTrain": "運輸列車不在轉運貨架旁邊",
    "noPower": "沒電：運輸列車停在原地等",
    "noFuel": "沒有煤或水，也沒有電：運輸列車停著等",
-   "noStop": "轉運貨架／建材小屋旁沒有接到傳送門的軌道",
+   "noStop": "轉運貨架／礦產貨架旁沒有接到傳送門的軌道",
    "noUnload": "主島的農產倉庫／建材小屋旁沒有接到傳送門的軌道：列車在門裡等",
    "shelfMax": "這座島已經有 {n} 座轉運貨架（最多 {n} 座）",
    "shelfBuy": "再放一座轉運貨架（第 {i} 座）"
@@ -20674,5 +20674,15 @@
    "title": "溫泉開張了",
    "body": "你可以蓋溫泉了！到「建設 → 溫泉」，先放免費的噴氣孔，再從它旁邊一格一格拼溫泉池。每 8 小時會結一次硫磺；拼到 4 格，說不定有客人自己找上門。"
   }
+ },
+ "recall2771": {
+  "slideSeconds": 2.8,
+  "firstSeconds": 1.8,
+  "moveSeconds": 0.6,
+  "holdSeconds": 2.5,
+  "quickSeconds": 1.7,
+  "minFacts": 3,
+  "sayAfterSeconds": 1.1,
+  "sayFirstSeconds": 0.7
  }
 }
