@@ -118121,6 +118121,596 @@ window.GAME_ATLAS = {
         0,
         0
       ]
+    },
+    "grove_ground": {
+      "file": "sheet_grove_ground.png",
+      "frames": 4,
+      "frameWidth": 134,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        67,
+        36
+      ],
+      "sx": 144,
+      "sy": 104
+    },
+    "grove_sapling_birch_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 0,
+      "sy": 208
+    },
+    "grove_half_birch_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 72,
+      "sy": 0
+    },
+    "grove_sapling_birch_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 48,
+      "sy": 208
+    },
+    "grove_half_birch_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 144,
+      "sy": 0
+    },
+    "grove_sapling_birch_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 680,
+      "sy": 104
+    },
+    "grove_half_birch_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "grove_sapling_birch_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 96,
+      "sy": 208
+    },
+    "snow_grove_sapling_birch_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 216,
+      "sy": 0
+    },
+    "grove_half_birch_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 216,
+      "sy": 0
+    },
+    "snow_grove_half_birch_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "grove_stump_birch": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 528,
+      "sy": 208
+    },
+    "snow_grove_stump_birch": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 96,
+      "sy": 104
+    },
+    "grove_sapling_pine_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 384,
+      "sy": 208
+    },
+    "grove_half_pine_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 648,
+      "sy": 0
+    },
+    "grove_sapling_pine_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 432,
+      "sy": 208
+    },
+    "grove_half_pine_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 0,
+      "sy": 104
+    },
+    "grove_sapling_pine_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 336,
+      "sy": 208
+    },
+    "grove_half_pine_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 576,
+      "sy": 0
+    },
+    "grove_sapling_pine_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 480,
+      "sy": 208
+    },
+    "snow_grove_sapling_pine_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 48,
+      "sy": 104
+    },
+    "grove_half_pine_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 72,
+      "sy": 104
+    },
+    "snow_grove_half_pine_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 144,
+      "sy": 0
+    },
+    "grove_stump_pine": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 640,
+      "sy": 208
+    },
+    "snow_grove_stump_pine": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 208,
+      "sy": 104
+    },
+    "grove_sapling_oak_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 192,
+      "sy": 208
+    },
+    "grove_half_oak_spring": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 360,
+      "sy": 0
+    },
+    "grove_sapling_oak_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 240,
+      "sy": 208
+    },
+    "grove_half_oak_summer": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 432,
+      "sy": 0
+    },
+    "grove_sapling_oak_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 144,
+      "sy": 208
+    },
+    "grove_half_oak_autumn": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 288,
+      "sy": 0
+    },
+    "grove_sapling_oak_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 288,
+      "sy": 208
+    },
+    "snow_grove_sapling_oak_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 48,
+      "frameHeight": 72,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        24,
+        60
+      ],
+      "sx": 0,
+      "sy": 104
+    },
+    "grove_half_oak_winter": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 504,
+      "sy": 0
+    },
+    "snow_grove_half_oak_winter": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 72,
+      "frameHeight": 104,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        36,
+        88
+      ],
+      "sx": 72,
+      "sy": 0
+    },
+    "grove_stump_oak": {
+      "file": "sheet_grove_ground.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 584,
+      "sy": 208
+    },
+    "snow_grove_stump_oak": {
+      "file": "sheet_snow_grove_half_birch_winter.png",
+      "frames": 1,
+      "frameWidth": 56,
+      "frameHeight": 48,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        28,
+        32
+      ],
+      "sx": 152,
+      "sy": 104
+    },
+    "ui_timber_birch": {
+      "file": "ui_timber_birch.png",
+      "frames": 1,
+      "frameWidth": 340,
+      "frameHeight": 490,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        170,
+        420
+      ]
+    },
+    "ui_timber_stump_birch": {
+      "file": "ui_timber_stump_birch.png",
+      "frames": 1,
+      "frameWidth": 168,
+      "frameHeight": 144,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        84,
+        96
+      ]
+    },
+    "ui_timber_pine": {
+      "file": "ui_timber_pine.png",
+      "frames": 1,
+      "frameWidth": 340,
+      "frameHeight": 490,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        170,
+        420
+      ]
+    },
+    "ui_timber_stump_pine": {
+      "file": "ui_timber_stump_pine.png",
+      "frames": 1,
+      "frameWidth": 168,
+      "frameHeight": 144,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        84,
+        96
+      ]
+    },
+    "ui_timber_oak": {
+      "file": "ui_timber_oak.png",
+      "frames": 1,
+      "frameWidth": 340,
+      "frameHeight": 490,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        170,
+        420
+      ]
+    },
+    "ui_timber_stump_oak": {
+      "file": "ui_timber_stump_oak.png",
+      "frames": 1,
+      "frameWidth": 168,
+      "frameHeight": 144,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        84,
+        96
+      ]
     }
   }
 };

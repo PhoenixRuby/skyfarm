@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.78",
+  "configVersion": "2.79",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2403,7 +2403,9 @@ window.GAME_CONFIG = {
     "material_shed",
     "lumberbot",
     "gradebot",
-    "block:2"
+    "block:2",
+    "grove",
+    "timber_birch"
    ],
    "animalCap": 5,
    "fishPoolTileCap": 0,
@@ -2494,7 +2496,8 @@ window.GAME_CONFIG = {
     "forget_me_not",
     "cyclamen",
     "snowdrop",
-    "block:3"
+    "block:3",
+    "timber_pine"
    ],
    "animalCap": 8,
    "fishPoolTileCap": 4,
@@ -2639,7 +2642,8 @@ window.GAME_CONFIG = {
     "onsen_vent",
     "onsen",
     "stone_lantern",
-    "onsen_bucket"
+    "onsen_bucket",
+    "timber_oak"
    ],
    "animalCap": 12,
    "fishPoolTileCap": 12,
@@ -8942,6 +8946,16 @@ window.GAME_CONFIG = {
      "icon": "ui_tab_trees"
     },
     {
+     "id": "timber",
+     "label": "木材樹",
+     "icon": "ui_mat_wood",
+     "ids": [
+      "timber_birch",
+      "timber_pine",
+      "timber_oak"
+     ]
+    },
+    {
      "id": "vines",
      "label": "爬藤",
      "icon": "ui_tab_vines",
@@ -10196,7 +10210,8 @@ window.GAME_CONFIG = {
     "insect",
     "build",
     "deco",
-    "care"
+    "care",
+    "plow"
    ],
    "more": "換一個",
    "note": "玩家點了選項列的品項（選起來）後，分類列、分頁、選項列收起來，改成一條「目前：品項 · 價錢 ▲ 換一個」小膠囊；點膠囊、換工具、換分頁時展開"
@@ -21070,6 +21085,47 @@ window.GAME_CONFIG = {
   "announce": {
    "title": "可以做煙火了",
    "body": "加工廠多了「煙火機」：硫磺、木炭加上銅礦、鐵礦或水晶，就能做成煙火。到「裝飾 → 造景」放一座發射台，天黑以後點它放煙火，也可以排成一場煙火秀，或定時自動放。"
+  }
+ },
+ "forest279": {
+  "name": "林地",
+  "plowCost": 20,
+  "trees": {
+   "timber_birch": {
+    "name": "白樺",
+    "look": "birch",
+    "cost": 10,
+    "seconds": 28800,
+    "wood": 4
+   },
+   "timber_pine": {
+    "name": "松樹",
+    "look": "pine",
+    "cost": 30,
+    "seconds": 86400,
+    "wood": 14
+   },
+   "timber_oak": {
+    "name": "闊葉樹",
+    "look": "oak",
+    "cost": 70,
+    "seconds": 172800,
+    "wood": 32
+   }
+  },
+  "stumpChance": 0.2,
+  "fruitWood": {
+   "perHour": 0.5,
+   "skip": [
+    "banana",
+    "papaya",
+    "grape"
+   ],
+   "note": "剷除結過果的果樹一次拿到的木材＝第一次結果時間（小時）× perHour，四捨五入；skip 的不給"
+  },
+  "announce": {
+   "title": "可以造林了",
+   "body": "木材不怕用完了：用「開墾 → 林地」把草地變成林地，再到「播種 → 木材樹」種白樺、松樹、闊葉樹，長好就能砍。剷除結過果的果樹也會得到木材。"
   }
  }
 };
