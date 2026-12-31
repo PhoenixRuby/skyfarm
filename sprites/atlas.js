@@ -9277,7 +9277,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "deco_ginkgo_idle": {
-      "file": "sheet_deco_ginkgo_autumn.png",
+      "file": "sheet_deco_fw_pad.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -9287,8 +9287,8 @@ window.GAME_ATLAS = {
         64,
         140
       ],
-      "sx": 0,
-      "sy": 160
+      "sx": 128,
+      "sy": 0
     },
     "deco_willow_idle": {
       "file": "sheet_deco_water_tower_idle.png",
@@ -9403,7 +9403,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "deco_ginkgo_summer": {
-      "file": "sheet_deco_ginkgo_autumn.png",
+      "file": "sheet_deco_fw_pad.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -9413,11 +9413,11 @@ window.GAME_ATLAS = {
         64,
         140
       ],
-      "sx": 0,
-      "sy": 320
+      "sx": 256,
+      "sy": 0
     },
     "deco_ginkgo_autumn": {
-      "file": "sheet_deco_ginkgo_autumn.png",
+      "file": "sheet_deco_fw_pad.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -9431,7 +9431,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "deco_ginkgo_winter": {
-      "file": "sheet_deco_ginkgo_autumn.png",
+      "file": "sheet_deco_fw_pad.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -9441,8 +9441,8 @@ window.GAME_ATLAS = {
         64,
         140
       ],
-      "sx": 0,
-      "sy": 480
+      "sx": 384,
+      "sy": 0
     },
     "deco_oak_summer": {
       "file": "sheet_deco_oak_autumn.png",
@@ -42454,7 +42454,7 @@ window.GAME_ATLAS = {
       "sy": 352
     },
     "snow_deco_oxalis_idle": {
-      "file": "sheet_snow_deco_lighthouse_idle.png",
+      "file": "sheet_snow_deco_onsen_bucket.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42464,8 +42464,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 263,
-      "sy": 243
+      "sx": 0,
+      "sy": 192
     },
     "ui_deco_oxalis": {
       "file": "ui_deco_oxalis.png",
@@ -42494,7 +42494,7 @@ window.GAME_ATLAS = {
       "sy": 567
     },
     "snow_deco_rumex_idle": {
-      "file": "sheet_snow_deco_parsonsia_idle.png",
+      "file": "sheet_snow_deco_onsen_bucket.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42504,8 +42504,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 715,
-      "sy": 0
+      "sx": 0,
+      "sy": 320
     },
     "ui_deco_rumex": {
       "file": "ui_deco_rumex.png",
@@ -42534,7 +42534,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_senna_idle": {
-      "file": "sheet_snow_deco_parsonsia_idle.png",
+      "file": "sheet_snow_deco_scarecrow_sway.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -42774,7 +42774,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "snow_deco_heterostemma_idle": {
-      "file": "sheet_snow_deco_fountain_idle.png",
+      "file": "sheet_snow_deco_hay_idle.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42784,8 +42784,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 143,
-      "sy": 158
+      "sx": 0,
+      "sy": 559
     },
     "ui_deco_heterostemma": {
       "file": "ui_deco_heterostemma.png",
@@ -42854,7 +42854,7 @@ window.GAME_ATLAS = {
       "sy": 311
     },
     "snow_deco_parsonsia_idle": {
-      "file": "sheet_snow_deco_parsonsia_idle.png",
+      "file": "sheet_snow_deco_onsen_bucket.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -42864,8 +42864,8 @@ window.GAME_ATLAS = {
         64,
         96
       ],
-      "sx": 587,
-      "sy": 0
+      "sx": 128,
+      "sy": 192
     },
     "ui_deco_parsonsia": {
       "file": "ui_deco_parsonsia.png",
@@ -42894,7 +42894,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_mallotus_idle": {
-      "file": "sheet_snow_deco_lighthouse_idle.png",
+      "file": "sheet_snow_deco_hay_idle.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -111882,7 +111882,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_onsen_bucket": {
-      "file": "sheet_snow_deco_lighthouse_idle.png",
+      "file": "sheet_snow_deco_onsen_bucket.png",
       "frames": 1,
       "frameWidth": 204,
       "frameHeight": 192,
@@ -111893,7 +111893,7 @@ window.GAME_ATLAS = {
         150
       ],
       "scale": 3,
-      "sx": 102,
+      "sx": 0,
       "sy": 0
     },
     "capy_idle_none": {
@@ -116593,7 +116593,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "snow_deco_hay_idle": {
-      "file": "sheet_snow_deco_fountain_idle.png",
+      "file": "sheet_snow_deco_hay_idle.png",
       "frames": 1,
       "frameWidth": 104,
       "frameHeight": 91,
@@ -116604,8 +116604,8 @@ window.GAME_ATLAS = {
         92
       ],
       "scale": 3,
-      "sx": 271,
-      "sy": 158
+      "sx": 0,
+      "sy": 687
     },
     "snow_deco_windbreak_idle": {
       "file": "sheet_snow_deco_weather_rooster_idle.png",
@@ -116623,7 +116623,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_rain_barrel_idle": {
-      "file": "sheet_snow_deco_parsonsia_idle.png",
+      "file": "sheet_snow_deco_onsen_bucket.png",
       "frames": 1,
       "frameWidth": 55,
       "frameHeight": 131,
@@ -116634,7 +116634,7 @@ window.GAME_ATLAS = {
         121
       ],
       "scale": 3,
-      "sx": 532,
+      "sx": 204,
       "sy": 0
     },
     "snow_deco_stone_well_idle": {
@@ -116724,8 +116724,8 @@ window.GAME_ATLAS = {
         112
       ],
       "scale": 3,
-      "sx": 0,
-      "sy": 158
+      "sx": 566,
+      "sy": 0
     },
     "snow_deco_weather_rooster_idle": {
       "file": "sheet_snow_deco_weather_rooster_idle.png",
@@ -116773,7 +116773,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_scarecrow_sway": {
-      "file": "sheet_snow_deco_parsonsia_idle.png",
+      "file": "sheet_snow_deco_scarecrow_sway.png",
       "frames": 4,
       "frameWidth": 101,
       "frameHeight": 158,
@@ -116803,7 +116803,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_lighthouse_idle": {
-      "file": "sheet_snow_deco_lighthouse_idle.png",
+      "file": "sheet_snow_deco_hay_idle.png",
       "frames": 1,
       "frameWidth": 102,
       "frameHeight": 243,
@@ -116818,7 +116818,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "snow_deco_observatory_idle": {
-      "file": "sheet_snow_deco_lighthouse_idle.png",
+      "file": "sheet_snow_deco_hay_idle.png",
       "frames": 1,
       "frameWidth": 135,
       "frameHeight": 156,
@@ -116829,8 +116829,8 @@ window.GAME_ATLAS = {
         124
       ],
       "scale": 3,
-      "sx": 128,
-      "sy": 243
+      "sx": 0,
+      "sy": 403
     },
     "snow_fx_cake_plate": {
       "file": "sheet_snow_fx_cake_plate.png",
@@ -116888,6 +116888,1233 @@ window.GAME_ATLAS = {
       "frames": 1,
       "frameWidth": 512,
       "frameHeight": 512,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "facm_firework_2_body": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 142,
+      "frameHeight": 148,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        71.0,
+        117.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "facm_firework_3_body": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 146,
+      "frameHeight": 144,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        73.0,
+        112.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "facm_firework_1_body": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 136,
+      "frameHeight": 141,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        68.0,
+        115.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "facm_firework_2_in_2": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 116,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        91.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 142,
+      "sy": 0
+    },
+    "facm_firework_2_in_3": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 115,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 374,
+      "sy": 0
+    },
+    "facm_firework_2_out_2": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 116,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        91.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 258,
+      "sy": 0
+    },
+    "facm_firework_2_out_3": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 115,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 489,
+      "sy": 0
+    },
+    "facm_firework_3_in_2": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 116,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        91.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 146,
+      "sy": 0
+    },
+    "facm_firework_3_in_3": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 115,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 144
+    },
+    "facm_firework_3_out_2": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 116,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        91.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "facm_firework_3_out_3": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 115,
+      "frameHeight": 103,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        92.0
+      ],
+      "scale": 3,
+      "sx": 116,
+      "sy": 0
+    },
+    "facm_firework_1_in_2": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 114,
+      "frameHeight": 101,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        89.0,
+        90.0
+      ],
+      "scale": 3,
+      "sx": 136,
+      "sy": 0
+    },
+    "facm_firework_1_in_3": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 114,
+      "frameHeight": 101,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        90.0
+      ],
+      "scale": 3,
+      "sx": 250,
+      "sy": 0
+    },
+    "facm_firework_1_out_2": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 114,
+      "frameHeight": 101,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        89.0,
+        90.0
+      ],
+      "scale": 3,
+      "sx": 364,
+      "sy": 0
+    },
+    "facm_firework_1_out_3": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 114,
+      "frameHeight": 101,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        90.0
+      ],
+      "scale": 3,
+      "sx": 478,
+      "sy": 0
+    },
+    "facm_firework_2_in_0": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 148
+    },
+    "facm_firework_2_in_1": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 122,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 604,
+      "sy": 0
+    },
+    "facm_firework_2_out_0": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 121,
+      "sy": 148
+    },
+    "facm_firework_2_out_1": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 122,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 726,
+      "sy": 0
+    },
+    "facm_firework_3_in_0": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 247
+    },
+    "facm_firework_3_in_1": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 122,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 115,
+      "sy": 144
+    },
+    "facm_firework_3_out_0": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 122,
+      "sy": 103
+    },
+    "facm_firework_3_out_1": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 122,
+      "frameHeight": 95,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 103
+    },
+    "facm_firework_2_base": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 174,
+      "frameHeight": 94,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        87.0,
+        51.0
+      ],
+      "scale": 3,
+      "sx": 242,
+      "sy": 148
+    },
+    "facm_firework_3_run": {
+      "file": "sheet_facm_firework_3_run.png",
+      "frames": 13,
+      "frameWidth": 110,
+      "frameHeight": 94,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        64.0,
+        91.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "facm_firework_3_base": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 174,
+      "frameHeight": 94,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        87.0,
+        51.0
+      ],
+      "scale": 3,
+      "sx": 121,
+      "sy": 247
+    },
+    "facm_firework_1_base": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 168,
+      "frameHeight": 92,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        84.0,
+        49.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 141
+    },
+    "facm_firework_1_in_0": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 91,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 168,
+      "sy": 141
+    },
+    "facm_firework_1_in_1": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 91,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 289,
+      "sy": 141
+    },
+    "facm_firework_1_out_0": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 91,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        25.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 410,
+      "sy": 141
+    },
+    "facm_firework_1_out_1": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 121,
+      "frameHeight": 91,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 233
+    },
+    "facm_firework_2_in_0_c": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 620,
+      "sy": 148
+    },
+    "facm_firework_2_in_1_c": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 102,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 416,
+      "sy": 148
+    },
+    "facm_firework_2_out_0_c": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 721,
+      "sy": 148
+    },
+    "facm_firework_2_out_1_c": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 102,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 518,
+      "sy": 148
+    },
+    "facm_firework_3_in_0_c": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 102,
+      "sy": 342
+    },
+    "facm_firework_3_in_1_c": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 102,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 342
+    },
+    "facm_firework_3_out_0_c": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 102,
+      "sy": 198
+    },
+    "facm_firework_3_out_1_c": {
+      "file": "sheet_facm_firework_3_out_0.png",
+      "frames": 1,
+      "frameWidth": 102,
+      "frameHeight": 85,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        97.0,
+        45.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 198
+    },
+    "facm_firework_1_in_0_c": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 81,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 121,
+      "sy": 233
+    },
+    "facm_firework_1_in_1_c": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 81,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 222,
+      "sy": 233
+    },
+    "facm_firework_1_out_0_c": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 81,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        5.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 323,
+      "sy": 233
+    },
+    "facm_firework_1_out_1_c": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 101,
+      "frameHeight": 81,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96.0,
+        41.0
+      ],
+      "scale": 3,
+      "sx": 424,
+      "sy": 233
+    },
+    "facm_firework_2_run": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 13,
+      "frameWidth": 74,
+      "frameHeight": 64,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        9.0,
+        76.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 243
+    },
+    "facm_firework_2_corner": {
+      "file": "sheet_facm_firework_2_base.png",
+      "frames": 1,
+      "frameWidth": 54,
+      "frameHeight": 52,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        27.0,
+        8.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 307
+    },
+    "facm_firework_3_corner": {
+      "file": "sheet_facm_firework_3_base.png",
+      "frames": 1,
+      "frameWidth": 54,
+      "frameHeight": 52,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        27.0,
+        8.0
+      ],
+      "scale": 3,
+      "sx": 203,
+      "sy": 342
+    },
+    "facm_firework_1_corner": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 1,
+      "frameWidth": 53,
+      "frameHeight": 49,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        27.0,
+        5.0
+      ],
+      "scale": 3,
+      "sx": 525,
+      "sy": 233
+    },
+    "facm_firework_1_run": {
+      "file": "sheet_facm_firework_1_base.png",
+      "frames": 13,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        -7.0,
+        71.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 324
+    },
+    "deco_fw_pad": {
+      "file": "sheet_deco_fw_pad.png",
+      "frames": 1,
+      "frameWidth": 162,
+      "frameHeight": 131,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        81.0,
+        90.0
+      ],
+      "scale": 3,
+      "sx": 674,
+      "sy": 0
+    },
+    "deco_fw_pad_on": {
+      "file": "sheet_deco_fw_pad.png",
+      "frames": 1,
+      "frameWidth": 162,
+      "frameHeight": 149,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        81.0,
+        108.0
+      ],
+      "scale": 3,
+      "sx": 512,
+      "sy": 0
+    },
+    "snow_deco_fw_pad": {
+      "file": "sheet_snow_deco_fountain_idle.png",
+      "frames": 1,
+      "frameWidth": 162,
+      "frameHeight": 132,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        81.0,
+        91.0
+      ],
+      "scale": 3,
+      "sx": 709,
+      "sy": 0
+    },
+    "snow_deco_fw_pad_on": {
+      "file": "sheet_snow_deco_fountain_idle.png",
+      "frames": 1,
+      "frameWidth": 162,
+      "frameHeight": 149,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        81.0,
+        108.0
+      ],
+      "scale": 3,
+      "sx": 404,
+      "sy": 0
+    },
+    "fx_fw_crk": {
+      "file": "sheet_fx_fw_crk.png",
+      "frames": 4,
+      "frameWidth": 92,
+      "frameHeight": 129,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        46.0,
+        105.0
+      ],
+      "scale": 3,
+      "sx": 0,
+      "sy": 0
+    },
+    "ui_prod_fw_cat": {
+      "file": "ui_prod_fw_cat.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_cat_xl": {
+      "file": "ui_prod_fw_cat_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_chun": {
+      "file": "ui_prod_fw_chun.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_chun_xl": {
+      "file": "ui_prod_fw_chun_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_fu": {
+      "file": "ui_prod_fw_fu.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_fu_xl": {
+      "file": "ui_prod_fw_fu_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_gold": {
+      "file": "ui_prod_fw_gold.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_gold_xl": {
+      "file": "ui_prod_fw_gold_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_heart": {
+      "file": "ui_prod_fw_heart.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_heart_xl": {
+      "file": "ui_prod_fw_heart_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_pink": {
+      "file": "ui_prod_fw_pink.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_pink_xl": {
+      "file": "ui_prod_fw_pink_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_star": {
+      "file": "ui_prod_fw_star.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_star_xl": {
+      "file": "ui_prod_fw_star_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_teal": {
+      "file": "ui_prod_fw_teal.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_teal_xl": {
+      "file": "ui_prod_fw_teal_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_text": {
+      "file": "ui_prod_fw_text.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_text_xl": {
+      "file": "ui_prod_fw_text_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_willow": {
+      "file": "ui_prod_fw_willow.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_willow_xl": {
+      "file": "ui_prod_fw_willow_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_crk": {
+      "file": "ui_prod_fw_crk.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_prod_fw_crk_xl": {
+      "file": "ui_prod_fw_crk_xl.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fac_firework": {
+      "file": "ui_fac_firework.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_it_fw_pad": {
+      "file": "ui_it_fw_pad.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_firework": {
+      "file": "ui_hd_firework.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_firework": {
+      "file": "ui_badge_firework.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_badge_firework_off": {
+      "file": "ui_badge_firework_off.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_view": {
+      "file": "ui_fm_view.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_make": {
+      "file": "ui_fm_make.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_store": {
+      "file": "ui_fm_store.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_ship": {
+      "file": "ui_fm_ship.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_orders": {
+      "file": "ui_fm_orders.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_site": {
+      "file": "ui_fm_site.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_layout": {
+      "file": "ui_fm_layout.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_mach": {
+      "file": "ui_fm_mach.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_fm_back": {
+      "file": "ui_fm_back.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 192,
       "fps": 0,
       "loop": false,
       "anchor": [

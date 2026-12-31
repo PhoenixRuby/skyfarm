@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.77.7",
+  "configVersion": "2.78",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2180,6 +2180,14 @@ window.GAME_CONFIG = {
    "cost": 120,
    "sellable": true,
    "since": "2.77"
+  },
+  "fw_pad": {
+   "name": "煙火發射台",
+   "source": "shop",
+   "cost": 2000,
+   "sellable": true,
+   "trayNote": "晚上放煙火",
+   "since": "2.78"
   }
  },
  "expansion": {
@@ -2326,7 +2334,8 @@ window.GAME_CONFIG = {
     "hand_crank",
     "road_gravel",
     "road_dirt",
-    "bamboo"
+    "bamboo",
+    "fw_pad"
    ],
    "animalCap": 3,
    "fishPoolTileCap": 0,
@@ -4367,7 +4376,8 @@ window.GAME_CONFIG = {
    "category": "buildMat",
    "sellPrice": 9,
    "store": "material_shed",
-   "legacy242": "水晶拆成紫水晶、粉晶、黃水晶（v2.42），這個 id 不再產生"
+   "legacy242": "水晶拆成紫水晶、粉晶、黃水晶（v2.42），這個 id 不再產生",
+   "icon": "ui_mat_crystal"
   },
   "dynamite": {
    "name": "炸藥",
@@ -4930,6 +4940,105 @@ window.GAME_CONFIG = {
    "category": "buildMat",
    "sellPrice": 6,
    "store": "material_shed"
+  },
+  "fw_teal": {
+   "name": "藍綠大花",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_teal",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_gold": {
+   "name": "金色大花",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_gold",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_pink": {
+   "name": "紫粉大花",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_pink",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_willow": {
+   "name": "柳樹煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_willow",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_heart": {
+   "name": "愛心煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_heart",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_star": {
+   "name": "星星煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_star",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_cat": {
+   "name": "動物臉煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_cat",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_text": {
+   "name": "文字煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_text",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_chun": {
+   "name": "「春」煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_chun",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_fu": {
+   "name": "「福」煙火",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_fu",
+   "noSell": true,
+   "since": "2.78"
+  },
+  "fw_crk": {
+   "name": "鞭炮",
+   "category": "factoryGood",
+   "sellPrice": 0,
+   "store": "factory",
+   "icon": "ui_prod_fw_crk",
+   "noSell": true,
+   "since": "2.78"
   }
  },
  "feedShop": {
@@ -8928,7 +9037,8 @@ window.GAME_CONFIG = {
       "lighthouse",
       "observatory",
       "stone_lantern",
-      "onsen_bucket"
+      "onsen_bucket",
+      "fw_pad"
      ],
      "icon2725b_old": "ui_tab_scenery"
     },
@@ -9358,20 +9468,12 @@ window.GAME_CONFIG = {
     },
     {
      "id": "water",
-     "label": "水",
+     "label": "水電",
      "icon": "ui_tab2_water",
      "ids": [
       "well",
       "water_tower_extra",
-      "pump_station"
-     ],
-     "icon2725b_old": "ui_water_drop"
-    },
-    {
-     "id": "power",
-     "label": "電力",
-     "icon": "ui_tab2_power",
-     "ids": [
+      "pump_station",
       "solar_panel",
       "battery_s",
       "battery_m",
@@ -9380,7 +9482,7 @@ window.GAME_CONFIG = {
       "hand_crank",
       "biomass_gen"
      ],
-     "icon2725b_old": "ui_electric"
+     "icon2725b_old": "ui_water_drop"
     },
     {
      "id": "env",
@@ -9409,20 +9511,12 @@ window.GAME_CONFIG = {
      "icon2725b_old": "ui_rail"
     },
     {
-     "id": "bridge",
-     "label": "橋",
-     "icon": "ui_tab2_bridge",
-     "ids": [
-      "bridge_wood",
-      "bridge_stone"
-     ],
-     "icon2725b_old": "ui_bridge_wood"
-    },
-    {
      "id": "terrain",
      "label": "地形",
      "icon": "ui_tab2_terrain",
      "ids": [
+      "bridge_wood",
+      "bridge_stone",
       "river_dig",
       "river_fill",
       "dynamite"
@@ -9587,6 +9681,7 @@ window.GAME_CONFIG = {
   "ach": {
    "note": "成就面板（v2.19）：徽章圖 ui_badge_<id>（彩色）與 ui_badge_<id>_off（灰色），分組圖示用該組第一個徽章，groupIcon 可以另外指定",
    "groupIcon": {
+    "煙火": "ui_hd_firework",
     "溫泉": "ui_hd_onsen",
     "加工廠": "ui_fac_tote",
     "牧草": "ui_cg_forage",
@@ -10329,8 +10424,8 @@ window.GAME_CONFIG = {
     "bottom": 0.97
    },
    "baseTray": {
-    "store": "倉庫還有 {st} 座（免費擺）",
-    "storeLine": "島上 {on}・倉庫 {st}（{n}/{max}）",
+    "store": "倉庫還有 {st}（免費擺）",
+    "storeLine": "島上 {on} · 共 {n}/{max}",
     "free": "{n}/{max} 座 · 可加到 2 位",
     "fullSome": "{n}/{max} 座 · {k} 座可加位",
     "fullAll": "{n}/{max} 座 · 都是 2 位",
@@ -15249,6 +15344,20 @@ window.GAME_CONFIG = {
     "tiers": null,
     "desc": "溫泉池拼到 16 格",
     "since": "2.77"
+   },
+   {
+    "id": "firework",
+    "name": "煙火大師",
+    "group": "煙火",
+    "stat": "fwKinds",
+    "tiers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "desc": "放過的煙火花樣數",
+    "since": "2.78"
    }
   ],
   "badgeSources227": {
@@ -18913,6 +19022,146 @@ window.GAME_CONFIG = {
      "cow_milk",
      "goat_milk"
     ]
+   },
+   "firework": {
+    "name": "煙火機",
+    "size": [
+     1,
+     1
+    ],
+    "unlockLevel": 8,
+    "cost": 6000,
+    "kwhPerHour": 0.4,
+    "icon": "ui_fac_firework",
+    "recipes": [
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "copper_ore": 1
+      },
+      "out": {
+       "fw_teal": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "iron_ore": 1
+      },
+      "out": {
+       "fw_gold": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "crystal": 1
+      },
+      "out": {
+       "fw_pink": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "iron_ore": 1
+      },
+      "out": {
+       "fw_willow": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "crystal": 1
+      },
+      "out": {
+       "fw_heart": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "crystal": 1
+      },
+      "out": {
+       "fw_star": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "crystal": 1
+      },
+      "out": {
+       "fw_cat": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "crystal": 1
+      },
+      "out": {
+       "fw_text": 2
+      },
+      "seconds": 600
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "copper_ore": 1,
+       "iron_ore": 1
+      },
+      "out": {
+       "fw_chun": 2
+      },
+      "seconds": 600,
+      "cny": 1
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "copper_ore": 1,
+       "iron_ore": 1
+      },
+      "out": {
+       "fw_fu": 2
+      },
+      "seconds": 600,
+      "cny": 1
+     },
+     {
+      "in": {
+       "sulfur": 1,
+       "charcoal": 1,
+       "copper_ore": 1,
+       "iron_ore": 1
+      },
+      "out": {
+       "fw_crk": 2
+      },
+      "seconds": 600,
+      "cny": 1
+     }
+    ]
    }
   },
   "upgrade": {
@@ -20685,5 +20934,142 @@ window.GAME_CONFIG = {
   "minFacts": 3,
   "sayAfterSeconds": 1.1,
   "sayFirstSeconds": 0.7
+ },
+ "firework278": {
+  "kinds": {
+   "fw_teal": {
+    "fx": "round",
+    "col": "teal"
+   },
+   "fw_gold": {
+    "fx": "round",
+    "col": "gold"
+   },
+   "fw_pink": {
+    "fx": "round",
+    "col": "pink"
+   },
+   "fw_willow": {
+    "fx": "willow",
+    "col": "gold"
+   },
+   "fw_heart": {
+    "fx": "heart",
+    "col": "pink"
+   },
+   "fw_star": {
+    "fx": "star",
+    "col": "gold"
+   },
+   "fw_cat": {
+    "fx": "cat",
+    "col": "gold"
+   },
+   "fw_text": {
+    "fx": "text",
+    "col": "teal"
+   },
+   "fw_chun": {
+    "fx": "text",
+    "col": "red",
+    "t": "春",
+    "cny": 1
+   },
+   "fw_fu": {
+    "fx": "text",
+    "col": "red",
+    "t": "福",
+    "cny": 1
+   },
+   "fw_crk": {
+    "fx": "crk",
+    "col": "red",
+    "cny": 1
+   }
+  },
+  "crystals": [
+   "amethyst",
+   "rose_quartz",
+   "citrine",
+   "smoky_quartz"
+  ],
+  "show": {
+   "max": 10,
+   "gapSeconds": 2.4,
+   "textGapSeconds": 1.35,
+   "textMax": 8,
+   "riseSeconds": 1.1,
+   "crackSeconds": 5
+  },
+  "spark": {
+   "live": [
+    3,
+    5
+   ],
+   "round": 60,
+   "other": 120,
+   "desktopMult": 2,
+   "lessMult": 0.5
+  },
+  "cny": [
+   "2027-02-06",
+   "2028-01-26",
+   "2029-02-13",
+   "2030-02-03",
+   "2031-01-23",
+   "2032-02-11",
+   "2033-01-31",
+   "2034-02-19",
+   "2035-02-08",
+   "2036-01-28"
+  ],
+  "craftBeforeEve": 14,
+  "lanternAfterEve": 15,
+  "gift": {
+   "perNight": 3,
+   "eve": [
+    [
+     "fw_text",
+     "新"
+    ],
+    [
+     "fw_text",
+     "年"
+    ],
+    [
+     "fw_text",
+     "快"
+    ],
+    [
+     "fw_text",
+     "樂"
+    ],
+    [
+     "fw_teal"
+    ],
+    [
+     "fw_gold"
+    ],
+    [
+     "fw_chun"
+    ],
+    [
+     "fw_fu"
+    ],
+    [
+     "fw_pink"
+    ],
+    [
+     "fw_willow"
+    ],
+    [
+     "fw_crk"
+    ]
+   ]
+  },
+  "announce": {
+   "title": "可以做煙火了",
+   "body": "加工廠多了「煙火機」：硫磺、木炭加上銅礦、鐵礦或水晶，就能做成煙火。到「裝飾 → 造景」放一座發射台，天黑以後點它放煙火，也可以排成一場煙火秀，或定時自動放。"
+  }
  }
 };
