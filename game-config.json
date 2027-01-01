@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.80",
+  "configVersion": "2.80.2",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -17423,18 +17423,6 @@
    "gap": 0.5,
    "maxSpread": 1,
    "note": "同一個窩晚上休息的寵物左右排開：間距 gap 格（畫面水平），總寬最多 maxSpread 格"
-  },
-  "refund": {
-   "enabled": true,
-   "oldPrice": 2000,
-   "oldMult": 1.5,
-   "kinds": {
-    "produce": {
-     "oldPrice": 2000,
-     "oldMult": 1.5
-    }
-   },
-   "note": "建材小屋擴充：舊存檔照 S.shedB243[島] 已擴充次數，把 ×1.5 時多付的（舊價 − 現在價）退回；只在第一次開檔算一次"
   }
  },
  "bugs261": {
@@ -21037,6 +21025,12 @@
    "2035-02-08",
    "2036-01-28"
   ],
+  "newYear": {
+   "from": "12-31 23:50",
+   "to": "01-01 05:00",
+   "askUntil": "01-02 00:00",
+   "note": "跨年煙火，玩家裝置的時間。from 前一年的月-日 時:分，to 到這時候為止有上線就算；askUntil 那段時間有上線、還沒看的，最晚問到這時候"
+  },
   "craftBeforeEve": 14,
   "lanternAfterEve": 15,
   "gift": {
