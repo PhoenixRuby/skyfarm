@@ -791,7 +791,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
   const viaScript = (src, name) => new Promise((ok, no) => { const el = document.createElement('script'); el.src = src;
     el.onload = () => window[name] ? ok(window[name]) : no(new Error(src)); el.onerror = () => no(new Error(src)); document.head.appendChild(el); });
   // v2.72.9：遊戲程式分包（js/pNN.js，每包網址帶自己的雜湊）；跟定義檔同時開始載，進度條 8% → 28%
-  const FILE = location.protocol === 'file:', PK = ["js/p01.js?v=46d272a6f9", "js/p02.js?v=79fad2255d", "js/p03.js?v=5d145d6608", "js/p04.js?v=0efb0c9024", "js/p05.js?v=d0eb185998", "js/p06.js?v=631fd421a6", "js/p07.js?v=69dc8e92c4", "js/p08.js?v=f5bb2590b2", "js/p09.js?v=b2aa0f0468", "js/p10.js?v=c6ad357a0b", "js/p11.js?v=19e26f783a", "js/p12.js?v=6e405e7c5c"], parts = [];
+  const FILE = location.protocol === 'file:', PK = ["js/p01.js?v=46d272a6f9", "js/p02.js?v=79fad2255d", "js/p03.js?v=5d145d6608", "js/p04.js?v=0efb0c9024", "js/p05.js?v=d0eb185998", "js/p06.js?v=631fd421a6", "js/p07.js?v=69dc8e92c4", "js/p08.js?v=ec90305bc9", "js/p09.js?v=b2aa0f0468", "js/p10.js?v=c6ad357a0b", "js/p11.js?v=19e26f783a", "js/p12.js?v=6e405e7c5c"], parts = [];
   let got = 0;
   window.__sfpk = (n, s) => { if (typeof s === 'string') parts[n - 1] = s; };
   const pkAll = Promise.all(PK.map(src => new Promise((ok, no) => {
@@ -802,7 +802,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
   pkAll.catch(() => {});
   try {
     if (FILE) throw new Error('file');
-    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=879a6187c7'), getJSON('sprites/atlas.json?v=3da385c7ca')]);
+    [CFG, ATLAS_JSON] = await Promise.all([getJSON('game-config.json?v=9add8570b7'), getJSON('sprites/atlas.json?v=3da385c7ca')]);
   } catch (e) {
     try { [CFG, ATLAS_JSON] = await Promise.all([viaScript('game-config.js', 'GAME_CONFIG'), viaScript('sprites/atlas.js', 'GAME_ATLAS')]); }
     catch (e2) { delete window.__sfpk; document.getElementById('loading').textContent = '讀不到遊戲定義檔。\n請確認 game-config.json（或 game-config.js）和 sprites 資料夾跟這個頁面放在一起。'; return; }
@@ -811,7 +811,7 @@ body.night #catch260 .cc260{background:#1f2c38;color:#e6eef4}body.night #catch26
   catch (e) { delete window.__sfpk; document.getElementById('loading').textContent = '讀不到遊戲程式。\n請重新整理一次；如果還是不行，請確認 js 資料夾跟這個頁面放在一起。'; return; }
   delete window.__sfpk;
   if (window.__boot67) window.__boot67(30, '正在準備農場…'); else document.getElementById('loading').remove();   // v2.31: the bar stays until the first picture is ready (g67)
-  let src = parts.join('').split('__BUIL' + 'D69__').join('2.80.2-2766427ad6'); parts.length = 0;
+  let src = parts.join('').split('__BUIL' + 'D69__').join('2.80.3-321704a64a'); parts.length = 0;
   const game = new Function('PICV69', 'return (function (CFG, ATLAS_JSON) {\n' + src + '  })\n//# sourceURL=skyfarm-game.js')(PICV69);
   src = null;
   game(CFG, ATLAS_JSON);
