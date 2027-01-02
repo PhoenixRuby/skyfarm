@@ -13208,52 +13208,55 @@ window.GAME_ATLAS = {
       ]
     },
     "pred_weasel_sneak": {
-      "file": "sheet_pred_weasel_attack.png",
+      "file": "sheet_pred_weasel_sneak.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 6,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "pred_weasel_attack": {
       "file": "sheet_pred_weasel_attack.png",
       "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 8,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 9,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "pred_weasel_flee": {
-      "file": "sheet_pred_weasel_attack.png",
+      "file": "sheet_pred_weasel_flee.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 12,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 13,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
       "sy": 0
     },
     "ui_pred_weasel": {
       "file": "ui_pred_weasel.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
@@ -13262,52 +13265,55 @@ window.GAME_ATLAS = {
       ]
     },
     "pred_fox_sneak": {
-      "file": "sheet_pred_fox_attack.png",
+      "file": "sheet_pred_fox_sneak.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 6,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "pred_fox_attack": {
       "file": "sheet_pred_fox_attack.png",
       "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 8,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 9,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "pred_fox_flee": {
-      "file": "sheet_pred_fox_attack.png",
+      "file": "sheet_pred_fox_flee.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 12,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 13,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
       "sy": 0
     },
     "ui_pred_fox": {
       "file": "ui_pred_fox.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
@@ -13316,52 +13322,55 @@ window.GAME_ATLAS = {
       ]
     },
     "pred_wolf_sneak": {
-      "file": "sheet_pred_wolf_attack.png",
+      "file": "sheet_pred_wolf_sneak.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 6,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "pred_wolf_attack": {
       "file": "sheet_pred_wolf_attack.png",
       "frames": 4,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 8,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 9,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "pred_wolf_flee": {
-      "file": "sheet_pred_wolf_attack.png",
+      "file": "sheet_pred_wolf_flee.png",
       "frames": 6,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 12,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 13,
       "loop": true,
       "anchor": [
-        64,
-        100
+        122,
+        203
       ],
+      "scale": 4,
       "sx": 0,
       "sy": 0
     },
     "ui_pred_wolf": {
       "file": "ui_pred_wolf.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
@@ -48561,7 +48570,7 @@ window.GAME_ATLAS = {
       ]
     },
     "rail_m00": {
-      "file": "sheet_rail_cross_x.png",
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48572,7 +48581,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 640
     },
     "snow_rail_m00": {
       "file": "sheet_snow_rail_lamp_e1.png",
@@ -48589,7 +48598,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "rail_m01": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48600,7 +48609,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 768
     },
     "snow_rail_m01": {
       "file": "sheet_snow_rail_lamp_e1.png",
@@ -48617,7 +48626,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "rail_m02": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48628,7 +48637,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 896
     },
     "snow_rail_m02": {
       "file": "sheet_snow_rail_lamp_e1.png",
@@ -48645,7 +48654,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "rail_m03": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48656,7 +48665,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "snow_rail_m03": {
       "file": "sheet_snow_rail_m03.png",
@@ -48673,7 +48682,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "rail_m04": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48684,7 +48693,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 128
     },
     "snow_rail_m04": {
       "file": "sheet_snow_rail_m03.png",
@@ -48701,7 +48710,7 @@ window.GAME_ATLAS = {
       "sy": 128
     },
     "rail_m05": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48712,7 +48721,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 256
     },
     "snow_rail_m05": {
       "file": "sheet_snow_rail_m03.png",
@@ -48729,7 +48738,7 @@ window.GAME_ATLAS = {
       "sy": 256
     },
     "rail_m06": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48740,7 +48749,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 384
     },
     "snow_rail_m06": {
       "file": "sheet_snow_rail_m03.png",
@@ -48757,7 +48766,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "rail_m07": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48768,7 +48777,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 512
     },
     "snow_rail_m07": {
       "file": "sheet_snow_rail_m03.png",
@@ -48785,7 +48794,7 @@ window.GAME_ATLAS = {
       "sy": 512
     },
     "rail_m08": {
-      "file": "sheet_rail_m01.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48796,7 +48805,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 896
+      "sy": 640
     },
     "snow_rail_m08": {
       "file": "sheet_snow_rail_m03.png",
@@ -48813,7 +48822,7 @@ window.GAME_ATLAS = {
       "sy": 640
     },
     "rail_m09": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48824,7 +48833,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 0
+      "sy": 768
     },
     "snow_rail_m09": {
       "file": "sheet_snow_rail_m03.png",
@@ -48841,7 +48850,7 @@ window.GAME_ATLAS = {
       "sy": 768
     },
     "rail_m10": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m03.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48852,7 +48861,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 896
     },
     "snow_rail_m10": {
       "file": "sheet_snow_rail_m03.png",
@@ -48869,7 +48878,7 @@ window.GAME_ATLAS = {
       "sy": 896
     },
     "rail_m11": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48880,7 +48889,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 320
     },
     "snow_rail_m11": {
       "file": "sheet_snow_rail_m11.png",
@@ -48897,7 +48906,7 @@ window.GAME_ATLAS = {
       "sy": 160
     },
     "rail_m12": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48908,7 +48917,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 448
     },
     "snow_rail_m12": {
       "file": "sheet_snow_rail_m11.png",
@@ -48925,7 +48934,7 @@ window.GAME_ATLAS = {
       "sy": 288
     },
     "rail_m13": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48936,7 +48945,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 576
     },
     "snow_rail_m13": {
       "file": "sheet_snow_rail_m11.png",
@@ -48953,7 +48962,7 @@ window.GAME_ATLAS = {
       "sy": 416
     },
     "rail_m14": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48964,7 +48973,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 704
     },
     "snow_rail_m14": {
       "file": "sheet_snow_rail_m11.png",
@@ -48981,7 +48990,7 @@ window.GAME_ATLAS = {
       "sy": 544
     },
     "rail_m15": {
-      "file": "sheet_rail_m09.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -48992,7 +49001,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 768
+      "sy": 832
     },
     "snow_rail_m15": {
       "file": "sheet_snow_rail_m11.png",
@@ -49009,7 +49018,7 @@ window.GAME_ATLAS = {
       "sy": 672
     },
     "rail_exit": {
-      "file": "sheet_rail_cross_x.png",
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49020,7 +49029,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "rail_cart_empty": {
       "file": "sheet_rail_cart_empty.png",
@@ -49954,7 +49963,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "rail_fence_e1": {
-      "file": "sheet_rail_cross_x.png",
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49965,10 +49974,24 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 384
+      "sy": 128
     },
     "snow_rail_fence_e1": {
-      "file": "sheet_snow_rail_cross_x.png",
+      "file": "sheet_snow_rail_fence_e1.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "rail_fence_e2": {
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49981,8 +50004,8 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 256
     },
-    "rail_fence_e2": {
-      "file": "sheet_rail_cross_x.png",
+    "snow_rail_fence_e2": {
+      "file": "sheet_snow_rail_fence_e1.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -49993,10 +50016,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 512
+      "sy": 128
     },
-    "snow_rail_fence_e2": {
-      "file": "sheet_snow_rail_cross_x.png",
+    "rail_fence_e4": {
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50009,8 +50032,8 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 384
     },
-    "rail_fence_e4": {
-      "file": "sheet_rail_cross_x.png",
+    "snow_rail_fence_e4": {
+      "file": "sheet_snow_rail_fence_e1.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50021,10 +50044,10 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 256
     },
-    "snow_rail_fence_e4": {
-      "file": "sheet_snow_rail_cross_x.png",
+    "rail_fence_e8": {
+      "file": "sheet_rail_exit.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50037,22 +50060,8 @@ window.GAME_ATLAS = {
       "sx": 0,
       "sy": 512
     },
-    "rail_fence_e8": {
-      "file": "sheet_rail_cross_x.png",
-      "frames": 1,
-      "frameWidth": 128,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        64,
-        96
-      ],
-      "sx": 0,
-      "sy": 768
-    },
     "snow_rail_fence_e8": {
-      "file": "sheet_snow_rail_cross_x.png",
+      "file": "sheet_snow_rail_fence_e1.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 128,
@@ -50063,7 +50072,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 640
+      "sy": 384
     },
     "rail_cross_x": {
       "file": "sheet_rail_cross_x.png",
@@ -50105,7 +50114,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 512
     },
     "snow_rail_cross_y": {
       "file": "sheet_snow_rail_cross_x.png",
@@ -50119,7 +50128,7 @@ window.GAME_ATLAS = {
         96
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 512
     },
     "rail_end_yellow_m01": {
       "file": "sheet_rail_end_hump_m01.png",
@@ -50234,7 +50243,7 @@ window.GAME_ATLAS = {
       "sy": 384
     },
     "rail_station": {
-      "file": "sheet_rail_station.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -50248,7 +50257,7 @@ window.GAME_ATLAS = {
       "sy": 0
     },
     "rail_station_light": {
-      "file": "sheet_rail_station.png",
+      "file": "sheet_rail_m11.png",
       "frames": 1,
       "frameWidth": 128,
       "frameHeight": 160,
@@ -112861,78 +112870,78 @@ window.GAME_ATLAS = {
     "ui_rc_pred_weasel_flee": {
       "file": "ui_rc_pred_weasel_flee.png",
       "frames": 1,
-      "frameWidth": 152,
-      "frameHeight": 58,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        78,
-        46
+        122,
+        167
       ],
       "scale": 6
     },
     "ui_rc_pred_fox_flee": {
       "file": "ui_rc_pred_fox_flee.png",
       "frames": 1,
-      "frameWidth": 213,
-      "frameHeight": 124,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        115,
-        107
+        122,
+        167
       ],
       "scale": 6
     },
     "ui_rc_pred_wolf_flee": {
       "file": "ui_rc_pred_wolf_flee.png",
       "frames": 1,
-      "frameWidth": 279,
-      "frameHeight": 173,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        150,
-        152
+        122,
+        167
       ],
       "scale": 6
     },
     "ui_rc_pred_weasel_sneak": {
       "file": "ui_rc_pred_weasel_sneak.png",
       "frames": 1,
-      "frameWidth": 149,
-      "frameHeight": 53,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        78,
-        41
+        122,
+        167
       ],
       "scale": 6
     },
     "ui_rc_pred_fox_sneak": {
       "file": "ui_rc_pred_fox_sneak.png",
       "frames": 1,
-      "frameWidth": 210,
-      "frameHeight": 110,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        116,
-        93
+        122,
+        167
       ],
       "scale": 6
     },
     "ui_rc_pred_wolf_sneak": {
       "file": "ui_rc_pred_wolf_sneak.png",
       "frames": 1,
-      "frameWidth": 273,
-      "frameHeight": 158,
+      "frameWidth": 256,
+      "frameHeight": 180,
       "fps": 0,
       "loop": false,
       "anchor": [
-        150,
-        137
+        122,
+        167
       ],
       "scale": 6
     },
@@ -119934,6 +119943,219 @@ window.GAME_ATLAS = {
         106,
         126
       ]
+    },
+    "pred_weasel_gnaw": {
+      "file": "sheet_pred_weasel_gnaw.png",
+      "frames": 4,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
+      "loop": true,
+      "anchor": [
+        122,
+        203
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
+    "pred_fox_gnaw": {
+      "file": "sheet_pred_fox_gnaw.png",
+      "frames": 4,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
+      "loop": true,
+      "anchor": [
+        122,
+        203
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
+    "pred_wolf_gnaw": {
+      "file": "sheet_pred_wolf_gnaw.png",
+      "frames": 4,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "fps": 7,
+      "loop": true,
+      "anchor": [
+        122,
+        203
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
+    "rail_cross_x_a": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 128
+    },
+    "snow_rail_cross_x_a": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 128
+    },
+    "rail_cross_x_b": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 256
+    },
+    "snow_rail_cross_x_b": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 256
+    },
+    "rail_cross_x_m": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 384
+    },
+    "snow_rail_cross_x_m": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 384
+    },
+    "rail_cross_y_a": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 640
+    },
+    "snow_rail_cross_y_a": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 640
+    },
+    "rail_cross_y_b": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 768
+    },
+    "snow_rail_cross_y_b": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 768
+    },
+    "rail_cross_y_m": {
+      "file": "sheet_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 896
+    },
+    "snow_rail_cross_y_m": {
+      "file": "sheet_snow_rail_cross_x.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        64,
+        96
+      ],
+      "sx": 0,
+      "sy": 896
     }
   }
 };

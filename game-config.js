@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.80.6",
+  "configVersion": "2.80.7",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2191,6 +2191,8 @@ window.GAME_CONFIG = {
   }
  },
  "expansion": {
+  "approach": {"gapTiles": 6, "hoursPerTile": 4, "replayFromTiles": 3, "tileMs": 1100, "holdMs": 1800, "idleMs": 1500, "fogCover": 0.5, "fogPuffs": 16, "note": "v2.80.7 擴地慢慢靠過來：在 gapTiles 格外，每 hoursPerTile 小時靠近 1 格，到了才接上；離開很久回來從差 replayFromTiles 格開始播。idleMs＝玩家停手多久才播；fogCover＝剛買時雲霧遮住幾成（0＝不要雲）"},
+  "farIslands": {"on": true, "fullAt": 0.6, "hideAt": 0.8, "parallax": 0.15, "maxPx": 150, "haze": 0.28, "flyMs": 800, "positions": [[0, 0], [-1.1, -0.8], [1.2, -0.55], [-0.8, 1], [0.95, 0.95]], "note": "v2.80.7 遠方的小島：畫面縮到整座島剛好的幾倍以下全看得到（fullAt）、幾倍以上看不到（hideAt）；positions＝第 1～5 座島在天空的位置；parallax＝拖曳時跟著動幾成；flyMs＝點遠方的島飛過去幾毫秒（0＝直接換）"},
   "blocks": [
    {
     "index": 1,
@@ -6880,6 +6882,7 @@ window.GAME_CONFIG = {
   }
  },
  "snow": {
+  "fence": {"on": true, "thick": 2.2, "thickSoft": 2.8, "note": "v2.80.7 柵欄積雪：上緣那層雪的厚度（點）；thickSoft 是石牆、樹籬"},
   "minutes": 45,
   "coverMeltHours": 3,
   "coverMeltHoursSunnyDay": 1.5,
@@ -12844,7 +12847,8 @@ window.GAME_CONFIG = {
   },
   "approachSeconds": 60,
   "chaseTaps": 3,
-  "fencesStop": false,
+  "fencesStop": true,
+  "fence": {"hits": 3, "tilesPerSecond": 0.8, "fleeTilesPerSecond": 3, "note": "v2.80.7 柵欄擋天敵：圍好的動物，天敵在柵欄外面啃到 approachSeconds 結束，那一段壞一級；同一段壞 hits 次就不見、變成破口。tilesPerSecond／fleeTilesPerSecond＝走過來、逃跑一秒幾格（只影響畫面）"},
   "greenhouseSafe": true,
   "poultry": [
    "egg_hen",
@@ -12876,7 +12880,7 @@ window.GAME_CONFIG = {
    "care"
   ],
   "newsReport": true,
-  "drawScale": 1.5
+  "drawScale": 1
  },
  "rats": {
   "startLevel": 9,
@@ -17411,7 +17415,7 @@ window.GAME_CONFIG = {
    "build.terrain": "擴地後的新地塊會有小森林、小礦山、土丘、河流。森林、礦山、土丘不能走也不能蓋，要靠伐木／採礦／整地機器人慢慢採成建材，或用炸藥炸平再清理。",
    "build.onsen": "先放噴氣孔，再從旁邊拼溫泉池；越大越多動物來泡湯，還會結出硫磺。",
    "deco.trees": "種在草地上的裝飾樹。貓頭鷹巢箱附近要有樹，這些也算。",
-   "deco.fences": "柵欄圍住動物和狗；門讓機器人通過，動物和狗過不去。柵欄擋不住天敵。",
+   "deco.fences": "柵欄圍住動物和狗；門讓機器人通過，動物和狗過不去。圍好一整圈，天敵就進不來，但會弄壞柵欄：同一段壞 3 次就不見，壞掉時點一下就能修好。",
    "deco.scenery": "造景大多只是好看；「Lv 獎勵」的升到那一級會送。",
    "deco.boost": "範圍是以裝飾為中心的格子。加速和保濕同一格只取最高；儲水放在任何一座島都算，每種只算一次，不同種相加。",
    "deco.paths": "道路上不會長雜草，5 種都一樣；機器人和動物都能走。",
