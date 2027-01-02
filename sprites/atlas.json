@@ -4194,116 +4194,172 @@
       "sy": 0
     },
     "doll_sun_s_sway": {
-      "file": "sheet_doll_sun_l_sway.png",
+      "file": "sheet_doll_sun_s_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        50,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "doll_sun_m_sway": {
-      "file": "sheet_doll_sun_l_sway.png",
+      "file": "sheet_doll_sun_m_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "doll_sun_l_sway": {
       "file": "sheet_doll_sun_l_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
         48,
-        108
+        171,
+        238
       ],
       "sx": 0,
       "sy": 0
     },
     "doll_sun_spent": {
-      "file": "sheet_doll_sun_l_sway.png",
+      "file": "sheet_doll_sun_spent.png",
       "frames": 1,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 0,
       "loop": false,
       "anchor": [
-        48,
-        108
+        96,
+        216
       ],
-      "sx": 384,
-      "sy": 256
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        180,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
     },
     "doll_rain_s_sway": {
-      "file": "sheet_doll_rain_l_sway.png",
+      "file": "sheet_doll_rain_s_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        50,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "doll_rain_m_sway": {
-      "file": "sheet_doll_rain_l_sway.png",
+      "file": "sheet_doll_rain_m_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "doll_rain_l_sway": {
       "file": "sheet_doll_rain_l_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
         48,
-        108
+        170,
+        238
       ],
       "sx": 0,
       "sy": 0
     },
     "doll_rain_spent": {
-      "file": "sheet_doll_rain_l_sway.png",
+      "file": "sheet_doll_rain_spent.png",
       "frames": 1,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 0,
       "loop": false,
       "anchor": [
-        48,
-        108
+        96,
+        216
       ],
-      "sx": 384,
-      "sy": 256
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        180,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
     },
     "ui_water_tower": {
       "file": "ui_water_tower.png",
@@ -4344,25 +4400,37 @@
     "ui_doll_sun": {
       "file": "ui_doll_sun.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
         0,
         0
+      ],
+      "trim": [
+        19,
+        2,
+        108,
+        126
       ]
     },
     "ui_doll_rain": {
       "file": "ui_doll_rain.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
         0,
         0
+      ],
+      "trim": [
+        24,
+        2,
+        104,
+        126
       ]
     },
     "building_drone_pad_idle": {
@@ -7782,71 +7850,105 @@
       "sy": 0
     },
     "doll_snow_s_sway": {
-      "file": "sheet_doll_snow_l_sway.png",
+      "file": "sheet_doll_snow_s_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 256
+      "sy": 0
     },
     "doll_snow_m_sway": {
-      "file": "sheet_doll_snow_l_sway.png",
+      "file": "sheet_doll_snow_m_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
       ],
       "sx": 0,
-      "sy": 128
+      "sy": 0
     },
     "doll_snow_l_sway": {
       "file": "sheet_doll_snow_l_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
         48,
-        108
+        173,
+        238
       ],
       "sx": 0,
       "sy": 0
     },
     "doll_snow_spent": {
-      "file": "sheet_doll_snow_l_sway.png",
+      "file": "sheet_doll_rain_spent.png",
       "frames": 1,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 0,
       "loop": false,
       "anchor": [
-        48,
-        108
+        96,
+        216
       ],
-      "sx": 384,
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        182,
+        238
+      ],
+      "sx": 0,
       "sy": 256
     },
     "ui_doll_snow": {
       "file": "ui_doll_snow.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
         0,
         0
+      ],
+      "trim": [
+        17,
+        2,
+        111,
+        126
       ]
     },
     "building_drone_pad_x2": {
@@ -38522,127 +38624,105 @@
       ]
     },
     "doll_thunder_s_sway": {
-      "file": "sheet_doll_thunder_l_sway.png",
+      "file": "sheet_doll_thunder_s_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
-        48,
-        108
+        96,
+        216
       ],
-      "sx": 0,
-      "sy": 256
-    },
-    "snow_doll_thunder_s_sway": {
-      "file": "sheet_snow_doll_thunder_l_sway.png",
-      "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        48,
-        108
-      ],
-      "sx": 0,
-      "sy": 256
-    },
-    "doll_thunder_m_sway": {
-      "file": "sheet_doll_thunder_l_sway.png",
-      "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        48,
-        108
-      ],
-      "sx": 0,
-      "sy": 128
-    },
-    "snow_doll_thunder_m_sway": {
-      "file": "sheet_snow_doll_thunder_l_sway.png",
-      "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        48,
-        108
-      ],
-      "sx": 0,
-      "sy": 128
-    },
-    "doll_thunder_l_sway": {
-      "file": "sheet_doll_thunder_l_sway.png",
-      "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
-      "fps": 3,
-      "loop": true,
-      "anchor": [
-        48,
-        108
+      "scale": 4,
+      "trim": [
+        11,
+        50,
+        170,
+        238
       ],
       "sx": 0,
       "sy": 0
     },
-    "snow_doll_thunder_l_sway": {
-      "file": "sheet_snow_doll_thunder_l_sway.png",
+    "doll_thunder_m_sway": {
+      "file": "sheet_doll_thunder_m_sway.png",
       "frames": 4,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 3,
       "loop": true,
       "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        176,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_thunder_l_sway": {
+      "file": "sheet_doll_thunder_l_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
         48,
-        108
+        174,
+        238
       ],
       "sx": 0,
       "sy": 0
     },
     "doll_thunder_spent": {
-      "file": "sheet_doll_thunder_l_sway.png",
+      "file": "sheet_doll_sun_spent.png",
       "frames": 1,
-      "frameWidth": 96,
-      "frameHeight": 128,
+      "frameWidth": 192,
+      "frameHeight": 256,
       "fps": 0,
       "loop": false,
       "anchor": [
-        48,
-        108
+        96,
+        216
       ],
-      "sx": 384,
-      "sy": 256
-    },
-    "snow_doll_thunder_spent": {
-      "file": "sheet_snow_doll_thunder_l_sway.png",
-      "frames": 1,
-      "frameWidth": 96,
-      "frameHeight": 128,
-      "fps": 0,
-      "loop": false,
-      "anchor": [
-        48,
-        108
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        181,
+        238
       ],
-      "sx": 384,
+      "sx": 0,
       "sy": 256
     },
     "ui_doll_thunder": {
       "file": "ui_doll_thunder.png",
       "frames": 1,
-      "frameWidth": 64,
-      "frameHeight": 64,
+      "frameWidth": 128,
+      "frameHeight": 128,
       "fps": 0,
       "loop": false,
       "anchor": [
-        32,
-        22
+        0,
+        0
+      ],
+      "trim": [
+        16,
+        2,
+        112,
+        126
       ]
     },
     "fx_lightning": {
@@ -118757,6 +118837,1101 @@
       "anchor": [
         84,
         96
+      ]
+    },
+    "ui_bk_animal_size": {
+      "file": "ui_bk_animal_size.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_defense": {
+      "file": "ui_bk_defense.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_description": {
+      "file": "ui_bk_description.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_experience": {
+      "file": "ui_bk_experience.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_fox": {
+      "file": "ui_bk_fox.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_growth": {
+      "file": "ui_bk_growth.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_guard_range": {
+      "file": "ui_bk_guard_range.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_harvest": {
+      "file": "ui_bk_harvest.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_other": {
+      "file": "ui_bk_other.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_personality": {
+      "file": "ui_bk_personality.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_price": {
+      "file": "ui_bk_price.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_probability": {
+      "file": "ui_bk_probability.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_profit": {
+      "file": "ui_bk_profit.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_profit_per_hour": {
+      "file": "ui_bk_profit_per_hour.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_quantity_limit": {
+      "file": "ui_bk_quantity_limit.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_result": {
+      "file": "ui_bk_result.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_seed": {
+      "file": "ui_bk_seed.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_specialty": {
+      "file": "ui_bk_specialty.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_start": {
+      "file": "ui_bk_start.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_target": {
+      "file": "ui_bk_target.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_time": {
+      "file": "ui_bk_time.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_water_usage": {
+      "file": "ui_bk_water_usage.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_watering_count": {
+      "file": "ui_bk_watering_count.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_weasel": {
+      "file": "ui_bk_weasel.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_wet_duration": {
+      "file": "ui_bk_wet_duration.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_wolf": {
+      "file": "ui_bk_wolf.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_blossom": {
+      "file": "ui_bk_blossom.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_butterfly": {
+      "file": "ui_bk_butterfly.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_cycle": {
+      "file": "ui_bk_cycle.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_egg": {
+      "file": "ui_bk_egg.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_feed_bowl": {
+      "file": "ui_bk_feed_bowl.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_honey": {
+      "file": "ui_bk_honey.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_organic": {
+      "file": "ui_bk_organic.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_type_tag": {
+      "file": "ui_bk_type_tag.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_warehouse": {
+      "file": "ui_bk_warehouse.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_bk_wood": {
+      "file": "ui_bk_wood.png",
+      "frames": 1,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_tab_timber": {
+      "file": "ui_tab_timber.png",
+      "frames": 1,
+      "frameWidth": 142,
+      "frameHeight": 142,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "doll_quake_m_sway": {
+      "file": "sheet_doll_quake_m_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_quake_spent": {
+      "file": "sheet_doll_meteor_spent.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        182,
+        238
+      ],
+      "sx": 0,
+      "sy": 256
+    },
+    "ui_doll_quake": {
+      "file": "ui_doll_quake.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        19,
+        2,
+        109,
+        126
+      ]
+    },
+    "doll_meteor_m_sway": {
+      "file": "sheet_doll_meteor_m_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_meteor_spent": {
+      "file": "sheet_doll_meteor_spent.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        179,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "ui_doll_meteor": {
+      "file": "ui_doll_meteor.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        13,
+        2,
+        115,
+        126
+      ]
+    },
+    "doll_quake_s_sway": {
+      "file": "sheet_doll_quake_s_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        49,
+        170,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_quake_l_sway": {
+      "file": "sheet_doll_quake_l_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        48,
+        176,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_meteor_s_sway": {
+      "file": "sheet_doll_meteor_s_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        50,
+        170,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "doll_meteor_l_sway": {
+      "file": "sheet_doll_meteor_l_sway.png",
+      "frames": 4,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 3,
+      "loop": true,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "trim": [
+        11,
+        48,
+        172,
+        238
+      ],
+      "sx": 0,
+      "sy": 0
+    },
+    "snow_doll_stand": {
+      "file": "sheet_snow_doll_stand.png",
+      "frames": 1,
+      "frameWidth": 192,
+      "frameHeight": 256,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        96,
+        216
+      ],
+      "scale": 4,
+      "sx": 0,
+      "sy": 0
+    },
+    "ui_doll_sun_s": {
+      "file": "ui_doll_sun_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        24,
+        2,
+        104,
+        126
+      ]
+    },
+    "ui_doll_sun_m": {
+      "file": "ui_doll_sun_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        19,
+        2,
+        108,
+        126
+      ]
+    },
+    "ui_doll_sun_l": {
+      "file": "ui_doll_sun_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        20,
+        2,
+        108,
+        126
+      ]
+    },
+    "ui_doll_sun_spent": {
+      "file": "ui_doll_sun_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        24,
+        2,
+        104,
+        126
+      ]
+    },
+    "ui_doll_rain_s": {
+      "file": "ui_doll_rain_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        25,
+        2,
+        103,
+        126
+      ]
+    },
+    "ui_doll_rain_m": {
+      "file": "ui_doll_rain_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        24,
+        2,
+        104,
+        126
+      ]
+    },
+    "ui_doll_rain_l": {
+      "file": "ui_doll_rain_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        20,
+        2,
+        108,
+        126
+      ]
+    },
+    "ui_doll_rain_spent": {
+      "file": "ui_doll_rain_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        25,
+        2,
+        103,
+        126
+      ]
+    },
+    "ui_doll_snow_s": {
+      "file": "ui_doll_snow_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_snow_m": {
+      "file": "ui_doll_snow_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        17,
+        2,
+        111,
+        126
+      ]
+    },
+    "ui_doll_snow_l": {
+      "file": "ui_doll_snow_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        17,
+        2,
+        110,
+        126
+      ]
+    },
+    "ui_doll_snow_spent": {
+      "file": "ui_doll_snow_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_thunder_s": {
+      "file": "ui_doll_thunder_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        21,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_thunder_m": {
+      "file": "ui_doll_thunder_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        16,
+        2,
+        112,
+        126
+      ]
+    },
+    "ui_doll_thunder_l": {
+      "file": "ui_doll_thunder_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        16,
+        2,
+        112,
+        126
+      ]
+    },
+    "ui_doll_thunder_spent": {
+      "file": "ui_doll_thunder_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        21,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_quake_s": {
+      "file": "ui_doll_quake_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_quake_m": {
+      "file": "ui_doll_quake_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        19,
+        2,
+        109,
+        126
+      ]
+    },
+    "ui_doll_quake_l": {
+      "file": "ui_doll_quake_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        14,
+        2,
+        113,
+        126
+      ]
+    },
+    "ui_doll_quake_spent": {
+      "file": "ui_doll_quake_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_meteor_s": {
+      "file": "ui_doll_meteor_s.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
+      ]
+    },
+    "ui_doll_meteor_m": {
+      "file": "ui_doll_meteor_m.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        13,
+        2,
+        115,
+        126
+      ]
+    },
+    "ui_doll_meteor_l": {
+      "file": "ui_doll_meteor_l.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        18,
+        2,
+        109,
+        126
+      ]
+    },
+    "ui_doll_meteor_spent": {
+      "file": "ui_doll_meteor_spent.png",
+      "frames": 1,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ],
+      "trim": [
+        22,
+        2,
+        106,
+        126
       ]
     }
   }

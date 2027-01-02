@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.80.5",
+  "configVersion": "2.80.6",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -2722,7 +2722,9 @@
     "dog_beagle",
     "cat_tabby",
     "block:6",
-    "egg_duck"
+    "egg_duck",
+    "doll_quake",
+    "doll_meteor"
    ],
    "animalCap": 16,
    "fishPoolTileCap": 16,
@@ -6262,6 +6264,74 @@
      "flash": true
     },
     "note": "v2.40：補水同雨天娃娃；充電＝放下時全部電池合計容量 × charge，在娃娃時間內隨每道雷慢慢充進電池（免費、不算電費、滿了就浪費）；中途收回就停，下次放出來接著充。沒有電池也照樣打雷下雨，只是不充電"
+   },
+   "quake": {
+    "name": "地震娃娃",
+    "unlockLevel": 10,
+    "once": true,
+    "sizes": [
+     "s",
+     "m",
+     "l"
+    ],
+    "coal": {
+     "s": 500,
+     "m": 1000,
+     "l": 2000
+    },
+    "cooldownDays": 3,
+    "showSeconds": 5,
+    "usableWhen": "needSeam",
+    "short": {
+     "notMain": "主島才能用",
+     "falling": "隕石落下中",
+     "noIsland": "還沒有小島",
+     "hasSeam": "煤還沒採完",
+     "small": "小島還太小"
+    },
+    "effect": "islandQuake",
+    "texts": {
+     "notMain": "隕石小島在主島旁邊，地震娃娃要回主島才能用",
+     "falling": "隕石還沒落完，等一下再用",
+     "noIsland": "還沒有隕石小島，等第一顆隕石落下來再用",
+     "hasSeam": "隕石小島上還有沒採完的煤，採完再用",
+     "small": "隕石小島還太小，再落一顆隕石、長到 8×8 才有地方露出煤層"
+    },
+    "note": "v2.80.6：只震隕石小島，一定露出一塊煤層（coal＝每級的蘊藏量，10 單位＝1 份），主島不受影響。once＝一次性：放下去馬上發動、變裝飾，不佔 maxActive；sizes＝賣哪幾級；cooldownDays＝隔幾天才能再用，三級共用"
+   },
+   "meteor": {
+    "name": "天災娃娃",
+    "unlockLevel": 10,
+    "once": true,
+    "sizes": [
+     "s",
+     "m",
+     "l"
+    ],
+    "ore": {
+     "s": 3000,
+     "m": 6000,
+     "l": 9000
+    },
+    "cooldownDays": 7,
+    "showSeconds": 5,
+    "usableWhen": "needOre",
+    "short": {
+     "notMain": "主島才能用",
+     "falling": "隕石落下中",
+     "noBlocks": "主島沒開完",
+     "full": "礦還很多",
+     "noRoom": "沒地方落下"
+    },
+    "effect": "callMeteor",
+    "texts": {
+     "notMain": "隕石小島在主島旁邊，天災娃娃要回主島才能用",
+     "falling": "已經有隕石要落下來了，先看完再用",
+     "noBlocks": "主島 4 塊地都開完，才會有隕石",
+     "full": "隕石小島上的礦還很多",
+     "noRoom": "主島旁邊沒有隕石能落的地方"
+    },
+    "note": "v2.80.6：落下 1 顆隕石，碎塊、礦坑跟自然的一樣，但只補礦、不露出煤層（煤歸地震娃娃）；ore＝最多補多少礦（10 單位＝1 份）；另外記次數，不影響每月自然的隕石"
    }
   },
   "sizes": {
@@ -6298,6 +6368,16 @@
     "s": 90,
     "m": 280,
     "l": 480
+   },
+   "quake": {
+    "s": 300,
+    "m": 500,
+    "l": 900
+   },
+   "meteor": {
+    "s": 1800,
+    "m": 3000,
+    "l": 4500
    }
   },
   "rules": {
@@ -8817,6 +8897,7 @@
   }
  },
  "ui": {
+  "headBoxChars": 40,
   "trayWheelScroll": true,
   "trayHideScrollbar": true,
   "trayEdgeArrows": true,
@@ -8947,7 +9028,7 @@
     {
      "id": "timber",
      "label": "木材樹",
-     "icon": "ui_mat_wood",
+     "icon": "ui_tab_timber",
      "ids": [
       "timber_birch",
       "timber_pine",
@@ -9557,25 +9638,19 @@
    "mobile": "floating drawer from the left; button shows the current category",
    "icon": "ui_pg_book_icon",
    "headers": {
-    "crops": "bookbg_crops",
-    "trees": "bookbg_trees",
-    "animals": "bookbg_animals",
+    "default": "bookbg_crops",
+    "seed": "bookbg_crops",
+    "seed.trees": "bookbg_trees",
+    "seed.timber": "bookbg_trees",
+    "animal": "bookbg_animals",
     "fish": "bookbg_fish",
-    "machines": "bookbg_devices",
-    "devices": "bookbg_devices",
+    "insect": "bookbg_animals",
+    "build": "bookbg_devices",
+    "build.terrain": "bookbg_crops",
     "bills": "bookbg_devices",
     "auto": "bookbg_devices",
-    "default": "bookbg_crops",
-    "flowers": "bookbg_crops",
-    "pets": "bookbg_animals",
-    "birds": "bookbg_animals",
-    "insects": "bookbg_animals",
     "preds": "bookbg_animals",
-    "buildings": "bookbg_devices",
-    "terrain": "bookbg_crops",
-    "bugs261": "bookbg_animals",
-    "owls262": "bookbg_animals",
-    "frogs263": "bookbg_animals"
+    "whale272": "bookbg_animals"
    }
   },
   "tools": {
@@ -11282,6 +11357,7 @@
   "joinNeighbours": true
  },
  "trash": {
+  "rush": {"cost": 200, "soonMinutes": 30, "note": "v2.80.6 垃圾車加急：付 cost 叫垃圾車現在來，一天一次；每天那趟 soonMinutes 分鐘內就要來的時候不能叫；倒垃圾的費用照平常另外算"},
   "sources": {
    "houseDailyGeneralBags": 1,
    "houseDailyRecycleBags": 0.5,
@@ -11327,6 +11403,7 @@
    "stayMinutes": 15,
    "maxExtraWaitMinutes": 15,
    "flyMinutes": 1,
+   "showSpareMinutes": 4,
    "overdueAfterMinutes": 10,
    "arriveSeconds": 15,
    "besideOffsets": [
@@ -16961,179 +17038,343 @@
   "note": "v2.51（規則文件「v2.51 地形第 5 段：炸藥＋清理」）；清理工具由 g96 程式接到 ui.toolGroups.tidy 後面，設定檔不放"
  },
  "book252": {
-  "note": "圖鑑分頁順序、分組、分頁小圖示（現有圖）；key 是 openBook 的分頁代號",
-  "groups": {
-   "grow": "種植",
-   "animal": "動物",
-   "build": "物品與建設",
-   "ops": "營運",
-   "misc": "其他"
-  },
-  "tabs": [
-   [
-    "crops",
-    "田作物",
-    "ui_tab_crops",
-    "grow"
+  "note": "圖鑑左邊（v2.80.6）：groups＝第一層，有 menu 的第二層直接讀 ui.trayTabs 那個工具的分頁，沒有的寫在 tabs；分頁代號＝「組.分頁」，plain 的那組直接用分頁 id。first＝打開圖鑑先看哪一頁；extra＝選單沒有、圖鑑要多列的；listTabs＝「查資料」裡要有搜尋、排序、資訊卡的（選單的分頁一定有）；use＝用途說明；rowIcons＝資訊卡每個項目的小圖；rowStrong＝標藍字的項目",
+  "groups": [
+   {
+    "id": "seed",
+    "label": "播種",
+    "menu": "seed"
+   },
+   {
+    "id": "animal",
+    "label": "動物",
+    "menu": "animal"
+   },
+   {
+    "id": "fish",
+    "label": "魚",
+    "menu": "fish"
+   },
+   {
+    "id": "insect",
+    "label": "昆蟲",
+    "menu": "insect"
+   },
+   {
+    "id": "build",
+    "label": "建設",
+    "menu": "build"
+   },
+   {
+    "id": "deco",
+    "label": "裝飾",
+    "menu": "deco"
+   },
+   {
+    "id": "care",
+    "label": "開墾與照顧",
+    "tabs": [
+     {
+      "id": "field",
+      "label": "田和林地",
+      "icon": "ui_tool_plow",
+      "ids": [
+       "soil",
+       "grove"
+      ]
+     },
+     {
+      "id": "care",
+      "label": "照顧",
+      "icon": "ui_tool_care",
+      "ids": [
+       "catch",
+       "chem",
+       "org",
+       "pesticide"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "info",
+    "label": "查資料",
+    "plain": true,
+    "tabs": [
+     {
+      "id": "items",
+      "label": "物品",
+      "icon": "ui_hd_st_produce"
+     },
+     {
+      "id": "feeds",
+      "label": "飼料",
+      "icon": "ui_hd_mc_corn_cake_machine"
+     },
+     {
+      "id": "preds",
+      "label": "天敵與害獸",
+      "icon": "ui_pred_fox"
+     },
+     {
+      "id": "whale272",
+      "label": "天鯨",
+      "icon": "ui_bone_skull"
+     },
+     {
+      "id": "auto",
+      "label": "自動化",
+      "icon": "ui_hd_auto"
+     },
+     {
+      "id": "bills",
+      "label": "水電費",
+      "icon": "ui_hd_bill"
+     },
+     {
+      "id": "levels",
+      "label": "等級",
+      "icon": "ui_hd_level"
+     },
+     {
+      "id": "expand",
+      "label": "擴地",
+      "icon": "ui_mn_expand"
+     },
+     {
+      "id": "weather",
+      "label": "天氣",
+      "icon": "ui_hd_forecast"
+     },
+     {
+      "id": "rules",
+      "label": "規則",
+      "icon": "ui_tool_book"
+     },
+     {
+      "id": "plan",
+      "label": "離開多久",
+      "icon": "ui_hd_checkin"
+     }
+    ]
+   }
+  ],
+  "first": "seed.crops",
+  "extra": {
+   "seed.facility": [
+    "boost_greenhouse"
    ],
-   [
-    "trees",
-    "果樹",
-    "ui_tab_trees",
-    "grow"
+   "animal.facility": [
+    "boost_animal"
    ],
-   [
-    "flowers",
-    "花苗",
-    "ui_tab_flowers",
-    "grow"
+   "animal.pet_dog": [
+    "boost_pet_dog"
    ],
-   [
-    "grove279",
-    "林地",
-    "ui_timber_birch",
-    "grow"
+   "animal.pet_cat": [
+    "boost_pet_cat"
    ],
-   [
-    "animals",
-    "動物",
-    "ui_tab_livestock",
-    "animal"
+   "fish.facility": [
+    "boost_pool"
    ],
-   [
-    "pets",
-    "寵物",
-    "ui_tab_pet_dog",
-    "animal"
+   "build.rail": [
+    "rail_cart",
+    "bridge_steel",
+    "ore194"
    ],
-   [
-    "birds",
-    "寵物鳥",
-    "ui_tab_pet_bird",
-    "animal"
-   ],
-   [
-    "owls262",
-    "貓頭鷹",
-    "ui_tab_owl",
-    "animal"
-   ],
-   [
-    "frogs263",
-    "青蛙",
-    "ui_tab_frog",
-    "animal"
-   ],
-   [
-    "insects",
-    "昆蟲",
-    "ui_tab_insects",
-    "animal"
-   ],
-   [
-    "bugs261",
-    "昆蟲收集",
-    "ui_tab_beetles",
-    "animal"
-   ],
-   [
-    "fish",
-    "魚池",
-    "ui_tab_fish",
-    "animal"
-   ],
-   [
-    "preds",
-    "天敵與害獸",
-    "ui_pred_fox",
-    "animal"
-   ],
-   [
-    "items",
-    "物品",
-    "ui_hd_st_produce",
-    "build"
-   ],
-   [
-    "machines",
-    "機器與飼料",
-    "ui_hd_mc_corn_cake_machine",
-    "build"
-   ],
-   [
-    "decos",
-    "裝飾",
-    "ui_tab_scenery",
-    "build"
-   ],
-   [
-    "devices",
-    "設備",
-    "ui_hd_lamp",
-    "build"
-   ],
-   [
-    "buildings",
-    "建築",
-    "ui_tab_buildings",
-    "build"
-   ],
-   [
-    "terrain",
-    "地形",
-    "ui_hd_terrain",
-    "build"
-   ],
-   [
-    "bills",
-    "水電費",
-    "ui_hd_bill",
-    "ops"
-   ],
-   [
-    "auto",
-    "自動化",
-    "ui_hd_auto",
-    "ops"
-   ],
-   [
-    "levels",
-    "等級",
-    "ui_hd_level",
-    "misc"
-   ],
-   [
-    "expand",
-    "擴地",
-    "ui_shed",
-    "misc"
-   ],
-   [
-    "weather",
-    "天氣",
-    "ui_hd_forecast",
-    "misc"
-   ],
-   [
-    "rules",
-    "規則",
-    "ui_tool_book",
-    "misc"
-   ],
-   [
-    "plan",
-    "離開多久",
-    "ui_hd_checkin",
-    "misc"
+   "build.terrain": [
+    "clear"
    ]
+  },
+  "use": {
+   "portal": "放在島上，軌道接到門的一邊；跟別座島的傳送門配對，運輸列車從這裡來回",
+   "shelf269": "主島以外的島，收成先放這裡，等運輸列車載回主島；滿了那座島就不能再採收",
+   "ore194": "主島以外的島，放上去的建材才會被運輸列車載回主島",
+   "shop": "點店舖進去買飼料、炸藥等東西",
+   "mushroom_room": "放菇菇包種菇，不怕天氣、晚上照長",
+   "onsen_vent": "溫泉的源頭，一座農場一個；先放它才能拼溫泉池",
+   "onsen": "要跟噴氣孔連在一起，一格一格拼大",
+   "stone_lantern": "晚上會亮；溫泉拼到 9 格開放",
+   "onsen_bucket": "放在溫泉旁邊；溫泉拼到 9 格開放"
+  },
+  "rowIcons": {
+   "growth": [
+    "生長",
+    "成長",
+    "長好",
+    "樹苗",
+    "種什麼"
+   ],
+   "seed": [
+    "種子"
+   ],
+   "harvest": [
+    "每格收",
+    "產物／出貨",
+    "每次收成"
+   ],
+   "price": [
+    "價格",
+    "售價",
+    "正常批發價",
+    "新手溢價收購",
+    "售價／個",
+    "售價／格",
+    "花苗價",
+    "蜜價",
+    "幼畜",
+    "魚苗／格",
+    "商店價",
+    "賣價",
+    "價格（小／中／大）",
+    "標本",
+    "開墾一格"
+   ],
+   "profit": [
+    "每格淨利",
+    "每輪淨利",
+    "淨利／格",
+    "一生淨利",
+    "一生蜜值"
+   ],
+   "profit_per_hour": [
+    "淨利／小時",
+    "每小時"
+   ],
+   "experience": [
+    "經驗",
+    "經驗／格",
+    "稀有度"
+   ],
+   "specialty": [
+    "專長",
+    "效果"
+   ],
+   "water_usage": [
+    "耗水倍率"
+   ],
+   "wet_duration": [
+    "全濕可撐"
+   ],
+   "watering_count": [
+    "澆滿次數"
+   ],
+   "time": [
+    "首次結果",
+    "週期",
+    "時間",
+    "什麼時候能用",
+    "壽命",
+    "抓鼠速度",
+    "抓一棵樹的蟲"
+   ],
+   "start": [
+    "開始"
+   ],
+   "personality": [
+    "個性"
+   ],
+   "animal_size": [
+    "體型"
+   ],
+   "weasel": [
+    "黃鼠狼"
+   ],
+   "fox": [
+    "狐狸"
+   ],
+   "wolf": [
+    "野狼"
+   ],
+   "guard_range": [
+    "範圍",
+    "守護範圍",
+    "巡邏範圍"
+   ],
+   "quantity_limit": [
+    "數量上限",
+    "階段"
+   ],
+   "description": [
+    "說明",
+    "自己做"
+   ],
+   "other": [
+    "其他"
+   ],
+   "result": [
+    "得手後",
+    "撿過",
+    "標本做了"
+   ],
+   "target": [
+    "目標"
+   ],
+   "defense": [
+    "怎麼防"
+   ],
+   "probability": [
+    "出現機率"
+   ],
+   "cycle": [
+    "之後每",
+    "再開花",
+    "可採次數",
+    "回本",
+    "採完後"
+   ],
+   "feed_bowl": [
+    "飼料",
+    "每階段吃",
+    "每輪吃",
+    "魚飼料／格"
+   ],
+   "warehouse": [
+    "倉庫",
+    "倉庫裡"
+   ],
+   "blossom": [
+    "開花",
+    "寄主植物"
+   ],
+   "honey": [
+    "每次花蜜",
+    "一生產蜜",
+    "蜂蜜"
+   ],
+   "butterfly": [
+    "會來的蝴蝶"
+   ],
+   "egg": [
+    "卵"
+   ],
+   "type_tag": [
+    "類型",
+    "類別",
+    "可出售"
+   ],
+   "organic": [
+    "有機"
+   ],
+   "wood": [
+    "木材"
+   ]
+  },
+  "rowStrong": [
+   "淨利／小時",
+   "每小時",
+   "全濕可撐",
+   "一生淨利",
+   "一生蜜值",
+   "淨利／格",
+   "效果",
+   "範圍",
+   "守護範圍",
+   "巡邏範圍"
   ],
   "listTabs": [
-   "grove279",
-   "birds",
-   "insects",
-   "preds",
-   "buildings",
-   "terrain"
+   "items",
+   "feeds",
+   "preds"
   ],
   "catNames": {
    "crop": "作物",
@@ -17150,13 +17391,35 @@
    "factoryGood": "加工品"
   },
   "intro": {
-   "birds": "寵物鳥住在鳥屋，白天飛到範圍內的果樹抓蟲，晚上和下雨時待在鳥屋。鳥吃鳥飼料，倉庫有就自己吃。",
-   "insects": "蜜蜂和熊蜂住在蜂箱，採範圍內的花產蜂蜜、幫作物授粉；蝴蝶在寄主植物上產卵，長大後幫附近的作物長快一點，撿起來可以做標本。",
+   "seed.facility": "幫助作物生長的設施。生長燈晚上或陰天把範圍內作物的生長速度補回 100%；預設先用電池、再用市電（可在水電面板改）。",
+   "seed.trees": "果樹種在草地上，種一次可以一直收，不會枯死；乾的時候結果速度減半。",
+   "seed.bfgarden": "蝴蝶只在自己的寄主植物上產卵。種在草地上，等野生蝴蝶來產卵，也可以用「昆蟲」買卵放上去。",
+   "animal.facility": "柵欄圍住動物和狗；狗屋、貓跳台、鳥屋、巢箱是寵物住的地方。",
+   "fish.facility": "魚池以格為單位蓋，相鄰的會連成一個大魚池。",
+   "fish.fish": "點魚池的空格放魚苗，一格一種；魚吃魚飼料，收成的魚進農產倉庫。下表是每格的數字。",
+   "fish.river260": "河裡撈的，不用買魚苗：撈到的幼體在選單「河鮮」，點魚池的空格放進去養大。下表是每格的數字。",
+   "insect.facility": "蜜蜂、熊蜂住在蜂箱，甲蟲養在飼育箱。",
+   "insect.bees": "蜜蜂和熊蜂住在蜂箱，採範圍內的花產蜂蜜、幫作物授粉。",
+   "insect.butterflies": "在寄主植物上放卵（或野生產卵），經過幼蟲、蛹變成蝴蝶，幫附近的作物長快一點；用「收成」撿起來記進蝴蝶圖鑑，翅膀完整的做成標本放倉庫。",
+   "build.robots": "機器人的基座：停機、充電。基座大多可以收回倉庫或搬移。",
+   "build.process": "機器蓋在草地上，點一下投入原料。",
+   "build.grow": "幫助作物生長的設備。燈晚上或陰天把範圍內作物的生長速度補回 100%。",
+   "build.water": "存水、發電、存電。預設先用電池、再用市電（可在水電面板改）。",
+   "build.env": "垃圾站放垃圾，垃圾車來收的時候停在島邊的停車場。",
+   "build.rail": "鐵道載建材，也載副島的收成回主島。軌道從建材小屋接到採集點，列車才跑得起來。",
+   "build.terrain": "擴地後的新地塊會有小森林、小礦山、土丘、河流。森林、礦山、土丘不能走也不能蓋，要靠伐木／採礦／整地機器人慢慢採成建材，或用炸藥炸平再清理。",
+   "build.onsen": "先放噴氣孔，再從旁邊拼溫泉池；越大越多動物來泡湯，還會結出硫磺。",
+   "deco.trees": "種在草地上的裝飾樹。貓頭鷹巢箱附近要有樹，這些也算。",
+   "deco.fences": "柵欄圍住動物和狗；門讓機器人通過，動物和狗過不去。柵欄擋不住天敵。",
+   "deco.scenery": "造景大多只是好看；「Lv 獎勵」的升到那一級會送。",
+   "deco.boost": "範圍是以裝飾為中心的格子。加速和保濕同一格只取最高；儲水放在任何一座島都算，每種只算一次，不同種相加。",
+   "deco.paths": "道路上不會長雜草，5 種都一樣；機器人和動物都能走。",
+   "deco.buildings": "路燈會耗電，照到的作物晚上照常生長；長椅是裝飾，再點一下可以轉向。倉庫、農舍、水塔一開始就有，大多可以收回倉庫或搬移。",
+   "deco.dolls": "天氣娃娃放在草地上，點一下就照效果改變天氣，用完會留下空殼。",
+   "care.care": "用「照顧」工具點作物或果樹。一次種植只能施一種肥。",
+   "feeds": "動物、寵物和魚吃的。倉庫裡有就先吃倉庫的；自己做比買便宜。",
    "preds": "天敵晚上（野狼陰雨天也會）摸進農場，老鼠一整天都會來。點牠幾下可以趕走；狗會趕天敵、貓會抓老鼠，有些寵物鳥也幫得上忙。",
-   "buildings": "建築用「建設」工具蓋，大多可以收回倉庫或搬移。",
-   "terrain": "擴地後的新地塊會有小森林、小礦山、土丘、河流。森林、礦山、土丘不能走也不能蓋，要靠伐木／採礦／整地機器人慢慢採成建材，或用炸藥炸平再清理。",
-   "auto": "機器人和無人機都住在自己的基座，工作一段時間要回去充電；可以買（初／中／高級）或租用（不用充電、不用基座，時間到就離開）。",
-   "dolls": "天氣娃娃放在草地上，點一下就照效果改變天氣，用完會留下空殼。"
+   "auto": "機器人和無人機都住在自己的基座，工作一段時間要回去充電；可以買（初／中／高級）或租用（不用充電、不用基座，時間到就離開）。"
   },
   "when": {
    "night": "晚上",
@@ -17166,12 +17429,16 @@
   "usableWhen": {
    "rainingOrCloudyNow": "下雨或陰天時",
    "notRainingNow": "沒下雨時",
-   "notSnowingNow": "沒下雪時"
+   "notSnowingNow": "沒下雪時",
+   "needSeam": "隕石小島 8×8 以上，而且沒有還沒採完的煤",
+   "needOre": "主島 4 塊地都開完，而且小島的礦不到一個坑（900 份）"
   },
   "effects": {
    "clearSky": "變晴天（晚上只是停雨）",
    "rain": "下雨：田全濕、枯萎的救回來、水塔免費補水",
-   "snow": "下雪（任何氣候都可以，白天晚上都行）"
+   "snow": "下雪（任何氣候都可以，白天晚上都行）",
+   "islandQuake": "只震隕石小島，一定露出一塊煤層：小 50 份、中 100 份、大 200 份；主島不受影響",
+   "callMeteor": "落下 1 顆隕石，碎塊 12 塊；最多補礦：小 300 份、中 600 份、大 900 份；只補礦，煤要用地震娃娃"
   }
  },
  "animals_note258": "v2.58：新增 egg_duck／meat_rabbit／mallard／angora_rabbit／alpaca／ostrich；trait258 是特性（rainFast、litter、pestEater、winterExtra、guard、bonusItem），面板「特性」列顯示 name＋text",
@@ -21135,4 +21402,4 @@
    "body": "木材不怕用完了：用「開墾 → 林地」把草地變成林地，再到「播種 → 木材樹」種白樺、松樹、闊葉樹，長好就能砍。剷除結過果的果樹也會得到木材。"
   }
  }
-}
+}
