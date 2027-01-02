@@ -73641,6 +73641,54 @@ window.GAME_ATLAS = {
         0
       ]
     },
+    "ui_hd_barn": {
+      "file": "ui_hd_barn.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_barn11": {
+      "file": "ui_hd_barn11.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_barn12x": {
+      "file": "ui_hd_barn12x.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
+    "ui_hd_barn12y": {
+      "file": "ui_hd_barn12y.png",
+      "frames": 1,
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "fps": 0,
+      "loop": false,
+      "anchor": [
+        0,
+        0
+      ]
+    },
     "snow_building_barn11_empty": {
       "file": "sheet_snow_building_barn11_empty.png",
       "frames": 1,

@@ -2,7 +2,7 @@
 window.GAME_CONFIG = {
  "meta": {
   "name": "浮島農場",
-  "configVersion": "2.80.4",
+  "configVersion": "2.80.5",
   "saveFormatVersion": 1,
   "units": {
    "time": "seconds",
@@ -9941,6 +9941,12 @@ window.GAME_CONFIG = {
    "note": "iPhone 加到主畫面時（navigator.standalone）：頁面高度跟著實際視窗、旋轉／回到前景後捲回頂端，HUD 往下讓出動態島與狀態列"
   },
   "menuTitle": "我的浮島農場",
+  "moreMenu": [
+   ["store", "shop", "fac270q", "book", "expand"],
+   ["auto", "bills", "fc", "news", "week2671"],
+   ["ck50", "mc268", "ach", "mail", "help"],
+   ["slots", "save", "settings", "update57", "reload255"]
+  ],
   "cropGroups": {
    "groups": [
     {
@@ -16984,6 +16990,12 @@ window.GAME_CONFIG = {
     "grow"
    ],
    [
+    "grove279",
+    "林地",
+    "ui_timber_birch",
+    "grow"
+   ],
+   [
     "animals",
     "動物",
     "ui_tab_livestock",
@@ -17117,6 +17129,7 @@ window.GAME_CONFIG = {
    ]
   ],
   "listTabs": [
+   "grove279",
    "birds",
    "insects",
    "preds",
@@ -17134,7 +17147,8 @@ window.GAME_CONFIG = {
    "honey": "蜂蜜",
    "buildMat": "建材",
    "part": "耗材",
-   "consumable": "危險物品"
+   "consumable": "危險物品",
+   "factoryGood": "加工品"
   },
   "intro": {
    "birds": "寵物鳥住在鳥屋，白天飛到範圍內的果樹抓蟲，晚上和下雨時待在鳥屋。鳥吃鳥飼料，倉庫有就自己吃。",
